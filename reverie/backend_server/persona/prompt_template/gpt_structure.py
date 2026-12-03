@@ -2,226 +2,117 @@
 Author: Joon Sung Park (joonspk@stanford.edu)
 
 File: gpt_structure.py
-Description: Wrapper functions for calling OpenAI APIs.
+Description: Prompt wrappers and Gemini memory embedding entry point.
 """
 import json
 import random
-import openai
+import re
 import time 
 
-from utils import *
-
-openai.api_key = openai_api_key
+from gemini_client import GeminiError, GeminiResponseError, gemini_generate
+from gemini_embeddings import get_embedding
+from utils import debug  # Re-exported for the existing prompt modules.
 
 def temp_sleep(seconds=0.1):
   time.sleep(seconds)
 
-def ChatGPT_single_request(prompt): 
+def ChatGPT_single_request(prompt):
   temp_sleep()
+  return gemini_generate(prompt)
 
-  completion = openai.ChatCompletion.create(
-    model="gpt-3.5-turbo", 
-    messages=[{"role": "user", "content": prompt}]
+
+def GPT4_request(prompt):
+  temp_sleep()
+  return ChatGPT_request(prompt)
+
+
+def ChatGPT_request(prompt):
+  return gemini_generate(prompt)
+
+
+def parse_response_json(text):
+  """Accept a JSON value, optionally enclosed in one Markdown code fence."""
+  text = text.strip()
+  fenced = re.fullmatch(r"```(?:json)?[ \t]*\r?\n(.*?)\r?\n?```", text,
+                        flags=re.IGNORECASE | re.DOTALL)
+  return json.loads(fenced[1] if fenced else text)
+
+
+def _json_output(text):
+  value = parse_response_json(text)
+  if not isinstance(value, dict) or "output" not in value or value["output"] is None:
+    raise ValueError("Missing or null output")
+  return value["output"]
+
+
+def _validated_response(request, prompt, repeat, fail_safe, validate, cleanup,
+                        *, decode=lambda text: text, verbose=False):
+  label = getattr(validate, "__qualname__", "prompt").split(".")[0]
+  if verbose:
+    print(prompt)
+  for attempt in range(1, repeat + 1):
+    try:
+      value = decode(request(prompt))
+      if (validate is None or validate(value, prompt=prompt)):
+        result = cleanup(value, prompt=prompt) if cleanup is not None else value
+        if result is not None:
+          return result
+      reason = "response failed validation"
+    except GeminiResponseError as exc:
+      reason = str(exc)
+    except (ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
+      reason = f"malformed response ({type(exc).__name__})"
+    print(f"Gemini {label} attempt {attempt}/{repeat}: {reason}.")
+  print(f"Gemini {label}: validation exhausted after {repeat} attempts; using fallback.")
+  return fail_safe
+
+
+def _json_prompt(prompt, example_output, special_instruction):
+  example = json.dumps({"output": example_output}, ensure_ascii=False)
+  return (f'"""\n{prompt}\n"""\n'
+          f"Output the response to the prompt above in JSON. {special_instruction}\n"
+          f"Example output JSON:\n{example}")
+
+
+def GPT4_safe_generate_response(prompt, example_output, special_instruction,
+                                repeat=3, fail_safe_response="error",
+                                func_validate=None, func_clean_up=None,
+                                verbose=False):
+  return _validated_response(
+    GPT4_request, _json_prompt(prompt, example_output, special_instruction),
+    repeat, fail_safe_response, func_validate, func_clean_up,
+    decode=_json_output, verbose=verbose,
   )
-  return completion["choices"][0]["message"]["content"]
 
 
-# ============================================================================
-# #####################[SECTION 1: CHATGPT-3 STRUCTURE] ######################
-# ============================================================================
+def ChatGPT_safe_generate_response(prompt, example_output, special_instruction,
+                                   repeat=3, fail_safe_response="error",
+                                   func_validate=None, func_clean_up=None,
+                                   verbose=False):
+  return _validated_response(
+    ChatGPT_request, _json_prompt(prompt, example_output, special_instruction),
+    repeat, fail_safe_response, func_validate, func_clean_up,
+    decode=_json_output, verbose=verbose,
+  )
 
-def GPT4_request(prompt): 
-  """
-  Given a prompt and a dictionary of GPT parameters, make a request to OpenAI
-  server and returns the response. 
-  ARGS:
-    prompt: a str prompt
-    gpt_parameter: a python dictionary with the keys indicating the names of  
-                   the parameter and the values indicating the parameter 
-                   values.   
-  RETURNS: 
-    a str of GPT-3's response. 
-  """
+
+def ChatGPT_safe_generate_response_OLD(prompt, repeat=3, fail_safe_response="error",
+                                       func_validate=None, func_clean_up=None,
+                                       verbose=False):
+  return _validated_response(ChatGPT_request, prompt, repeat, fail_safe_response,
+                             func_validate, func_clean_up, verbose=verbose)
+
+
+def GPT_request(prompt, gpt_parameter):
+  """Translate the legacy completion settings used by the prompt templates."""
   temp_sleep()
-
-  try: 
-    completion = openai.ChatCompletion.create(
-    model="gpt-4", 
-    messages=[{"role": "user", "content": prompt}]
-    )
-    return completion["choices"][0]["message"]["content"]
-  
-  except: 
-    print ("ChatGPT ERROR")
-    return "ChatGPT ERROR"
-
-
-def ChatGPT_request(prompt): 
-  """
-  Given a prompt and a dictionary of GPT parameters, make a request to OpenAI
-  server and returns the response. 
-  ARGS:
-    prompt: a str prompt
-    gpt_parameter: a python dictionary with the keys indicating the names of  
-                   the parameter and the values indicating the parameter 
-                   values.   
-  RETURNS: 
-    a str of GPT-3's response. 
-  """
-  # temp_sleep()
-  try: 
-    completion = openai.ChatCompletion.create(
-    model="gpt-3.5-turbo", 
-    messages=[{"role": "user", "content": prompt}]
-    )
-    return completion["choices"][0]["message"]["content"]
-  
-  except: 
-    print ("ChatGPT ERROR")
-    return "ChatGPT ERROR"
-
-
-def GPT4_safe_generate_response(prompt, 
-                                   example_output,
-                                   special_instruction,
-                                   repeat=3,
-                                   fail_safe_response="error",
-                                   func_validate=None,
-                                   func_clean_up=None,
-                                   verbose=False): 
-  prompt = 'GPT-3 Prompt:\n"""\n' + prompt + '\n"""\n'
-  prompt += f"Output the response to the prompt above in json. {special_instruction}\n"
-  prompt += "Example output json:\n"
-  prompt += '{"output": "' + str(example_output) + '"}'
-
-  if verbose: 
-    print ("CHAT GPT PROMPT")
-    print (prompt)
-
-  for i in range(repeat): 
-
-    try: 
-      curr_gpt_response = GPT4_request(prompt).strip()
-      end_index = curr_gpt_response.rfind('}') + 1
-      curr_gpt_response = curr_gpt_response[:end_index]
-      curr_gpt_response = json.loads(curr_gpt_response)["output"]
-      
-      if func_validate(curr_gpt_response, prompt=prompt): 
-        return func_clean_up(curr_gpt_response, prompt=prompt)
-      
-      if verbose: 
-        print ("---- repeat count: \n", i, curr_gpt_response)
-        print (curr_gpt_response)
-        print ("~~~~")
-
-    except: 
-      pass
-
-  return False
-
-
-def ChatGPT_safe_generate_response(prompt, 
-                                   example_output,
-                                   special_instruction,
-                                   repeat=3,
-                                   fail_safe_response="error",
-                                   func_validate=None,
-                                   func_clean_up=None,
-                                   verbose=False): 
-  # prompt = 'GPT-3 Prompt:\n"""\n' + prompt + '\n"""\n'
-  prompt = '"""\n' + prompt + '\n"""\n'
-  prompt += f"Output the response to the prompt above in json. {special_instruction}\n"
-  prompt += "Example output json:\n"
-  prompt += '{"output": "' + str(example_output) + '"}'
-
-  if verbose: 
-    print ("CHAT GPT PROMPT")
-    print (prompt)
-
-  for i in range(repeat): 
-
-    try: 
-      curr_gpt_response = ChatGPT_request(prompt).strip()
-      end_index = curr_gpt_response.rfind('}') + 1
-      curr_gpt_response = curr_gpt_response[:end_index]
-      curr_gpt_response = json.loads(curr_gpt_response)["output"]
-
-      # print ("---ashdfaf")
-      # print (curr_gpt_response)
-      # print ("000asdfhia")
-      
-      if func_validate(curr_gpt_response, prompt=prompt): 
-        return func_clean_up(curr_gpt_response, prompt=prompt)
-      
-      if verbose: 
-        print ("---- repeat count: \n", i, curr_gpt_response)
-        print (curr_gpt_response)
-        print ("~~~~")
-
-    except: 
-      pass
-
-  return False
-
-
-def ChatGPT_safe_generate_response_OLD(prompt, 
-                                   repeat=3,
-                                   fail_safe_response="error",
-                                   func_validate=None,
-                                   func_clean_up=None,
-                                   verbose=False): 
-  if verbose: 
-    print ("CHAT GPT PROMPT")
-    print (prompt)
-
-  for i in range(repeat): 
-    try: 
-      curr_gpt_response = ChatGPT_request(prompt).strip()
-      if func_validate(curr_gpt_response, prompt=prompt): 
-        return func_clean_up(curr_gpt_response, prompt=prompt)
-      if verbose: 
-        print (f"---- repeat count: {i}")
-        print (curr_gpt_response)
-        print ("~~~~")
-
-    except: 
-      pass
-  print ("FAIL SAFE TRIGGERED") 
-  return fail_safe_response
-
-
-# ============================================================================
-# ###################[SECTION 2: ORIGINAL GPT-3 STRUCTURE] ###################
-# ============================================================================
-
-def GPT_request(prompt, gpt_parameter): 
-  """
-  Given a prompt and a dictionary of GPT parameters, make a request to OpenAI
-  server and returns the response. 
-  ARGS:
-    prompt: a str prompt
-    gpt_parameter: a python dictionary with the keys indicating the names of  
-                   the parameter and the values indicating the parameter 
-                   values.   
-  RETURNS: 
-    a str of GPT-3's response. 
-  """
-  temp_sleep()
-  try: 
-    response = openai.Completion.create(
-                model=gpt_parameter["engine"],
-                prompt=prompt,
-                temperature=gpt_parameter["temperature"],
-                max_tokens=gpt_parameter["max_tokens"],
-                top_p=gpt_parameter["top_p"],
-                frequency_penalty=gpt_parameter["frequency_penalty"],
-                presence_penalty=gpt_parameter["presence_penalty"],
-                stream=gpt_parameter["stream"],
-                stop=gpt_parameter["stop"],)
-    return response.choices[0].text
-  except: 
-    print ("TOKEN LIMIT EXCEEDED")
-    return "TOKEN LIMIT EXCEEDED"
+  return gemini_generate(
+    prompt,
+    temperature=gpt_parameter["temperature"],
+    max_tokens=gpt_parameter["max_tokens"],
+    top_p=gpt_parameter["top_p"],
+    stop=gpt_parameter["stop"],
+  )
 
 
 def generate_prompt(curr_input, prompt_lib_file): 
@@ -230,21 +121,20 @@ def generate_prompt(curr_input, prompt_lib_file):
   the path to a prompt file. The prompt file contains the raw str prompt that
   will be used, which contains the following substr: !<INPUT>! -- this 
   function replaces this substr with the actual curr_input to produce the 
-  final promopt that will be sent to the GPT3 server. 
+  final prompt sent to the text generation provider.
   ARGS:
     curr_input: the input we want to feed in (IF THERE ARE MORE THAN ONE
                 INPUT, THIS CAN BE A LIST.)
     prompt_lib_file: the path to the promopt file. 
   RETURNS: 
-    a str prompt that will be sent to OpenAI's GPT server.  
+    a str prompt ready for text generation.
   """
   if type(curr_input) == type("string"): 
     curr_input = [curr_input]
   curr_input = [str(i) for i in curr_input]
 
-  f = open(prompt_lib_file, "r")
-  prompt = f.read()
-  f.close()
+  with open(prompt_lib_file, encoding="utf-8") as infile:
+    prompt = infile.read()
   for count, i in enumerate(curr_input):   
     prompt = prompt.replace(f"!<INPUT {count}>!", i)
   if "<commentblockmarker>###</commentblockmarker>" in prompt: 
@@ -259,26 +149,10 @@ def safe_generate_response(prompt,
                            func_validate=None,
                            func_clean_up=None,
                            verbose=False): 
-  if verbose: 
-    print (prompt)
-
-  for i in range(repeat): 
-    curr_gpt_response = GPT_request(prompt, gpt_parameter)
-    if func_validate(curr_gpt_response, prompt=prompt): 
-      return func_clean_up(curr_gpt_response, prompt=prompt)
-    if verbose: 
-      print ("---- repeat count: ", i, curr_gpt_response)
-      print (curr_gpt_response)
-      print ("~~~~")
-  return fail_safe_response
-
-
-def get_embedding(text, model="text-embedding-ada-002"):
-  text = text.replace("\n", " ")
-  if not text: 
-    text = "this is blank"
-  return openai.Embedding.create(
-          input=[text], model=model)['data'][0]['embedding']
+  return _validated_response(
+    lambda text: GPT_request(text, gpt_parameter), prompt, repeat,
+    fail_safe_response, func_validate, func_clean_up, verbose=verbose,
+  )
 
 
 if __name__ == '__main__':

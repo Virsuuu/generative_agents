@@ -27,8 +27,13 @@ import math
 import os
 import shutil
 import traceback
+from copy import deepcopy
+from pathlib import Path
+from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 from selenium import webdriver
+
+import gemini_usage
 
 from global_methods import *
 from utils import *
@@ -120,7 +125,9 @@ class ReverieServer:
 
     # Loading in all personas. 
     init_env_file = f"{sim_folder}/environment/{str(self.step)}.json"
-    init_env = json.load(open(init_env_file))
+    with open(init_env_file) as infile:
+      init_env = json.load(infile)
+    self.game_obj_cleanup = {}
     for persona_name in reverie_meta['persona_names']: 
       persona_folder = f"{sim_folder}/personas/{persona_name}"
       p_x = init_env[persona_name]["x"]
@@ -177,14 +184,61 @@ class ReverieServer:
     reverie_meta["maze_name"] = self.maze.maze_name
     reverie_meta["persona_names"] = list(self.personas.keys())
     reverie_meta["step"] = self.step
-    reverie_meta_f = f"{sim_folder}/reverie/meta.json"
-    with open(reverie_meta_f, "w") as outfile: 
-      outfile.write(json.dumps(reverie_meta, indent=2))
+    # Serialize every persona before touching the previous checkpoint.
+    sim_folder = Path(sim_folder)
+    with TemporaryDirectory(prefix=".save-", dir=sim_folder) as tmp:
+      stage = Path(tmp) / "new"
+      files = []
+      for persona_name, persona in self.personas.items():
+        relative = Path("personas") / persona_name / "bootstrap_memory"
+        folder = stage / relative
+        (folder / "associative_memory").mkdir(parents=True)
+        persona.save(folder)
+        files.extend(p.relative_to(stage) for p in sorted(folder.rglob("*.json")))
 
-    # Save the personas.
-    for persona_name, persona in self.personas.items(): 
-      save_folder = f"{sim_folder}/personas/{persona_name}/bootstrap_memory"
-      persona.save(save_folder)
+      env = Path("environment") / f"{self.step}.json"
+      if not (sim_folder / env).exists():
+        # A run can finish before the browser posts the next environment.
+        if self.step == 0:
+          raise FileNotFoundError(sim_folder / env)
+        previous_move = sim_folder / "movement" / f"{self.step - 1}.json"
+        with previous_move.open() as infile:
+          positions = json.load(infile)["persona"]
+        snapshot = {}
+        for name in self.personas:
+          x, y = positions[name]["movement"]
+          snapshot[name] = {"maze": self.maze.maze_name, "x": x, "y": y}
+        (stage / env).parent.mkdir()
+        (stage / env).write_text(json.dumps(snapshot, indent=2), encoding="utf-8")
+        files.append(env)
+
+      meta = Path("reverie/meta.json")
+      (stage / meta).parent.mkdir()
+      (stage / meta).write_text(json.dumps(reverie_meta, indent=2), encoding="utf-8")
+      files.append(meta)
+
+      # Preserve the old checkpoint so a failed replacement can be rolled back.
+      backup = Path(tmp) / "previous"
+      for relative in files:
+        original = sim_folder / relative
+        if original.exists():
+          previous = backup / relative
+          previous.parent.mkdir(parents=True, exist_ok=True)
+          shutil.copyfile(original, previous)
+
+      published = []
+      try:
+        for relative in files:
+          os.replace(stage / relative, sim_folder / relative)
+          published.append(relative)
+      except BaseException:
+        for relative in reversed(published):
+          previous = backup / relative
+          if previous.exists():
+            os.replace(previous, sim_folder / relative)
+          else:
+            (sim_folder / relative).unlink()
+        raise
 
 
   def start_path_tester_server(self): 
@@ -276,140 +330,93 @@ class ReverieServer:
       time.sleep(self.server_sleep * 10)
 
 
-  def start_server(self, int_counter): 
-    """
-    The main backend server of Reverie. 
-    This function retrieves the environment file from the frontend to 
-    understand the state of the world, calls on each personas to make 
-    decisions based on the world state, and saves their moves at certain step
-    intervals. 
-    INPUT
-      int_counter: Integer value for the number of steps left for us to take
-                   in this iteration. 
-    OUTPUT 
-      None
-    """
-    # <sim_folder> points to the current simulation folder.
-    sim_folder = f"{fs_storage}/{self.sim_code}"
+  def start_server(self, int_counter):
+    """Advance using environment frames posted by the frontend."""
+    sim_folder = Path(fs_storage) / self.sim_code
+    while int_counter > 0:
+      env_file = sim_folder / "environment" / f"{self.step}.json"
+      try:
+        with env_file.open() as infile:
+          new_env = json.load(infile)
+      except (FileNotFoundError, json.JSONDecodeError):
+        # The frontend may still be writing this frame.
+        time.sleep(self.server_sleep)
+        continue
 
-    # When a persona arrives at a game object, we give a unique event
-    # to that object. 
-    # e.g., ('double studio[...]:bed', 'is', 'unmade', 'unmade')
-    # Later on, before this cycle ends, we need to return that to its 
-    # initial state, like this: 
-    # e.g., ('double studio[...]:bed', None, None, None)
-    # So we need to keep track of which event we added. 
-    # <game_obj_cleanup> is used for that. 
-    game_obj_cleanup = dict()
-
-    # The main while loop of Reverie. 
-    while (True): 
-      # Done with this iteration if <int_counter> reaches 0. 
-      if int_counter == 0: 
-        break
-
-      # <curr_env_file> file is the file that our frontend outputs. When the
-      # frontend has done its job and moved the personas, then it will put a 
-      # new environment file that matches our step count. That's when we run 
-      # the content of this for loop. Otherwise, we just wait. 
-      curr_env_file = f"{sim_folder}/environment/{self.step}.json"
-      if check_if_file_exists(curr_env_file):
-        # If we have an environment file, it means we have a new perception
-        # input to our personas. So we first retrieve it.
-        try: 
-          # Try and save block for robustness of the while loop.
-          with open(curr_env_file) as json_file:
-            new_env = json.load(json_file)
-            env_retrieved = True
-        except: 
-          pass
-      
-        if env_retrieved: 
-          # This is where we go through <game_obj_cleanup> to clean up all 
-          # object actions that were used in this cylce. 
-          for key, val in game_obj_cleanup.items(): 
-            # We turn all object actions to their blank form (with None). 
-            self.maze.turn_event_from_tile_idle(key, val)
-          # Then we initialize game_obj_cleanup for this cycle. 
-          game_obj_cleanup = dict()
-
-          # We first move our personas in the backend environment to match 
-          # the frontend environment. 
-          for persona_name, persona in self.personas.items(): 
-            # <curr_tile> is the tile that the persona was at previously. 
-            curr_tile = self.personas_tile[persona_name]
-            # <new_tile> is the tile that the persona will move to right now,
-            # during this cycle. 
-            new_tile = (new_env[persona_name]["x"], 
-                        new_env[persona_name]["y"])
-
-            # We actually move the persona on the backend tile map here. 
-            self.personas_tile[persona_name] = new_tile
-            self.maze.remove_subject_events_from_tile(persona.name, curr_tile)
-            self.maze.add_event_from_tile(persona.scratch
-                                         .get_curr_event_and_desc(), new_tile)
-
-            # Now, the persona will travel to get to their destination. *Once*
-            # the persona gets there, we activate the object action.
-            if not persona.scratch.planned_path: 
-              # We add that new object action event to the backend tile map. 
-              # At its creation, it is stored in the persona's backend. 
-              game_obj_cleanup[persona.scratch
-                               .get_curr_obj_event_and_desc()] = new_tile
-              self.maze.add_event_from_tile(persona.scratch
-                                     .get_curr_obj_event_and_desc(), new_tile)
-              # We also need to remove the temporary blank action for the 
-              # object that is currently taking the action. 
-              blank = (persona.scratch.get_curr_obj_event_and_desc()[0], 
-                       None, None, None)
-              self.maze.remove_event_from_tile(blank, new_tile)
-
-          # Then we need to actually have each of the personas perceive and
-          # move. The movement for each of the personas comes in the form of
-          # x y coordinates where the persona will move towards. e.g., (50, 34)
-          # This is where the core brains of the personas are invoked. 
-          movements = {"persona": dict(), 
-                       "meta": dict()}
-          for persona_name, persona in self.personas.items(): 
-            # <next_tile> is a x,y coordinate. e.g., (58, 9)
-            # <pronunciatio> is an emoji. e.g., "\ud83d\udca4"
-            # <description> is a string description of the movement. e.g., 
-            #   writing her next novel (editing her novel) 
-            #   @ double studio:double studio:common room:sofa
-            next_tile, pronunciatio, description = persona.move(
-              self.maze, self.personas, self.personas_tile[persona_name], 
-              self.curr_time)
-            movements["persona"][persona_name] = {}
-            movements["persona"][persona_name]["movement"] = next_tile
-            movements["persona"][persona_name]["pronunciatio"] = pronunciatio
-            movements["persona"][persona_name]["description"] = description
-            movements["persona"][persona_name]["chat"] = (persona
-                                                          .scratch.chat)
-
-          # Include the meta information about the current stage in the 
-          # movements dictionary. 
-          movements["meta"]["curr_time"] = (self.curr_time 
-                                             .strftime("%B %d, %Y, %H:%M:%S"))
-
-          # We then write the personas' movements to a file that will be sent 
-          # to the frontend server. 
-          # Example json output: 
-          # {"persona": {"Maria Lopez": {"movement": [58, 9]}},
-          #  "persona": {"Klaus Mueller": {"movement": [38, 12]}}, 
-          #  "meta": {curr_time: <datetime>}}
-          curr_move_file = f"{sim_folder}/movement/{self.step}.json"
-          with open(curr_move_file, "w") as outfile: 
-            outfile.write(json.dumps(movements, indent=2))
-
-          # After this cycle, the world takes one step forward, and the 
-          # current time moves by <sec_per_step> amount. 
-          self.step += 1
-          self.curr_time += datetime.timedelta(seconds=self.sec_per_step)
-
-          int_counter -= 1
-          
-      # Sleep so we don't burn our machines. 
+      step = (self.sim_code, self.step)
+      try:
+        with gemini_usage.usage.step(*step):
+          self._advance_step(sim_folder, new_env)
+      finally:
+        if step in gemini_usage.usage.steps:
+          print(gemini_usage.usage.summary(step))
+      int_counter -= 1
       time.sleep(self.server_sleep)
+
+  def _advance_step(self, sim_folder, new_env):
+    new_tiles = {
+      name: (new_env[name]["x"], new_env[name]["y"])
+      for name in self.personas
+    }
+    touched_tiles = (set(self.personas_tile.values()) | set(new_tiles.values())
+                     | set(self.game_obj_cleanup.values()))
+    old_events = {
+      tile: self.maze.access_tile(tile)["events"].copy() for tile in touched_tiles
+    }
+    # Persona cognition mutates memories and can also change other personas.
+    old_personas = deepcopy(self.personas)
+    movements = {"persona": {}, "meta": {
+      "curr_time": self.curr_time.strftime("%B %d, %Y, %H:%M:%S"),
+    }}
+    next_time = self.curr_time + datetime.timedelta(seconds=self.sec_per_step)
+    new_cleanup = {}
+    try:
+      for event, tile in self.game_obj_cleanup.items():
+        self.maze.turn_event_from_tile_idle(event, tile)
+
+      for name, persona in self.personas.items():
+        tile = new_tiles[name]
+        self.maze.remove_subject_events_from_tile(name, self.personas_tile[name])
+        self.maze.add_event_from_tile(persona.scratch.get_curr_event_and_desc(), tile)
+        if not persona.scratch.planned_path:
+          event = persona.scratch.get_curr_obj_event_and_desc()
+          new_cleanup[event] = tile
+          self.maze.add_event_from_tile(event, tile)
+          self.maze.remove_event_from_tile((event[0], None, None, None), tile)
+
+      for name, persona in self.personas.items():
+        tile, emoji, description = persona.move(
+          self.maze, self.personas, new_tiles[name], self.curr_time
+        )
+        movements["persona"][name] = {
+          "movement": tile, "pronunciatio": emoji, "description": description,
+          "chat": persona.scratch.chat,
+        }
+
+      movement_dir = sim_folder / "movement"
+      movement_dir.mkdir(exist_ok=True)
+      # Publish complete JSON so the frontend never sees a partial movement.
+      staged = None
+      try:
+        with NamedTemporaryFile(mode="w", encoding="utf-8", prefix=".step-",
+                                dir=sim_folder, delete=False) as outfile:
+          staged = Path(outfile.name)
+          json.dump(movements, outfile, indent=2)
+        os.replace(staged, movement_dir / f"{self.step}.json")
+      except BaseException:
+        if staged is not None:
+          staged.unlink(missing_ok=True)
+        raise
+    except BaseException:
+      self.personas = old_personas
+      for tile, events in old_events.items():
+        self.maze.access_tile(tile)["events"] = events
+      raise
+
+    self.personas_tile = new_tiles
+    self.game_obj_cleanup = new_cleanup
+    self.step += 1
+    self.curr_time = next_time
 
 
   def open_server(self): 
@@ -440,6 +447,7 @@ class ReverieServer:
           # Finishes the simulation environment and saves the progress. 
           # Example: fin
           self.save()
+          print(gemini_usage.usage.summary())
           break
 
         elif sim_command.lower() == "start path tester mode": 
@@ -461,11 +469,18 @@ class ReverieServer:
           # Example: save
           self.save()
 
+        elif sim_command.lower() == "usage":
+          print(gemini_usage.usage.summary())
+
         elif sim_command[:3].lower() == "run": 
           # Runs the number of steps specified in the prompt.
           # Example: run 1000
           int_count = int(sim_command.split()[-1])
-          rs.start_server(int_count)
+          try:
+            self.start_server(int_count)
+          except Exception:
+            print(f"Run stopped at step {self.step}. Save records the last completed state.")
+            raise
 
         elif ("print persona schedule" 
               in sim_command[:22].lower()): 

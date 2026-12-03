@@ -10,6 +10,7 @@ import datetime
 import random
 sys.path.append('../')
 
+from gemini_client import GeminiError
 from global_methods import *
 
 from persona.memory_structures.spatial_memory import *
@@ -34,7 +35,9 @@ def generate_agent_chat_summarize_ideas(init_persona,
     summarized_idea = run_gpt_prompt_agent_chat_summarize_ideas(init_persona,
                         target_persona, all_embedding_key_str, 
                         curr_context)[0]
-  except:
+  except GeminiError:
+    raise
+  except Exception:
     summarized_idea = ""
   return summarized_idea
 

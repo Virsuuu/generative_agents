@@ -16,7 +16,8 @@ class MemoryTree:
   def __init__(self, f_saved): 
     self.tree = {}
     if check_if_file_exists(f_saved): 
-      self.tree = json.load(open(f_saved))
+      with open(f_saved) as infile:
+        self.tree = json.load(infile)
 
 
   def print_tree(self): 

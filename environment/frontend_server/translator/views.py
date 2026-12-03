@@ -15,6 +15,7 @@ from django.http import HttpResponse, JsonResponse
 from global_methods import *
 
 from django.contrib.staticfiles.templatetags.staticfiles import static
+from django.contrib.staticfiles import finders
 from .models import *
 
 def landing(request): 
@@ -102,6 +103,27 @@ def UIST_Demo(request):
   return demo(request, "March20_the_ville_n25_UIST_RUN-step-1-141", 2160, play_speed="3")
 
 
+SIMULATION_TIME_FORMAT = "%B %d, %Y, %H:%M:%S"
+
+
+def persona_sprite_assets(persona_names):
+  assets = []
+  for name, slug in persona_names:
+    path = f"assets/characters/{slug}.png"
+    if finders.find(path):
+      assets.append((name, static(path)))
+  return assets
+
+
+def simulation_time_at_step(sim_code, step):
+  """Use the checkpoint clock as the reference for the displayed frame time."""
+  with open(f"storage/{sim_code}/reverie/meta.json") as infile:
+    meta = json.load(infile)
+  checkpoint_time = datetime.datetime.strptime(meta["curr_time"], SIMULATION_TIME_FORMAT)
+  offset = (step - meta["step"]) * meta["sec_per_step"]
+  return (checkpoint_time + datetime.timedelta(seconds=offset)).strftime(SIMULATION_TIME_FORMAT)
+
+
 def home(request):
   f_curr_sim_code = "temp_storage/curr_sim_code.json"
   f_curr_step = "temp_storage/curr_step.json"
@@ -144,6 +166,8 @@ def home(request):
              "step": step, 
              "persona_names": persona_names,
              "persona_init_pos": persona_init_pos,
+             "initial_time": simulation_time_at_step(sim_code, step),
+             "persona_sprite_assets": persona_sprite_assets(persona_names),
              "mode": "simulate"}
   template = "home/home.html"
   return render(request, template, context)
@@ -167,7 +191,8 @@ def replay(request, sim_code, step):
     x = i.split("/")[-1].strip()
     if x[0] != ".": 
       file_count += [int(x.split(".")[0])]
-  curr_json = f'storage/{sim_code}/environment/{str(max(file_count))}.json'
+  # The requested replay frame must start at its own saved positions.
+  curr_json = f'storage/{sim_code}/environment/{step if step in file_count else max(file_count)}.json'
   with open(curr_json) as json_file:  
     persona_init_pos_dict = json.load(json_file)
     for key, val in persona_init_pos_dict.items(): 
@@ -178,6 +203,8 @@ def replay(request, sim_code, step):
              "step": step,
              "persona_names": persona_names,
              "persona_init_pos": persona_init_pos, 
+             "initial_time": simulation_time_at_step(sim_code, step),
+             "persona_sprite_assets": persona_sprite_assets(persona_names),
              "mode": "replay"}
   template = "home/home.html"
   return render(request, template, context)
@@ -291,6 +318,14 @@ def update_environment(request):
     with open(f"storage/{sim_code}/movement/{step}.json") as json_file: 
       response_data = json.load(json_file)
       response_data["<step>"] = step
+    with open(f"storage/{sim_code}/reverie/meta.json") as infile:
+      seconds = json.load(infile)["sec_per_step"]
+    frame_time = datetime.datetime.strptime(
+      response_data["meta"]["curr_time"], SIMULATION_TIME_FORMAT,
+    )
+    response_data["meta"]["completed_time"] = (
+      frame_time + datetime.timedelta(seconds=seconds)
+    ).strftime(SIMULATION_TIME_FORMAT)
 
   return JsonResponse(response_data)
 

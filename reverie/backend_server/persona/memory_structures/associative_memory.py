@@ -16,6 +16,9 @@ import datetime
 from global_methods import *
 
 
+from gemini_embeddings import EmbeddingError, embedding_config, read_store, validate_vector, write_store
+
+
 class ConceptNode: 
   def __init__(self,
                node_id, node_count, type_count, node_type, depth,
@@ -62,9 +65,11 @@ class AssociativeMemory:
     self.kw_strength_event = dict()
     self.kw_strength_thought = dict()
 
-    self.embeddings = json.load(open(f_saved + "/embeddings.json"))
+    self.embedding_config = embedding_config()
+    self.embeddings = read_store(f_saved + "/embeddings.json")
 
-    nodes_load = json.load(open(f_saved + "/nodes.json"))
+    with open(f_saved + "/nodes.json") as infile:
+      nodes_load = json.load(infile)
     for count in range(len(nodes_load.keys())): 
       node_id = f"node_{str(count+1)}"
       node_details = nodes_load[node_id]
@@ -86,15 +91,18 @@ class AssociativeMemory:
       o = node_details["object"]
 
       description = node_details["description"]
-      embedding_pair = (node_details["embedding_key"], 
-                        self.embeddings[node_details["embedding_key"]])
+      key = node_details["embedding_key"]
+      if key not in self.embeddings:
+        raise EmbeddingError(f"{f_saved}: memory node {node_id} has no embedding. Migrate to a fresh copy.")
+      embedding_pair = (key, self.embeddings[key])
       poignancy =node_details["poignancy"]
       keywords = set(node_details["keywords"])
       filling = node_details["filling"]
       
       if node_type == "event": 
-        self.add_event(created, expiration, s, p, o, 
-                   description, keywords, poignancy, embedding_pair, filling)
+        node = self.add_event(created, expiration, s, p, o,
+                              description, keywords, poignancy, embedding_pair, filling)
+        node.description = description
       elif node_type == "chat": 
         self.add_chat(created, expiration, s, p, o, 
                    description, keywords, poignancy, embedding_pair, filling)
@@ -102,14 +110,20 @@ class AssociativeMemory:
         self.add_thought(created, expiration, s, p, o, 
                    description, keywords, poignancy, embedding_pair, filling)
 
-    kw_strength_load = json.load(open(f_saved + "/kw_strength.json"))
+    with open(f_saved + "/kw_strength.json") as infile:
+      kw_strength_load = json.load(infile)
     if kw_strength_load["kw_strength_event"]: 
       self.kw_strength_event = kw_strength_load["kw_strength_event"]
     if kw_strength_load["kw_strength_thought"]: 
       self.kw_strength_thought = kw_strength_load["kw_strength_thought"]
 
     
+  def check_embedding_config(self):
+    if self.embedding_config != embedding_config():
+      raise EmbeddingError("Embedding configuration changed. Reload with matching settings or migrate a fresh copy.")
+
   def save(self, out_json): 
+    self.check_embedding_config()
     r = dict()
     for count in range(len(self.id_to_node.keys()), 0, -1): 
       node_id = f"node_{str(count)}"
@@ -146,13 +160,14 @@ class AssociativeMemory:
     with open(out_json+"/kw_strength.json", "w") as outfile:
       json.dump(r, outfile)
 
-    with open(out_json+"/embeddings.json", "w") as outfile:
-      json.dump(self.embeddings, outfile)
+    write_store(out_json+"/embeddings.json", self.embeddings)
 
 
   def add_event(self, created, expiration, s, p, o, 
                       description, keywords, poignancy, 
                       embedding_pair, filling):
+    self.check_embedding_config()
+    validate_vector(embedding_pair[1])
     # Setting up the node ID and counts.
     node_count = len(self.id_to_node.keys()) + 1
     type_count = len(self.seq_event) + 1
@@ -199,6 +214,8 @@ class AssociativeMemory:
   def add_thought(self, created, expiration, s, p, o, 
                         description, keywords, poignancy, 
                         embedding_pair, filling):
+    self.check_embedding_config()
+    validate_vector(embedding_pair[1])
     # Setting up the node ID and counts.
     node_count = len(self.id_to_node.keys()) + 1
     type_count = len(self.seq_thought) + 1
@@ -243,6 +260,8 @@ class AssociativeMemory:
   def add_chat(self, created, expiration, s, p, o, 
                      description, keywords, poignancy, 
                      embedding_pair, filling): 
+    self.check_embedding_config()
+    validate_vector(embedding_pair[1])
     # Setting up the node ID and counts.
     node_count = len(self.id_to_node.keys()) + 1
     type_count = len(self.seq_chat) + 1

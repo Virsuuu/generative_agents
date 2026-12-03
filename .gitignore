@@ -100,3 +100,7 @@ ENV/
 
 # Rope project settings
 .ropeproject
+# Local Smallville runtime files
+/.venv/
+/environment/frontend_server/storage/*
+/environment/frontend_server/temp_storage/curr_step.json

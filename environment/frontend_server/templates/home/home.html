@@ -2,32 +2,37 @@
 {% load staticfiles %}
 
 {% block content %}
-<br>
-<br>
+<style>
+  .map-panel { width: min(1500px, calc(100% - 24px)); margin: 24px auto 0; }
+  .map-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+                 justify-content: space-between; padding: 12px; background: #f2f4f3; }
+  .map-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+  .map-toolbar [hidden] { display: none; }
+  #game-time-content { font-size: 1.15em; font-weight: bold; }
+  #game-container canvas { display: block; max-width: 100%; height: auto;
+                           margin: 0 auto; cursor: grab; touch-action: none; }
+  #game-container canvas.map-dragging { cursor: grabbing; }
+</style>
 <div>
-	<div id="game-container" style="text-align: center"></div>
+  <section class="map-panel" aria-label="Smallville map">
+    <div class="map-toolbar">
+      <div>Simulation date and time
+        <span id="game-time-content">{{ initial_time|default:"Waiting for the first frame" }}</span>
+      </div>
+      <div class="map-buttons" role="group" aria-label="Map controls">
+        <button id="map-zoom-in" type="button" class="btn btn-default" disabled>Zoom in</button>
+        <button id="map-zoom-out" type="button" class="btn btn-default" disabled>Zoom out</button>
+        <button id="map-fit" type="button" class="btn btn-default" disabled>Fit entire map</button>
+        <button id="map-reset" type="button" class="btn btn-default" disabled>Reset camera</button>
+        <label class="btn btn-default"><input id="show-persona-names" type="checkbox" checked> Show names</label>
+        <button id="play_button" type="button" class="btn btn-default"{% if mode == 'simulate' %} hidden{% endif %}>Play</button>
+        <button id="pause_button" type="button" class="btn btn-default"{% if mode == 'simulate' %} hidden{% endif %}>Pause</button>
+      </div>
+    </div>
+    <div id="game-container"></div>
+  </section>
 
-	<div style="width:55%; margin: 0 auto; margin-top:4.5em">
-		<h3 style="margin-bottom:-0.5em; font-size:1.5em">Current Time:</h3>
-		<div class="row">
-			<div class="col-md-8" id="game-time" style="">
-				<h2><span id="game-time-content"></span></h2> 
-			</div>
-			<div class="col-md-4">
-				
-				<h2 style="text-align: right; {% if mode == 'simulate' %} display: none {% endif %}">
-					<button id="play_button" type="button" class="btn btn-default">
-				    <strong style=" font-size:1.2em"><i class="glyphicon glyphicon-play"></i> &nbsp;Play</strong>
-				  </button>
-				  
-				  <button id="pause_button" type="button" class="btn btn-default">
-				    <strong style=" font-size:1.2em"><i class="glyphicon glyphicon-pause"></i> &nbsp;Pause</strong>
-				  </button>
-
-				</h2>
-				
-			</div>
-		</div>
+  <div style="width:55%; margin: 0 auto; margin-top:2em">
 
 		<br>
 		<hr style="border-color:#999999">
@@ -74,6 +79,8 @@
 
 <!-- partial -->
 <script src='https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.js'></script>
+<script src="{% static 'js/map_camera.js' %}"></script>
+<script src="{% static 'js/persona_sprites.js' %}"></script>
 {% include 'home/main_script.html' %}
 {% endblock content %}
 

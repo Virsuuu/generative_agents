@@ -9,6 +9,7 @@ sys.path.append('../../')
 
 from global_methods import *
 from persona.prompt_template.gpt_structure import *
+from gemini_embeddings import EmbeddingError
 
 from numpy import dot
 from numpy.linalg import norm
@@ -64,7 +65,12 @@ def cos_sim(a, b):
     a = [0.3, 0.2, 0.5]
     b = [0.2, 0.2, 0.5]
   """
-  return dot(a, b)/(norm(a)*norm(b))
+  if len(a) != len(b):
+    raise EmbeddingError("Cosine similarity requires vectors of equal dimensions.")
+  denominator = norm(a) * norm(b)
+  if not denominator:
+    raise EmbeddingError("Cosine similarity requires nonzero vectors.")
+  return dot(a, b) / denominator
 
 
 def normalize_dict_floats(d, target_min, target_max):
@@ -186,7 +192,10 @@ def extract_relevance(persona, nodes, focal_pt):
     relevance_out: A dictionary whose keys are the node.node_id and whose values
                  are the float that represents the relevance score. 
   """
-  focal_embedding = get_embedding(focal_pt)
+  if not nodes:
+    return {}
+  persona.a_mem.check_embedding_config()
+  focal_embedding = get_embedding(focal_pt, role="query")
 
   relevance_out = dict()
   for count, node in enumerate(nodes): 
@@ -226,6 +235,9 @@ def new_retrieve(persona, focal_points, n_count=30):
               if "idle" not in i.embedding_key]
     nodes = sorted(nodes, key=lambda x: x[0])
     nodes = [i for created, i in nodes]
+    if not nodes:
+      retrieved[focal_pt] = []
+      continue
 
     # Calculating the component dictionaries and normalizing them.
     recency_out = extract_recency(persona, nodes)

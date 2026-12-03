@@ -11,6 +11,9 @@ sys.path.append('../../')
 
 from global_methods import *
 
+TIMESTAMP_FORMAT = "%B %d, %Y, %H:%M:%S"
+
+
 class Scratch: 
   def __init__(self, f_saved): 
     # PERSONA HYPERPARAMETERS
@@ -160,17 +163,16 @@ class Scratch:
 
     if check_if_file_exists(f_saved): 
       # If we have a bootstrap file, load that here. 
-      scratch_load = json.load(open(f_saved))
+      with open(f_saved) as infile:
+        scratch_load = json.load(infile)
 
       self.vision_r = scratch_load["vision_r"]
       self.att_bandwidth = scratch_load["att_bandwidth"]
       self.retention = scratch_load["retention"]
 
-      if scratch_load["curr_time"]: 
-        self.curr_time = datetime.datetime.strptime(scratch_load["curr_time"],
-                                                  "%B %d, %Y, %H:%M:%S")
-      else: 
-        self.curr_time = None
+      value = scratch_load.get("curr_time")
+      self.curr_time = (datetime.datetime.strptime(value, TIMESTAMP_FORMAT)
+                        if value else None)
       self.curr_tile = scratch_load["curr_tile"]
       self.daily_plan_req = scratch_load["daily_plan_req"]
 
@@ -205,12 +207,9 @@ class Scratch:
       self.f_daily_schedule_hourly_org = scratch_load["f_daily_schedule_hourly_org"]
 
       self.act_address = scratch_load["act_address"]
-      if scratch_load["act_start_time"]: 
-        self.act_start_time = datetime.datetime.strptime(
-                                              scratch_load["act_start_time"],
-                                              "%B %d, %Y, %H:%M:%S")
-      else: 
-        self.curr_time = None
+      value = scratch_load.get("act_start_time")
+      self.act_start_time = (datetime.datetime.strptime(value, TIMESTAMP_FORMAT)
+                        if value else None)
       self.act_duration = scratch_load["act_duration"]
       self.act_description = scratch_load["act_description"]
       self.act_pronunciatio = scratch_load["act_pronunciatio"]
@@ -223,13 +222,9 @@ class Scratch:
       self.chatting_with = scratch_load["chatting_with"]
       self.chat = scratch_load["chat"]
       self.chatting_with_buffer = scratch_load["chatting_with_buffer"]
-      if scratch_load["chatting_end_time"]: 
-        self.chatting_end_time = datetime.datetime.strptime(
-                                            scratch_load["chatting_end_time"],
-                                            "%B %d, %Y, %H:%M:%S")
-      else:
-        self.chatting_end_time = None
-
+      value = scratch_load.get("chatting_end_time")
+      self.chatting_end_time = (datetime.datetime.strptime(value, TIMESTAMP_FORMAT)
+                        if value else None)
       self.act_path_set = scratch_load["act_path_set"]
       self.planned_path = scratch_load["planned_path"]
 
@@ -248,7 +243,8 @@ class Scratch:
     scratch["att_bandwidth"] = self.att_bandwidth
     scratch["retention"] = self.retention
 
-    scratch["curr_time"] = self.curr_time.strftime("%B %d, %Y, %H:%M:%S")
+    value = self.curr_time
+    scratch["curr_time"] = value.strftime(TIMESTAMP_FORMAT) if value is not None else None
     scratch["curr_tile"] = self.curr_tile
     scratch["daily_plan_req"] = self.daily_plan_req
 
@@ -283,8 +279,8 @@ class Scratch:
     scratch["f_daily_schedule_hourly_org"] = self.f_daily_schedule_hourly_org
 
     scratch["act_address"] = self.act_address
-    scratch["act_start_time"] = (self.act_start_time
-                                     .strftime("%B %d, %Y, %H:%M:%S"))
+    value = self.act_start_time
+    scratch["act_start_time"] = value.strftime(TIMESTAMP_FORMAT) if value is not None else None
     scratch["act_duration"] = self.act_duration
     scratch["act_description"] = self.act_description
     scratch["act_pronunciatio"] = self.act_pronunciatio
@@ -297,12 +293,8 @@ class Scratch:
     scratch["chatting_with"] = self.chatting_with
     scratch["chat"] = self.chat
     scratch["chatting_with_buffer"] = self.chatting_with_buffer
-    if self.chatting_end_time: 
-      scratch["chatting_end_time"] = (self.chatting_end_time
-                                        .strftime("%B %d, %Y, %H:%M:%S"))
-    else: 
-      scratch["chatting_end_time"] = None
-
+    value = self.chatting_end_time
+    scratch["chatting_end_time"] = value.strftime(TIMESTAMP_FORMAT) if value is not None else None
     scratch["act_path_set"] = self.act_path_set
     scratch["planned_path"] = self.planned_path
 
@@ -527,6 +519,8 @@ class Scratch:
     EXAMPLE STR OUTPUT
       "14:05 P.M."
     """
+    if self.act_start_time is None:
+      return ""
     return self.act_start_time.strftime("%H:%M %p")
 
 
@@ -541,7 +535,7 @@ class Scratch:
       Boolean [True]: Action has finished.
       Boolean [False]: Action has not finished and is still ongoing.
     """
-    if not self.act_address: 
+    if not self.act_address or self.act_start_time is None:
       return True
       
     if self.chatting_with: 
@@ -553,6 +547,8 @@ class Scratch:
         x = (x + datetime.timedelta(minutes=1))
       end_time = (x + datetime.timedelta(minutes=self.act_duration))
 
+    if end_time is None or self.curr_time is None:
+      return True
     if end_time.strftime("%H:%M:%S") == self.curr_time.strftime("%H:%M:%S"): 
       return True
     return False
@@ -587,6 +583,8 @@ class Scratch:
     OUTPUT 
       ret: A human readable summary of the action.
     """
+    if self.act_start_time is None:
+      return "No action has started.\n"
     start_datetime_str = self.act_start_time.strftime("%A %B %d -- %H:%M %p")
     ret = f"[{start_datetime_str}]\n"
     ret += f"Activity: {self.name} is {self.act_description}\n"

@@ -11,6 +11,7 @@ import sys
 import time
 sys.path.append('../../')
 
+from gemini_client import GeminiError
 from global_methods import *
 from persona.prompt_template.run_gpt_prompt import *
 from persona.cognitive_modules.retrieve import *
@@ -241,7 +242,9 @@ def generate_action_pronunciatio(act_desp, persona):
   if debug: print ("GNS FUNCTION: <generate_action_pronunciatio>")
   try: 
     x = run_gpt_prompt_pronunciatio(act_desp, persona)[0]
-  except: 
+  except GeminiError:
+    raise
+  except Exception:
     x = "🙂"
 
   if not x: 
@@ -771,6 +774,8 @@ def _should_react(persona, retrieved, personas):
                                           target_persona, retrieved)
 
     if react_mode == "1": 
+      if target_persona.scratch.act_start_time is None:
+        return False
       wait_until = ((target_persona.scratch.act_start_time 
         + datetime.timedelta(minutes=target_persona.scratch.act_duration - 1))
         .strftime("%B %d, %Y, %H:%M:%S"))

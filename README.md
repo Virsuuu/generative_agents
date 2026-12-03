@@ -9,13 +9,11 @@
 This repository accompanies our research paper titled "[Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442)." It contains our core simulation module for  generative agents—computational agents that simulate believable human behaviors—and their game environment. Below, we document the steps for setting up the simulation environment on your local machine and for replaying the simulation as a demo animation.
 
 ## <img src="https://joonsungpark.s3.amazonaws.com:443/static/assets/characters/profile/Isabella_Rodriguez.png" alt="Generative Isabella">   Setting Up the Environment 
-To set up your environment, you will need to generate a `utils.py` file that contains your OpenAI API key and download the necessary packages.
+To set up your environment, create a local `utils.py` file for simulation settings and install the dependencies.
 
 ### Step 1. Generate Utils File
 In the `reverie/backend_server` folder (where `reverie.py` is located), create a new file titled `utils.py` and copy and paste the content below into the file:
 ```
-# Copy and paste your OpenAI API Key
-openai_api_key = "<Your OpenAI API>"
 # Put your name
 key_owner = "<Name>"
 
@@ -31,43 +29,111 @@ collision_block_id = "32125"
 # Verbose 
 debug = True
 ```
-Replace `<Your OpenAI API>` with your OpenAI API key, and `<name>` with your name.
+Replace `<Name>` with your name. Text generation reads `GEMINI_API_KEY` from the process environment and defaults to `gemini-3.5-flash-lite`. Set `GEMINI_MODEL` to select another model. Memory embeddings use the same Gemini API key.
  
-### Step 2. Install requirements.txt
-Install everything listed in the `requirements.txt` file (I strongly recommend first setting up a virtualenv as usual). A note on Python version: we tested our environment on Python 3.9.12. 
+### Step 2. Install dependencies on another Windows computer
+
+From the checkout root, use Python 3.9 (tested with 3.9.12).
+
+```powershell
+py -3.9 -m venv .venv
+& .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+Create the local `utils.py` from Step 1 and set `GEMINI_API_KEY` in your PowerShell session before running live. The virtual environment and locally generated simulation runs are excluded from Git. Transfer any saved run you want to resume separately.
+
+### Step 3. Configure Gemini memory embeddings
+
+The backend uses the existing `requests` dependency. The defaults are `gemini-embedding-2` and 768 dimensions. To set them explicitly in PowerShell, use:
+
+```powershell
+$env:GEMINI_EMBEDDING_MODEL = "gemini-embedding-2"
+$env:GEMINI_EMBEDDING_DIMENSIONS = "768"
+```
+
+The stable model supports 128 through 3072 dimensions. Google recommends 768, 1536, or 3072. Use 768 for Smallville to reduce response size, memory, and cosine-similarity work. The embedding model is independent of `GEMINI_MODEL`, which controls text generation. The older `gemini-embedding-001` is also supported and defines a separate vector space.
+
+Google lists standard Embedding 2 text requests as free on the Free tier and $0.20 per million input tokens on the paid tier. Confirm the selected project's billing tier, model access, and active RPM, TPM, and RPD quotas in Google AI Studio before sending live requests. Free-tier text may be used to improve Google's products. [Model pricing](https://aistudio.google.com/docs/models/gemini-embedding-2#pricing) ? [Project rate limits](https://aistudio.google.com/rate-limit)
+
+### Migrate a populated simulation
+
+Use a completed, inactive simulation as the source and a fresh folder as the destination. The migration sends the source's memory text to Google and requires live-call approval and a confirmed free-tier project.
+
+```powershell
+& .\.venv\Scripts\python.exe reverie/backend_server/migrate_embeddings.py environment/frontend_server/storage/old-run environment/frontend_server/storage/gemini-embedding-run
+```
+
+Migration deduplicates normalized memory text and validates all replacements before publishing a copy. Nodes, timestamps, descriptions, relationships, and replay files are copied unchanged. Empty seeds can be forked directly. Populated stores with missing or incompatible configuration require migration before loading.
+
+Run the offline regression tests with `& .\.venv\Scripts\python.exe -m unittest discover -s reverie/backend_server -v`. See [PROJECT_STATUS.md](PROJECT_STATUS.md) for verification details.
 
 ## <img src="https://joonsungpark.s3.amazonaws.com:443/static/assets/characters/profile/Klaus_Mueller.png" alt="Generative Klaus">   Running a Simulation 
 To run a new simulation, you will need to concurrently start two servers: the environment server and the agent simulation server.
 
-### Step 1. Starting the Environment Server
-Again, the environment is implemented as a Django project, and as such, you will need to start the Django server. To do this, first navigate to `environment/frontend_server` (this is where `manage.py` is located) in your command line. Then run the following command:
+### First live three-agent step in PowerShell
 
-    python manage.py runserver
+Confirm the project is still on the Free tier and check both models' remaining quotas in AI Studio. Choose local attempt caps below the available headroom. The first step may use several generation and embedding calls. A small cap can cause the step to roll back. [AI Studio project limits](https://aistudio.google.com/rate-limit)
 
-Then, on your favorite browser, go to [http://localhost:8000/](http://localhost:8000/). If you see a message that says, "Your environment server is up and running," your server is running properly. Ensure that the environment server continues to run while you are running the simulation, so keep this command-line tab open! (Note: I recommend using either Chrome or Safari. Firefox might produce some frontend glitches, although it should not interfere with the actual simulation.)
+1. Start Django in one PowerShell window from the checkout root.
 
-### Step 2. Starting the Simulation Server
-Open up another command line (the one you used in Step 1 should still be running the environment server, so leave that as it is). Navigate to `reverie/backend_server` and run `reverie.py`.
+   ```powershell
+   Set-Location .\environment\frontend_server
+   & ..\..\.venv\Scripts\python.exe .\manage.py runserver 127.0.0.1:8000
+   ```
 
-    python reverie.py
-This will start the simulation server. A command-line prompt will appear, asking the following: "Enter the name of the forked simulation: ". To start a 3-agent simulation with Isabella Rodriguez, Maria Lopez, and Klaus Mueller, type the following:
-    
-    base_the_ville_isabella_maria_klaus
-The prompt will then ask, "Enter the name of the new simulation: ". Type any name to denote your current simulation (e.g., just "test-simulation" will do for now).
+2. From the checkout root in the PowerShell window with the existing `GEMINI_API_KEY`, select your verified models and set the limits before starting the backend.
 
-    test-simulation
-Keep the simulator server running. At this stage, it will display the following prompt: "Enter option: "
+   ```powershell
+   Set-Location .\reverie\backend_server
+   if ([string]::IsNullOrWhiteSpace($env:GEMINI_API_KEY)) { throw "GEMINI_API_KEY is missing." }
+   $env:GEMINI_MODEL = "gemini-3.5-flash-lite"
+   $env:GEMINI_EMBEDDING_MODEL = "gemini-embedding-2"
+   $env:GEMINI_EMBEDDING_DIMENSIONS = "768"
+   foreach ($kind in 'GENERATION', 'EMBEDDING') {
+       foreach ($limit in 'SESSION_REQUESTS', 'STEP_REQUESTS', 'RPM') {
+           $name = "GEMINI_${kind}_$limit"
+           $value = Read-Host "Enter $name (nonnegative integer)"
+           if ($value -notmatch '^[0-9]+$') { throw "Invalid value for $name." }
+           [Environment]::SetEnvironmentVariable($name, $value, 'Process')
+       }
+   }
+   & ..\..\.venv\Scripts\python.exe .\reverie.py
+   ```
 
-### Step 3. Running and Saving the Simulation
-On your browser, navigate to [http://localhost:8000/simulator_home](http://localhost:8000/simulator_home). You should see the map of Smallville, along with a list of active agents on the map. You can move around the map using your keyboard arrows. Please keep this tab open. To run the simulation, type the following command in your simulation server in response to the prompt, "Enter option":
+3. At the two backend prompts, enter `base_the_ville_isabella_maria_klaus` as the source and an unused name such as `gemini-three-agent-first-step` as the new simulation. Open [the local simulator](http://127.0.0.1:8000/simulator_home), keep the tab open, and enter `run 1` at the backend prompt.
+4. Read the step summary, enter `usage` for session totals, then enter `fin` to save and finish. If a hard limit stops the step, the summary retains the spent attempts and `fin` saves the last completed state. Check AI Studio usage and quota before considering another run.
 
-    run <step-count>
-Note that you will want to replace `<step-count>` above with an integer indicating the number of game steps you want to simulate. For instance, if you want to simulate 100 game steps, you should input `run 100`. One game step represents 10 seconds in the game.
+### Reading prompt diagnostics
 
+A successful HTTP request can still return unusable model text. The backend prints the prompt function, attempt number, and validation reason when the answer cannot be used. If validation runs out of attempts, it logs that it is using the prompt's fallback. Transport, quota, and local budget errors stop the step and trigger rollback. Use the existing `usage` command to see dispatched requests, and include the validation messages or traceback when reporting a problem.
 
-Your simulation should be running, and you will see the agents moving on the map in your browser. Once the simulation finishes running, the "Enter option" prompt will re-appear. At this point, you can simulate more steps by re-entering the run command with your desired game steps, exit the simulation without saving by typing `exit`, or save and exit by typing `fin`.
+### Map controls
 
-The saved simulation can be accessed the next time you run the simulation server by providing the name of your simulation as the forked simulation. This will allow you to restart your simulation from the point where you left off.
+The live simulator and standard replay show the simulation date and time above the map. The clock advances when a movement frame finishes. Each agent with a bundled sprite sheet uses their own directional appearance and walking animation.
+
+- Scroll over the map to zoom around the pointer. Use **Zoom in** or **Zoom out** to zoom around the center of the view.
+- Select **Fit entire map** to see the whole town or **Reset camera** to return to the original view.
+- Click and drag the map or use the arrow keys to pan. Toggle **Show names** to display or hide the labels above the agents.
+
+To check these controls against the saved live run, start only Django on loopback and open [gemini-second-live-02 replay at step 0](http://127.0.0.1:8000/replay/gemini-second-live-02/0/). Watch the clock change from `00:00:00` to `00:00:10` as the first frame finishes. Check the three appearances, then toggle names and try zooming and dragging while watching label alignment. Standard replay reads saved movement without posting environment updates.
+
+The saved replay passed all eight manual browser checks covering map load, the three distinct appearances, name visibility and alignment during zoom and pan, fit, reset, and the clock transition. Sustained walking animations and extended autonomous runs still need manual verification.
+
+### Resume the verified step-1 checkpoint
+
+Use the PowerShell launch procedure above with the existing Gemini model, 768-dimensional embeddings, and current limits. At the backend prompts, enter `gemini-second-live-02` as the source and an unused name such as `gemini-second-live-02-resume-01` as the destination. Open the live simulator and confirm it shows February 13, 2023, 00:00:10. Enter `run 1`, capture the step output and `usage`, then enter `fin`. The new fork should contain `movement/1.json`, `environment/2.json`, and a checkpoint at step 2, 00:00:20. To review only this movement afterward, open standard replay for the new fork at step 1.
+
+### API budgets and terminal summaries
+
+Both `GEMINI_GENERATION_` and `GEMINI_EMBEDDING_` accept the following suffixes.
+
+| Suffix | Scope |
+| --- | --- |
+| `SESSION_REQUESTS` | All dispatched attempts of that operation in this backend process |
+| `STEP_REQUESTS` | All dispatched attempts of that operation for this simulation and step number, including earlier rolled-back tries in the same process |
+| `RPM` | Dispatched attempts of that operation and model in the last 60 seconds |
+
+An unset limit has no local cap. A zero limit blocks dispatch in that scope. Retries consume the same caps as first attempts. Cache hits consume no request budget. A positive RPM limit pauses until the oldest attempt leaves the rolling 60-second window. Session and step limits stop dispatch immediately. Request counters reset when the process exits, so these limits complement the project's quotas in AI Studio. The backend reports API-provided token counts when present and does not enforce a token or daily project cap.
 
 ### Step 4. Replaying a Simulation
 You can replay a simulation that you have already run simply by having your environment server running and navigating to the following address in your browser: `http://localhost:8000/replay/<simulation-name>/<starting-time-step>`. Please make sure to replace `<simulation-name>` with the name of the simulation you want to replay, and `<starting-time-step>` with the integer time-step from which you wish to start the replay.
@@ -82,7 +148,7 @@ To start the demo, go to the following address on your browser: `http://localhos
 [http://localhost:8000/demo/July1_the_ville_isabella_maria_klaus-step-3-20/1/3/](http://localhost:8000/demo/July1_the_ville_isabella_maria_klaus-step-3-20/1/3/)
 
 ### Tips
-We've noticed that OpenAI's API can hang when it reaches the hourly rate limit. When this happens, you may need to restart your simulation. For now, we recommend saving your simulation often as you progress to ensure that you lose as little of the simulation as possible when you do need to stop and rerun it. Running these simulations, at least as of early 2023, could be somewhat costly, especially when there are many agents in the environment.
+Gemini quota errors can stop a run. The backend rolls back the failed step and lets you save the last completed state with `fin`.
 
 ## <img src="https://joonsungpark.s3.amazonaws.com:443/static/assets/characters/profile/Maria_Lopez.png" alt="Generative Maria">   Simulation Storage Location
 All simulations that you save will be located in `environment/frontend_server/storage`, and all compressed demos will be located in `environment/frontend_server/compressed_storage`. 
