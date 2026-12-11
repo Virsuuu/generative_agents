@@ -1,0 +1,155 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Greet customers warmly and help them settle in) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\u23f0\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        128,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "Working on his gentrification research paper at the library (Review research notes and sources) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        92,
+        67
+      ],
+      "pronunciatio": "\ud83e\uddf3\ud83c\udfeb",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        117,
+        50
+      ],
+      "pronunciatio": "\ud83e\uddf3\ud83c\udfeb",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College and get settled) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        90,
+        74
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon @ <persona> John Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, how's the philosophy class preparation going? Do you have a moment to talk?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks! I\u2019m getting the philosophy materials ready, and I have a moment to talk. How are things at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "Things are going well at the pharmacy\u2014it's been a steady morning helping customers. I'm hoping to take a quick break at Hobbs Cafe later. What materials are you getting ready for class?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m organizing the readings and discussion questions for today\u2019s philosophy class. Hobbs Cafe sounds nice\u2014I may stop by during my break too. What are you hoping to get there?"
+        ],
+        [
+          "John Lin",
+          "Probably a coffee and a small snack. If your break lines up with mine, it\u2019d be nice to see you there around noon. I hope the class prep goes smoothly!"
+        ],
+        [
+          "Mei Lin",
+          "Thanks! The prep is going smoothly. I\u2019m planning to stop by Hobbs Cafe around noon, so it would be lovely to see you there. Enjoy your coffee and snack!"
+        ],
+        [
+          "John Lin",
+          "That sounds great, Mei. I\u2019ll see you at Hobbs Cafe around noon\u2014good luck with the class!"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        38,
+        55
+      ],
+      "pronunciatio": "\ud83d\udcd6\u2615",
+      "description": "Reading at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        111,
+        54
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83d\udcda",
+      "description": "Attending chemistry classes or working on coursework @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        74
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon @ <persona> Mei Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, how's the philosophy class preparation going? Do you have a moment to talk?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks! I\u2019m getting the philosophy materials ready, and I have a moment to talk. How are things at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "Things are going well at the pharmacy\u2014it's been a steady morning helping customers. I'm hoping to take a quick break at Hobbs Cafe later. What materials are you getting ready for class?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m organizing the readings and discussion questions for today\u2019s philosophy class. Hobbs Cafe sounds nice\u2014I may stop by during my break too. What are you hoping to get there?"
+        ],
+        [
+          "John Lin",
+          "Probably a coffee and a small snack. If your break lines up with mine, it\u2019d be nice to see you there around noon. I hope the class prep goes smoothly!"
+        ],
+        [
+          "Mei Lin",
+          "Thanks! The prep is going smoothly. I\u2019m planning to stop by Hobbs Cafe around noon, so it would be lovely to see you there. Enjoy your coffee and snack!"
+        ],
+        [
+          "John Lin",
+          "That sounds great, Mei. I\u2019ll see you at Hobbs Cafe around noon\u2014good luck with the class!"
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        71,
+        66
+      ],
+      "pronunciatio": "\u2615\ufe0f\ud83d\ude0c",
+      "description": "Taking a break at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:01:50"
+  }
+}

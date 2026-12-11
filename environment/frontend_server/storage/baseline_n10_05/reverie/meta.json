@@ -1,0 +1,20 @@
+{
+  "fork_sim_code": "study_n10_10am",
+  "start_date": "February 13, 2023",
+  "curr_time": "February 13, 2023, 12:26:40",
+  "sec_per_step": 10,
+  "maze_name": "the_ville",
+  "persona_names": [
+    "Isabella Rodriguez",
+    "Maria Lopez",
+    "Klaus Mueller",
+    "Eddy Lin",
+    "Ayesha Khan",
+    "Mei Lin",
+    "Sam Moore",
+    "Wolfgang Schulz",
+    "John Lin",
+    "Tom Moreno"
+  ],
+  "step": 880
+}

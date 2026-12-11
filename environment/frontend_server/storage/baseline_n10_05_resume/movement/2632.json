@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\ud83e\uddf9\u2615",
+      "description": "Serving customers and helping them feel at home (Clear tables and refresh the cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83e\uddee\ud83e\udd14",
+      "description": "working on physics coursework (Check calculations and revisit difficult problems)   @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        131,
+        45
+      ],
+      "pronunciatio": "\ud83e\uddf3\ud83d\udecb\ufe0f",
+      "description": "Returning home and unwinding (Put away belongings and get comfortable) @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:closet",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        95,
+        74
+      ],
+      "pronunciatio": "\ud83c\udfbc\ud83c\udfb6",
+      "description": "Working on his composition project (Develop melodic and harmonic ideas) @ the Ville:Lin family's house:Eddy Lin's bedroom:desk",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        122,
+        22
+      ],
+      "pronunciatio": "\ud83d\udd0d\ud83d\udee0\ufe0f",
+      "description": "Reviewing writing coursework and preparing for tomorrow (Identify key concepts and areas needing improvement) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        69
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83d\udc65",
+      "description": "Having dinner with John and Eddy (Eat dinner with John and Eddy) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udecb\ufe0f\u2764",
+      "description": "Reading or enjoying a quiet evening with Jennifer (Read quietly together) (Settle in together after dinner) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        122,
+        47
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f",
+      "description": "Eating dinner (Eat dinner) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        69
+      ],
+      "pronunciatio": "\ud83d\udc6b\u23f0",
+      "description": "Spending time with Mei and Eddy (Spend focused time together) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        66
+      ],
+      "pronunciatio": "\ud83c\udf73\ud83d\udc69",
+      "description": "spending the evening at home with Jane (Prepare and eat dinner with Jane) (Prepare dinner with Jane) @ the Ville:Moreno family's house:kitchen:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 17:18:40"
+  }
+}

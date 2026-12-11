@@ -1,0 +1,325 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83d\udcb3\ud83e\uddf9",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Process payments and keep the counter tidy) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        77,
+        32
+      ],
+      "pronunciatio": "\ud83d\udca5\ud83c\udfa7",
+      "description": "Having lunch and taking a study break at Hobbs Cafe (conversing about Mei Lin and Maria Lopez discussing how system boundaries and time intervals help determine whether external impulse can be neglected in collision problems, alongside Eddy\u2019s comparison of music transitions using neutral, blind listener feedback and varied listening order) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        81,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Klaus Mueller discussing how to gather and interpret feedback carefully\u2014Klaus on comparing rent and displacement data with residents\u2019 accounts while protecting privacy and preserving context, and Eddy on testing musical transitions through open-ended, order-aware listening. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey Klaus, good to see you. How\u2019s your paper coming along? I remember you\u2019re trying to connect the rent data with residents\u2019 accounts while protecting their privacy\u2014how are you approaching that?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey, good to see you too! It\u2019s coming along. I\u2019m comparing rent and displacement trends with residents\u2019 accounts, but I\u2019m trying not to let the numbers flatten people\u2019s experiences. I\u2019ll keep identifying details out and make room for residents to explain what the changes meant to them. How\u2019s your studying going\u2014are you still working on that musical transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yeah, I\u2019m still refining it. I\u2019ve been getting classmates to listen without telling them what changed, then asking whether the transition feels natural and recognizable. Your approach of giving people room to explain their experiences makes me think I should listen carefully to what they notice rather than steer their answers. How are you checking that you\u2019ve represented residents\u2019 accounts fairly?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing residents\u2019 accounts with the broader rent and displacement patterns, but I\u2019m careful not to treat the data as a verdict on anyone\u2019s experience. I\u2019ll keep their identities private, preserve the context around what they say, and check that I haven\u2019t imposed my own interpretation. Your blind-listening approach sounds similar\u2014let people tell you what they hear before you suggest what they should hear."
+        ],
+        [
+          "Eddy Lin",
+          "That makes sense\u2014context can change how a comment is understood, just as a musical transition can feel different depending on what comes before it. Do you have a way of checking with residents that you\u2019ve captured their meaning accurately without putting pressure on them?"
+        ],
+        [
+          "Klaus Mueller",
+          "I could share a brief, anonymized summary of what I understood and invite residents to correct it if they want\u2014making clear there\u2019s no obligation and that they can skip anything. I\u2019d also avoid including details that could identify them. For your listeners, maybe you could ask what they noticed in their own words before offering your interpretation. What kind of feedback has been most useful so far?"
+        ],
+        [
+          "Eddy Lin",
+          "The most useful feedback has been when classmates describe what they noticed in their own words before I explain the changes. I\u2019m comparing a gradual motif entrance with a version where the ambient texture lingers, and asking whether the handoff feels natural and whether the motif still feels recognizable. I\u2019ll try varying the order so the comparison doesn\u2019t steer their reactions. Your idea of an optional, anonymized summary check sounds thoughtful\u2014does that fit the way you\u2019re gathering residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, it fits\u2014as long as I make it clear the summary check is optional and doesn\u2019t require anyone to revisit anything they\u2019d rather leave private. I\u2019d keep it brief and anonymized, and invite corrections without suggesting what the account should mean. Varying the order of your versions sounds like a good way to reduce steering, too. Have you noticed whether the order changes what listeners say?"
+        ],
+        [
+          "Eddy Lin",
+          "I haven\u2019t compared the orders yet, so I can\u2019t say whether they change the feedback. I\u2019ll keep track of which version listeners hear first and see whether their descriptions shift. It seems similar to checking whether the way you present the data affects how residents\u2019 accounts are understood. What will you do if an account and the broader rent trends seem to point in different directions?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d treat the mismatch as something to investigate, not a reason to dismiss either the data or someone\u2019s account. The rent figures may cover a different time period or area, and they might not capture things like fees, housing quality, or a person\u2019s specific circumstances. I\u2019d check those limits, preserve the context of the account, and explain the difference honestly rather than forcing the two to agree. If it felt appropriate, I could invite the resident to clarify, with no pressure. It sounds like tracking which version listeners hear first could help you spot a similar kind of mismatch\u2014what would you do if their impressions differed sharply?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019d keep both reactions rather than trying to force a consensus. I\u2019d ask what each listener noticed, check which version they heard first, and see whether the difference points to a particular cue in the transition. If order seems to matter, I can test again with the order reversed. That way I can use the feedback without assuming one response is the right one. Your approach to treating a mismatch as something to investigate feels useful here too."
+        ],
+        [
+          "Klaus Mueller",
+          "That sounds like a careful way to learn from the differences without treating either reaction as wrong. Looking for the cue behind them\u2014and then reversing the order if needed\u2014should help you separate the transition itself from the listening setup. I\u2019ll keep that in mind when I\u2019m comparing accounts with the data. What cue are you most curious to see whether listeners notice?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m most curious whether they notice the motif beginning to emerge gradually or the ambient texture lingering underneath it. I\u2019ll ask what they heard in their own words first, then compare that with which version they heard first. It\u2019ll be interesting to see whether one cue makes the handoff feel more natural without losing the motif\u2019s familiar feel."
+        ],
+        [
+          "Klaus Mueller",
+          "That\u2019s a useful distinction: listeners might recognize the motif because it gradually emerges, or because the lingering texture gives it a familiar backdrop. Asking when they first notice it could help you tell those apart. I\u2019m curious\u2014do you have a favorite of the two versions yourself, or are you trying to stay neutral until you\u2019ve heard their feedback?"
+        ],
+        [
+          "Eddy Lin",
+          "I have a slight preference for the gradual entrance\u2014it feels reassuring to me\u2014but I\u2019m trying to stay open until I hear what listeners notice on their own. I\u2019ll keep my preference separate from their feedback and see whether the order affects their impressions. When you review your summaries, how do you keep your own expectations from shaping what you think residents mean?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m trying to make my expectations visible rather than pretending I don\u2019t have any. I can note them before reviewing the accounts, separate what a resident said from my interpretation, and go back to the surrounding context when I\u2019m unsure. I\u2019d also ask someone else to review a few anonymized summaries for places where my assumptions may be showing. Keeping your preference for the gradual entrance separate from listeners\u2019 first reactions seems like a similar kind of check. What will you do if their feedback challenges what you hear in the transition?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Klaus Mueller discussing how to gather and interpret feedback carefully\u2014Klaus on comparing rent and displacement data with residents\u2019 accounts while protecting privacy and preserving context, and Eddy on testing musical transitions through open-ended, order-aware listening. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey Klaus, good to see you. How\u2019s your paper coming along? I remember you\u2019re trying to connect the rent data with residents\u2019 accounts while protecting their privacy\u2014how are you approaching that?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey, good to see you too! It\u2019s coming along. I\u2019m comparing rent and displacement trends with residents\u2019 accounts, but I\u2019m trying not to let the numbers flatten people\u2019s experiences. I\u2019ll keep identifying details out and make room for residents to explain what the changes meant to them. How\u2019s your studying going\u2014are you still working on that musical transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yeah, I\u2019m still refining it. I\u2019ve been getting classmates to listen without telling them what changed, then asking whether the transition feels natural and recognizable. Your approach of giving people room to explain their experiences makes me think I should listen carefully to what they notice rather than steer their answers. How are you checking that you\u2019ve represented residents\u2019 accounts fairly?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing residents\u2019 accounts with the broader rent and displacement patterns, but I\u2019m careful not to treat the data as a verdict on anyone\u2019s experience. I\u2019ll keep their identities private, preserve the context around what they say, and check that I haven\u2019t imposed my own interpretation. Your blind-listening approach sounds similar\u2014let people tell you what they hear before you suggest what they should hear."
+        ],
+        [
+          "Eddy Lin",
+          "That makes sense\u2014context can change how a comment is understood, just as a musical transition can feel different depending on what comes before it. Do you have a way of checking with residents that you\u2019ve captured their meaning accurately without putting pressure on them?"
+        ],
+        [
+          "Klaus Mueller",
+          "I could share a brief, anonymized summary of what I understood and invite residents to correct it if they want\u2014making clear there\u2019s no obligation and that they can skip anything. I\u2019d also avoid including details that could identify them. For your listeners, maybe you could ask what they noticed in their own words before offering your interpretation. What kind of feedback has been most useful so far?"
+        ],
+        [
+          "Eddy Lin",
+          "The most useful feedback has been when classmates describe what they noticed in their own words before I explain the changes. I\u2019m comparing a gradual motif entrance with a version where the ambient texture lingers, and asking whether the handoff feels natural and whether the motif still feels recognizable. I\u2019ll try varying the order so the comparison doesn\u2019t steer their reactions. Your idea of an optional, anonymized summary check sounds thoughtful\u2014does that fit the way you\u2019re gathering residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, it fits\u2014as long as I make it clear the summary check is optional and doesn\u2019t require anyone to revisit anything they\u2019d rather leave private. I\u2019d keep it brief and anonymized, and invite corrections without suggesting what the account should mean. Varying the order of your versions sounds like a good way to reduce steering, too. Have you noticed whether the order changes what listeners say?"
+        ],
+        [
+          "Eddy Lin",
+          "I haven\u2019t compared the orders yet, so I can\u2019t say whether they change the feedback. I\u2019ll keep track of which version listeners hear first and see whether their descriptions shift. It seems similar to checking whether the way you present the data affects how residents\u2019 accounts are understood. What will you do if an account and the broader rent trends seem to point in different directions?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d treat the mismatch as something to investigate, not a reason to dismiss either the data or someone\u2019s account. The rent figures may cover a different time period or area, and they might not capture things like fees, housing quality, or a person\u2019s specific circumstances. I\u2019d check those limits, preserve the context of the account, and explain the difference honestly rather than forcing the two to agree. If it felt appropriate, I could invite the resident to clarify, with no pressure. It sounds like tracking which version listeners hear first could help you spot a similar kind of mismatch\u2014what would you do if their impressions differed sharply?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019d keep both reactions rather than trying to force a consensus. I\u2019d ask what each listener noticed, check which version they heard first, and see whether the difference points to a particular cue in the transition. If order seems to matter, I can test again with the order reversed. That way I can use the feedback without assuming one response is the right one. Your approach to treating a mismatch as something to investigate feels useful here too."
+        ],
+        [
+          "Klaus Mueller",
+          "That sounds like a careful way to learn from the differences without treating either reaction as wrong. Looking for the cue behind them\u2014and then reversing the order if needed\u2014should help you separate the transition itself from the listening setup. I\u2019ll keep that in mind when I\u2019m comparing accounts with the data. What cue are you most curious to see whether listeners notice?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m most curious whether they notice the motif beginning to emerge gradually or the ambient texture lingering underneath it. I\u2019ll ask what they heard in their own words first, then compare that with which version they heard first. It\u2019ll be interesting to see whether one cue makes the handoff feel more natural without losing the motif\u2019s familiar feel."
+        ],
+        [
+          "Klaus Mueller",
+          "That\u2019s a useful distinction: listeners might recognize the motif because it gradually emerges, or because the lingering texture gives it a familiar backdrop. Asking when they first notice it could help you tell those apart. I\u2019m curious\u2014do you have a favorite of the two versions yourself, or are you trying to stay neutral until you\u2019ve heard their feedback?"
+        ],
+        [
+          "Eddy Lin",
+          "I have a slight preference for the gradual entrance\u2014it feels reassuring to me\u2014but I\u2019m trying to stay open until I hear what listeners notice on their own. I\u2019ll keep my preference separate from their feedback and see whether the order affects their impressions. When you review your summaries, how do you keep your own expectations from shaping what you think residents mean?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m trying to make my expectations visible rather than pretending I don\u2019t have any. I can note them before reviewing the accounts, separate what a resident said from my interpretation, and go back to the surrounding context when I\u2019m unsure. I\u2019d also ask someone else to review a few anonymized summaries for places where my assumptions may be showing. Keeping your preference for the gradual entrance separate from listeners\u2019 first reactions seems like a similar kind of check. What will you do if their feedback challenges what you hear in the transition?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        123,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "Studying at the library and researching language in Shakespeare\u2019s plays (Compare passages and note recurring patterns) @ the Ville:Oak Hill College:library:bookshelf",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        113,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hi Mei! Heading home? I was curious about your discussion with Maria on system boundaries in collision problems\u2014and Eddy\u2019s blind feedback on musical transitions. How did it go?"
+        ],
+        [
+          "Mei Lin",
+          "Hi, Wolfgang! Yes, I\u2019m heading home. Maria and I talked about choosing a system boundary and time interval carefully to see whether external impulse can be neglected. Eddy\u2019s testing musical transitions with neutral, blind feedback and varying the listening order\u2014small changes in how we gather evidence can really shape our judgment. How are your chemistry studies going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re going well, thanks! I\u2019ve been reviewing how the substrate, reagents, solvent, and temperature affect whether an SN2 or E2 pathway is more likely. It\u2019s a bit like choosing the right system boundary\u2014you have to weigh the relevant conditions rather than rely on one rule. How do you think Maria\u2019s approach helps students avoid overlooking important factors?"
+        ],
+        [
+          "Mei Lin",
+          "It helps them state exactly what they\u2019re analyzing and over what time interval, then check whether outside forces could meaningfully change the momentum. That makes the assumptions visible instead of letting a familiar rule do all the work. It\u2019s much like your SN2/E2 comparison: the conditions tell you which factors matter. Which condition has been trickiest for you to weigh?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "The reagent\u2019s strength and bulk can be tricky to weigh, especially when the substrate could support either pathway. A strong, bulky base can favor E2, while a good nucleophile and a suitable substrate may favor SN2, but solvent and temperature can shift the balance too. I\u2019ve been trying to compare all the conditions before deciding. Does Maria use a similar checklist when she sets up a collision problem?"
+        ],
+        [
+          "Mei Lin",
+          "From what we discussed, yes\u2014Maria starts by defining the system and the time interval, then checks whether external forces could cause a meaningful impulse. It\u2019s a useful checklist because it makes the assumptions explicit before applying a familiar rule. In your chemistry comparisons, do you have a particular order for checking substrate, reagent, solvent, and temperature?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually start with the substrate, since its structure limits which pathways are plausible. Then I compare the reagent\u2019s nucleophilicity and basicity\u2014and whether it\u2019s bulky\u2014before checking the solvent and temperature. I try to weigh those conditions together and flag uncertainty if something important is missing. Does that order sound similar to how Maria approaches the collision problems?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, that sounds similar. Maria first defines what\u2019s in the system and the time interval, then weighs whether outside forces matter\u2014much like you start with the substrate and then consider the other conditions together. In both cases, making the assumptions visible helps avoid applying a rule too quickly. When the conditions point toward different pathways, how do you decide which evidence to give the most weight?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I give the most weight to the factors that most strongly constrain the mechanism\u2014often the substrate first, then whether the reagent is acting mainly as a nucleophile or a bulky base. Solvent and temperature help refine the prediction, but if they point in different directions, I\u2019d explain the competing evidence rather than claim certainty. For example, with 2-bromobutane, ethoxide may support substitution, while bulky tert-butoxide, especially with heat, tends to favor E2. What kind of evidence does Maria find most useful when outside forces are borderline?"
+        ],
+        [
+          "Mei Lin",
+          "She\u2019d look at the external forces acting during the chosen interval and estimate whether their impulse is large enough to noticeably change the system\u2019s momentum. If it\u2019s borderline, she should state the uncertainty and avoid treating momentum as perfectly conserved without qualification. That seems like your approach of weighing competing evidence rather than forcing a definite answer."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That makes sense\u2014estimating the impulse over a clearly defined interval lets you explain why the approximation is reasonable, or where it becomes uncertain. It\u2019s a good reminder that in chemistry, too, I should show how the evidence supports a pathway instead of just naming one. Thanks for talking it through, Mei. What\u2019s your next step with the discussion?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019ll take that idea back to my students: explain what the evidence supports, make assumptions clear, and acknowledge uncertainty when it remains. I should get home now, but I\u2019m glad we talked it through. Good luck with your chemistry studies!"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        40,
+        60
+      ],
+      "pronunciatio": "\ud83d\udcf8\ud83d\udcad",
+      "description": "spending time with Jennifer (Look through photos and reminisce about their life together) @ the Ville:Moore family's house:main room:common room sofa",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions @ <persona> Mei Lin",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hi Mei! Heading home? I was curious about your discussion with Maria on system boundaries in collision problems\u2014and Eddy\u2019s blind feedback on musical transitions. How did it go?"
+        ],
+        [
+          "Mei Lin",
+          "Hi, Wolfgang! Yes, I\u2019m heading home. Maria and I talked about choosing a system boundary and time interval carefully to see whether external impulse can be neglected. Eddy\u2019s testing musical transitions with neutral, blind feedback and varying the listening order\u2014small changes in how we gather evidence can really shape our judgment. How are your chemistry studies going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re going well, thanks! I\u2019ve been reviewing how the substrate, reagents, solvent, and temperature affect whether an SN2 or E2 pathway is more likely. It\u2019s a bit like choosing the right system boundary\u2014you have to weigh the relevant conditions rather than rely on one rule. How do you think Maria\u2019s approach helps students avoid overlooking important factors?"
+        ],
+        [
+          "Mei Lin",
+          "It helps them state exactly what they\u2019re analyzing and over what time interval, then check whether outside forces could meaningfully change the momentum. That makes the assumptions visible instead of letting a familiar rule do all the work. It\u2019s much like your SN2/E2 comparison: the conditions tell you which factors matter. Which condition has been trickiest for you to weigh?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "The reagent\u2019s strength and bulk can be tricky to weigh, especially when the substrate could support either pathway. A strong, bulky base can favor E2, while a good nucleophile and a suitable substrate may favor SN2, but solvent and temperature can shift the balance too. I\u2019ve been trying to compare all the conditions before deciding. Does Maria use a similar checklist when she sets up a collision problem?"
+        ],
+        [
+          "Mei Lin",
+          "From what we discussed, yes\u2014Maria starts by defining the system and the time interval, then checks whether external forces could cause a meaningful impulse. It\u2019s a useful checklist because it makes the assumptions explicit before applying a familiar rule. In your chemistry comparisons, do you have a particular order for checking substrate, reagent, solvent, and temperature?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually start with the substrate, since its structure limits which pathways are plausible. Then I compare the reagent\u2019s nucleophilicity and basicity\u2014and whether it\u2019s bulky\u2014before checking the solvent and temperature. I try to weigh those conditions together and flag uncertainty if something important is missing. Does that order sound similar to how Maria approaches the collision problems?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, that sounds similar. Maria first defines what\u2019s in the system and the time interval, then weighs whether outside forces matter\u2014much like you start with the substrate and then consider the other conditions together. In both cases, making the assumptions visible helps avoid applying a rule too quickly. When the conditions point toward different pathways, how do you decide which evidence to give the most weight?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I give the most weight to the factors that most strongly constrain the mechanism\u2014often the substrate first, then whether the reagent is acting mainly as a nucleophile or a bulky base. Solvent and temperature help refine the prediction, but if they point in different directions, I\u2019d explain the competing evidence rather than claim certainty. For example, with 2-bromobutane, ethoxide may support substitution, while bulky tert-butoxide, especially with heat, tends to favor E2. What kind of evidence does Maria find most useful when outside forces are borderline?"
+        ],
+        [
+          "Mei Lin",
+          "She\u2019d look at the external forces acting during the chosen interval and estimate whether their impulse is large enough to noticeably change the system\u2019s momentum. If it\u2019s borderline, she should state the uncertainty and avoid treating momentum as perfectly conserved without qualification. That seems like your approach of weighing competing evidence rather than forcing a definite answer."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That makes sense\u2014estimating the impulse over a clearly defined interval lets you explain why the approximation is reasonable, or where it becomes uncertain. It\u2019s a good reminder that in chemistry, too, I should show how the evidence supports a pathway instead of just naming one. Thanks for talking it through, Mei. What\u2019s your next step with the discussion?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019ll take that idea back to my students: explain what the evidence supports, make assumptions clear, and acknowledge uncertainty when it remains. I should get home now, but I\u2019m glad we talked it through. Good luck with your chemistry studies!"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83e\ude7a",
+      "description": "Helping customers at the pharmacy counter (Prepare and dispense medications) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        78,
+        51
+      ],
+      "pronunciatio": "\ud83c\udfea\ud83e\uddf9",
+      "description": "Helping customers at the grocery counter and managing store operations (Handle store operations and organize supplies) (Handle store operations and tidy the counter) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:50:10"
+  }
+}

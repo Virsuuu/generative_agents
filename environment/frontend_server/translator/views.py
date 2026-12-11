@@ -102,6 +102,14 @@ def UIST_Demo(request):
   return demo(request, "March20_the_ville_n25_UIST_RUN-step-1-141", 2160, play_speed="3")
 
 
+def simulation_time_at_step(sim_code, step):
+  with open(f"storage/{sim_code}/reverie/meta.json") as meta_file:
+    meta = json.load(meta_file)
+  saved_time = datetime.datetime.strptime(meta["curr_time"], "%B %d, %Y, %H:%M:%S")
+  elapsed = datetime.timedelta(seconds=(step - meta["step"]) * meta["sec_per_step"])
+  return (saved_time + elapsed).strftime("%B %d, %Y, %H:%M:%S")
+
+
 def home(request):
   f_curr_sim_code = "temp_storage/curr_sim_code.json"
   f_curr_step = "temp_storage/curr_step.json"
@@ -142,6 +150,7 @@ def home(request):
 
   context = {"sim_code": sim_code,
              "step": step, 
+             "current_time": simulation_time_at_step(sim_code, step),
              "persona_names": persona_names,
              "persona_init_pos": persona_init_pos,
              "mode": "simulate"}
@@ -176,6 +185,7 @@ def replay(request, sim_code, step):
 
   context = {"sim_code": sim_code,
              "step": step,
+             "current_time": simulation_time_at_step(sim_code, step),
              "persona_names": persona_names,
              "persona_init_pos": persona_init_pos, 
              "mode": "replay"}

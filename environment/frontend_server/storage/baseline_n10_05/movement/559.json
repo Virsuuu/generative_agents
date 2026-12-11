@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi, Sam! Enjoying your reading? Can I get you anything while you\u2019re here?"
+        ],
+        [
+          "Sam Moore",
+          "I am, thanks, Isabella. A fresh coffee would be lovely when you have a moment\u2014no rush, I can see you\u2019re busy."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Of course, Sam\u2014I\u2019ll bring you a fresh coffee right over. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading Hamlet. The wordplay still gets me, but I\u2019ve been thinking about how his wit might be a shield for his grief and fear. It\u2019s a fine book to revisit over coffee."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a thoughtful way to read him, Sam. His wit does seem to cover a lot of pain. I\u2019ll bring your coffee right over\u2014what part of Hamlet has you thinking about that today?"
+        ],
+        [
+          "Sam Moore",
+          "The \u201cTo be, or not to be\u201d soliloquy, mostly. Beneath all that clever wordplay, he sounds frightened and uncertain\u2014like he\u2019s trying to joke his way around what hurts. A young friend of mine made me see it that way. What do you think: does Hamlet ever let Horatio see the real weight of it?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think he does, especially near the end, when he trusts Horatio with the story and asks him to live on and tell it. Maybe that\u2019s when the wit finally gives way to something more honest. Your young friend sounds like they offered you a thoughtful perspective\u2014what did they notice in Hamlet that stayed with you?"
+        ],
+        [
+          "Sam Moore",
+          "She noticed that his jokes and wordplay seem to hide his grief and his fear of acting. And she thought Horatio might have helped him open up sooner, since he was the one Hamlet trusted at the end. It gave me a new way to look at the play\u2014thank you for asking, Isabella."
+        ],
+        [
+          "Isabella Rodriguez",
+          "I can see why that stayed with you. It\u2019s wonderful when someone helps you notice a new side of a play. Would you and your friend talk about Hamlet often?"
+        ],
+        [
+          "Sam Moore",
+          "We do, when we get the chance. Her way of reading Hamlet has given me plenty to think about\u2014good company and a good book can both surprise you. Do you enjoy Shakespeare yourself, Isabella?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I do, though I\u2019m more of an occasional reader. I love hearing how a play can reveal something new through conversation. Is there another passage you and your friend especially enjoy discussing?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve always liked \u201cThe readiness is all.\u201d It sounds like Hamlet has finally made peace with uncertainty, though I wonder whether he truly believes it. My friend and I come back to that line often. Is there a Shakespeare passage you especially enjoy?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ve always liked \u201cIf music be the food of love, play on\u201d\u2014it\u2019s such a lovely way to begin a thought about longing. But \u201cThe readiness is all\u201d is a powerful line, too. Do you think Hamlet has truly found peace by then?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m not sure he\u2019s found peace so much as learned to accept what he can\u2019t control. At sea, you learn readiness doesn\u2019t mean you aren\u2019t afraid\u2014it means you face what comes with your shipmates beside you. Perhaps Hamlet reaches something like that at last. What do you think?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That makes sense, Sam. Readiness doesn\u2019t have to mean the fear disappears\u2014having someone you trust beside you can make facing it possible. Maybe Horatio gives Hamlet that kind of company, even if he can\u2019t take away the uncertainty. Would you say your time at sea changed how you read their friendship?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, you learn that trust is built in the small moments\u2014someone keeping watch, lending a hand, or simply staying beside you when the weather turns. That\u2019s why Horatio\u2019s loyalty feels so important to me; he may not quiet Hamlet\u2019s fears, but he gives him someone to face them with. Have you ever had a friendship that changed how you understood a story?"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        77,
+        29
+      ],
+      "pronunciatio": "\ud83d\udcda\u269b\ufe0f",
+      "description": "Studying physics at Hobbs Cafe (Review physics notes and concepts) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        49
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83c\udfd9",
+      "description": "Writing and organizing notes for the research paper (conversing about Maria Lopez and Klaus Mueller discussing her physics studies and his paper on gentrification\u2019s effects on low-income communities, including how he can respectfully seek voluntary perspectives from longtime residents and newcomers.) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciatio": "\ud83e\uddf9\ud83d\udeaa",
+      "description": "Eating lunch (Clear the table and leave) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\u2615\ud83d\ude0c",
+      "description": "Taking a break at Hobbs Cafe (Enjoy a relaxing cafe break) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        23
+      ],
+      "pronunciatio": "\ud83e\uddd1\u200d\ud83c\udfeb",
+      "description": "teaching philosophy at Oak Hill College (Guide a short in-class activity) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi, Sam! Enjoying your reading? Can I get you anything while you\u2019re here?"
+        ],
+        [
+          "Sam Moore",
+          "I am, thanks, Isabella. A fresh coffee would be lovely when you have a moment\u2014no rush, I can see you\u2019re busy."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Of course, Sam\u2014I\u2019ll bring you a fresh coffee right over. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading Hamlet. The wordplay still gets me, but I\u2019ve been thinking about how his wit might be a shield for his grief and fear. It\u2019s a fine book to revisit over coffee."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a thoughtful way to read him, Sam. His wit does seem to cover a lot of pain. I\u2019ll bring your coffee right over\u2014what part of Hamlet has you thinking about that today?"
+        ],
+        [
+          "Sam Moore",
+          "The \u201cTo be, or not to be\u201d soliloquy, mostly. Beneath all that clever wordplay, he sounds frightened and uncertain\u2014like he\u2019s trying to joke his way around what hurts. A young friend of mine made me see it that way. What do you think: does Hamlet ever let Horatio see the real weight of it?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think he does, especially near the end, when he trusts Horatio with the story and asks him to live on and tell it. Maybe that\u2019s when the wit finally gives way to something more honest. Your young friend sounds like they offered you a thoughtful perspective\u2014what did they notice in Hamlet that stayed with you?"
+        ],
+        [
+          "Sam Moore",
+          "She noticed that his jokes and wordplay seem to hide his grief and his fear of acting. And she thought Horatio might have helped him open up sooner, since he was the one Hamlet trusted at the end. It gave me a new way to look at the play\u2014thank you for asking, Isabella."
+        ],
+        [
+          "Isabella Rodriguez",
+          "I can see why that stayed with you. It\u2019s wonderful when someone helps you notice a new side of a play. Would you and your friend talk about Hamlet often?"
+        ],
+        [
+          "Sam Moore",
+          "We do, when we get the chance. Her way of reading Hamlet has given me plenty to think about\u2014good company and a good book can both surprise you. Do you enjoy Shakespeare yourself, Isabella?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I do, though I\u2019m more of an occasional reader. I love hearing how a play can reveal something new through conversation. Is there another passage you and your friend especially enjoy discussing?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve always liked \u201cThe readiness is all.\u201d It sounds like Hamlet has finally made peace with uncertainty, though I wonder whether he truly believes it. My friend and I come back to that line often. Is there a Shakespeare passage you especially enjoy?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ve always liked \u201cIf music be the food of love, play on\u201d\u2014it\u2019s such a lovely way to begin a thought about longing. But \u201cThe readiness is all\u201d is a powerful line, too. Do you think Hamlet has truly found peace by then?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m not sure he\u2019s found peace so much as learned to accept what he can\u2019t control. At sea, you learn readiness doesn\u2019t mean you aren\u2019t afraid\u2014it means you face what comes with your shipmates beside you. Perhaps Hamlet reaches something like that at last. What do you think?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That makes sense, Sam. Readiness doesn\u2019t have to mean the fear disappears\u2014having someone you trust beside you can make facing it possible. Maybe Horatio gives Hamlet that kind of company, even if he can\u2019t take away the uncertainty. Would you say your time at sea changed how you read their friendship?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, you learn that trust is built in the small moments\u2014someone keeping watch, lending a hand, or simply staying beside you when the weather turns. That\u2019s why Horatio\u2019s loyalty feels so important to me; he may not quiet Hamlet\u2019s fears, but he gives him someone to face them with. Have you ever had a friendship that changed how you understood a story?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        21
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83d\udcdd",
+      "description": "Attending classes and studying between sessions (Attend scheduled class and take notes) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\udcdd",
+      "description": "Opening the pharmacy counter and helping customers (Organize orders and update customer records) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        79,
+        46
+      ],
+      "pronunciatio": "\ud83d\udecd\ufe0f\ud83d\udce6",
+      "description": "Helping customers at the grocery counter and managing store operations (Restock shelves and organize merchandise) (Organize merchandise and straighten displays) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:33:10"
+  }
+}

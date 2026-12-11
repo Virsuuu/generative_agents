@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumor simulation metrics</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:56rem;margin:2rem auto;padding:0 1rem;color:#172233}
+h1,h2{line-height:1.2} h2{margin-top:2rem} table{width:100%;border-collapse:collapse}
+td,th{padding:.5rem;text-align:left;border-bottom:1px solid #d5dce3} th{background:#edf2f7}
+small{color:#425166} article{border-top:1px solid #d5dce3;margin-top:1.5rem}
+li{margin:.3rem 0} @media print{body{margin:0} h2{break-after:avoid}}
+</style>
+<body><main><h1>Rumor simulation metrics</h1>
+<p>Smallville rumor run ? 10 agents ? February 13, 2023 ? 10:00?18:00 simulated time</p>
+<h2 id="verify">How to verify this report</h2>
+<p>Open or extract the <a href="rumor_n10_01_resume_02.zip">simulation ZIP</a>. Run-file paths below are inside <code>rumor_n10_01_resume_02/</code>. Step filenames start at zero. In the project checkout, source links open the corresponding JSON files directly.</p>
+
+<ol>
+<li>Read <code>reverie/meta.json</code> to confirm the roster and 10-second step size.</li>
+<li>Read <code>environment/0.json</code> through <code>environment/2879.json</code> in numeric order. Compare each agent?s coordinates with the caf? table below. Count one entry on each outside-to-inside transition and 10 seconds for every inside position. Exclude Isabella for non-owner totals. First-entry times link to the matching position files.</li>
+<li>Use the matching <code>movement/&lt;step&gt;.json</code> file?s <code>meta.curr_time</code> for the time, and the <a href="rumor-conversations.html">conversation report</a> for episode counts and transcripts.</li>
+</ol>
+<details><summary>Hobbs Cafe tile coordinates</summary>
+<p>All bounds are inclusive. An agent is inside when the recorded <code>y</code> matches a row below and the <code>x</code> falls within one of that row?s listed ranges.</p>
+<table><thead><tr><th scope="col">y</th><th scope="col">x</th></tr></thead><tbody><tr><td>17?18</td><td>71?77, 80?84</td></tr><tr><td>19?26</td><td>71?84</td></tr></tbody></table>
+</details>
+
+<h2>Original files</h2>
+<ul>
+<li><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/reverie/meta.json">reverie/meta.json</a> for the final checkpoint and roster.</li>
+<li><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/0.json">environment/0.json</a> through <a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/2879.json">environment/2879.json</a> for recorded positions.</li>
+<li><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/movement/0.json">movement/0.json</a> through <a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/movement/2879.json">movement/2879.json</a> for activities and chat transcripts.</li>
+<li><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/reverie/initial_information.json">reverie/initial_information.json</a> for the rumor seed and recipient.</li>
+<li><code>reference-map/</code> in the ZIP contains the map grid, metadata, and sector definitions.</li>
+</ul>
+
+<h2>Summary</h2>
+<p>Sam Moore received the private memory ?New drink in cafe makes people sick? at the start. The simulation completed all 2,880 steps. Across all agents, 10 entered the caf? and made 16 visits.</p>
+<h2>Observed rumor spread</h2>
+<p>Sam first mentioned the rumor to Tom at 10:09:20 and told Isabella at 10:26:50. At 10:32:10, Isabella said the caf? had removed the drink from the menu. This is a statement in the dialogue. Caf? visits were measured from map positions.</p>
+<p>See the <a href="rumor-conversations.html#rumor-mentions">seven annotated episodes</a> for the original wording, speakers, and source steps.</p>
+<h2>Comparison with the baseline</h2>
+<table><thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">Rumor run</th></tr></thead><tbody><tr><th scope="row">Non-owner agents who entered</th><td>8 of 9</td><td>9 of 9</td></tr><tr><th scope="row">Non-owner visits</th><td>13</td><td>15</td></tr><tr><th scope="row">Non-owner total time inside</th><td>20:27:50</td><td>21:15:10</td></tr><tr><th scope="row">Sam Moore?s visits</th><td>2</td><td>3</td></tr><tr><th scope="row">Sam Moore?s time inside</th><td>6:33:10</td><td>5:36:00</td></tr><tr><th scope="row">Conversation episodes</th><td>47</td><td>52</td></tr><tr><th scope="row">Distinct participant pairs</th><td>31</td><td>35</td></tr><tr><th scope="row">Utterances</th><td>592</td><td>645</td></tr><tr><th scope="row">Episodes starting at Hobbs Cafe</th><td>27</td><td>32</td></tr><tr><th scope="row">Episodes starting outside Hobbs Cafe</th><td>20</td><td>20</td></tr></tbody></table>
+<p>Time inside is simulated time summed across agents, including overlapping visits. The figures describe these two runs.</p>
+<h2>Caf? activity by agent</h2>
+<table><thead><tr><th scope="col">Agent</th><th scope="col">Entries</th><th scope="col">Time inside</th><th scope="col">First entry</th></tr></thead><tbody><tr><th scope="row">Isabella Rodriguez (owner)</th><td>1</td><td>7:58:10</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/11.json">10:01:50</a></td></tr><tr><th scope="row">Maria Lopez</th><td>1</td><td>1:33:10</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/1749.json">14:51:30</a></td></tr><tr><th scope="row">Klaus Mueller</th><td>1</td><td>3:18:20</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/831.json">12:18:30</a></td></tr><tr><th scope="row">Eddy Lin</th><td>3</td><td>3:17:10</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/812.json">12:15:20</a></td></tr><tr><th scope="row">Ayesha Khan</th><td>1</td><td>1:07:40</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/430.json">11:11:40</a></td></tr><tr><th scope="row">Mei Lin</th><td>1</td><td>0:43:50</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/963.json">12:40:30</a></td></tr><tr><th scope="row">Sam Moore</th><td>3</td><td>5:36:00</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/161.json">10:26:50</a></td></tr><tr><th scope="row">Wolfgang Schulz</th><td>3</td><td>2:41:40</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/1206.json">13:21:00</a></td></tr><tr><th scope="row">John Lin</th><td>1</td><td>1:49:10</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/724.json">12:00:40</a></td></tr><tr><th scope="row">Tom Moreno</th><td>1</td><td>1:08:10</td><td><a href="../environment/frontend_server/storage/rumor_n10_01_resume_02/environment/166.json">10:27:40</a></td></tr></tbody></table>
+</main></body></html>

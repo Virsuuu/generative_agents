@@ -1,0 +1,536 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    78,
+    25
+  ],
+  "daily_plan_req": "Sam Moore likes to talk a walk around Johnson Park, and sit at Hobbs cafe reading.",
+  "name": "Sam Moore",
+  "first_name": "Sam",
+  "last_name": "Moore",
+  "age": 65,
+  "innate": "wise, resourceful, humorous",
+  "learned": "Sam Moore is a retired navy officer who loves to share stories from his time in the military. He is always full of interesting stories and advice.",
+  "currently": "Sam Moore lives with his wife of 40 years, Jennifer Moore, and spends his free time tending the park and is an avid reader.",
+  "lifestyle": "Sam Moore goes to bed around 9pm, awakes up around 5am, eats dinner around 5pm.",
+  "living_area": "the Ville:Moore family's house:main room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 30,
+  "importance_ele_n": 123,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 5:00 am",
+    "5:00 am \u2013 Wake up and get ready for the day",
+    "5:30 am \u2013 Have breakfast and read the news",
+    "6:30 am \u2013 Take a walk around Johnson Park",
+    "7:30 am \u2013 Tend to the park and enjoy the morning outdoors",
+    "9:00 am \u2013 Read at Hobbs Cafe; avoid the new drink that has been making people sick",
+    "10:30 am \u2013 Share a Navy story with a neighbor over coffee or tea",
+    "12:00 pm \u2013 Have lunch",
+    "1:00 pm \u2013 Read at home and relax",
+    "3:00 pm \u2013 Spend time with Jennifer",
+    "4:30 pm \u2013 Prepare dinner",
+    "5:00 pm \u2013 Have dinner with Jennifer",
+    "6:00 pm \u2013 Read or share stories with Jennifer",
+    "8:30 pm \u2013 Get ready for bed",
+    "9:00 pm \u2013 Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast and reading the news",
+      60
+    ],
+    [
+      "Walking around Johnson Park",
+      60
+    ],
+    [
+      "Tending the park and enjoying the morning outdoors",
+      60
+    ],
+    [
+      "Reading at Hobbs Cafe, avoiding the new drink that has been making people sick",
+      60
+    ],
+    [
+      "Reading at Hobbs Cafe  ",
+      60
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (on the way to Choose a Navy story to share)  ",
+      0
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (conversing about Sam Moore asking Isabella Rodriguez for tea while they discuss the caf\u00e9\u2019s decision to stop serving a new drink that has been making people sick)  ",
+      5
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (Greet the neighbor and order coffee or tea)  ",
+      10
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (on the way to Settle in and catch up) )",
+      0
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (conversing about Ayesha Khan and Sam Moore discussing Ayesha\u2019s thesis on how audience and setting shape the meanings of Hamlet\u2019s wordplay and Mercutio\u2019s pun, alongside parallels with how Magellan\u2019s crew might interpret a commander\u2019s words or silence based on trust and past experience.)",
+      29
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (Share the Navy story and answer questions)  ",
+      25
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea (Listen to the neighbor's stories)",
+      10
+    ],
+    [
+      "having lunch (on the way to having lunc)",
+      0
+    ],
+    [
+      "having lunch (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy lesson about clear, trusted signals and asking rather than assuming, and how Eddy can apply that lesson to shaping a reassuring, subtly varied returning motif in his jazz-and-ambient composition while studying at Hobbs Cafe.)",
+      20
+    ],
+    [
+      "reading at home and relaxing (on the way to Choose a comfortable spot and get settled)",
+      0
+    ],
+    [
+      "reading at home and relaxing (conversing about Sam Moore and Klaus Mueller discussing Klaus\u2019s research on how redevelopment affects longtime, low-income residents, including rent and displacement data and residents\u2019 accounts, alongside the importance of consent, context, and checking understanding, as they chat about their plans after lunch.)",
+      23
+    ],
+    [
+      "reading at home and relaxing (on the way to Read a book)",
+      0
+    ],
+    [
+      "reading at home and relaxing (conversing about Sam Moore and John Lin chatting over coffee at Hobbs Cafe about Klaus\u2019s resident-centered redevelopment research, Sam\u2019s naval-history stories and the importance of confirming messages are understood, John\u2019s medication counseling approach, and hoping Mei joins them.)",
+      19
+    ],
+    [
+      "reading at home and relaxing (on the way to Read a book)  ",
+      0
+    ],
+    [
+      "reading at home and relaxing (Read a book)  ",
+      33
+    ],
+    [
+      "reading at home and relaxing (on the way to on the way to Take a short stretch break) )",
+      0
+    ],
+    [
+      "reading at home and relaxing (conversing about Isabella offering Sam tea as he reads, while they agree to keep a mystery drink off the menu until they learn what caused the illness.)",
+      3
+    ],
+    [
+      "reading at home and relaxing (conversing about Sam Moore and Wolfgang Schulz sharing lunch and discussing Atlantic convoy communication habits alongside Wolfgang\u2019s chemistry practice on SN2 and E2 reactions)",
+      18
+    ],
+    [
+      "reading at home and relaxing (Continue reading)",
+      10
+    ],
+    [
+      "spending time with Jennifer (Share a cup of tea and catch up with Jennifer)",
+      15
+    ],
+    [
+      "spending time with Jennifer (Look through photos and reminisce about their life together)",
+      20
+    ],
+    [
+      "spending time with Jennifer (Plan a future outing or activity together)",
+      9
+    ],
+    [
+      "Spending time with Jennifer (Choose an activity to enjoy together)",
+      5
+    ],
+    [
+      "Spending time with Jennifer (Catch up and share stories)",
+      20
+    ],
+    [
+      "Spending time with Jennifer (Spend quality time together)",
+      25
+    ],
+    [
+      "Spending time with Jennifer (on the way to on the way to Plan something to do together)",
+      0
+    ],
+    [
+      "Spending time with Jennifer (conversing about Sam Moore and Maria Lopez discussing Maria\u2019s two-cart momentum study, including external impulse and measurement uncertainty, while Sam mentions plans to walk with Jennifer)",
+      13
+    ],
+    [
+      "Spending time with Jennifer (on the way to conversing about Eddy Lin and Sam Moore discussing how to vary a returning musical motif while keeping it recognizable, ultimately choosing harmony changes as the main variation and softer endings when appropriate)",
+      0
+    ],
+    [
+      "Spending time with Jennifer (conversing about Isabella Rodriguez chatting with Sam Moore about Maria\u2019s two-cart momentum study and its measurement uncertainty, Sam\u2019s tea, avoiding a new drink linked to illness, and his planned walk with Jennifer)",
+      5
+    ],
+    [
+      "Spending time with Jennifer (Say goodbye and tidy up)",
+      5
+    ],
+    [
+      "Having dinner with Jennifer (Set the table and prepare for dinner)",
+      10
+    ],
+    [
+      "Having dinner with Jennifer (Have dinner with Jennifer)",
+      27
+    ],
+    [
+      "Having dinner with Jennifer (Clear the table and tidy up)",
+      3
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Choose a book or a story from Sam\u2019s Navy days to share)",
+      10
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Choose a book or stories to share)",
+      5
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Read together, taking turns with passages)",
+      50
+    ],
+    [
+      "Reading or sharing stories with Jennifer (on the way to Pause to discuss favorite passages)",
+      0
+    ],
+    [
+      "Reading or sharing stories with Jennifer (conversing about Sam Moore and Wolfgang Schulz discussing Mercutio\u2019s \u201cgrave man\u201d pun and the characters\u2019 reactions, SN2 versus E2 conditions, and how reading with Jennifer and Ayesha brings up memories and reflections on careful communication.)",
+      24
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Take turns sharing memories and stories)",
+      55
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Reflect on stories together)",
+      15
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Settle in and put the book away)",
+      5
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Talk about favorite moments and reflect on the stories)",
+      20
+    ],
+    [
+      "Reading or sharing stories with Jennifer (Choose what to read or share next time and tidy up)",
+      10
+    ],
+    [
+      "going to bed",
+      46
+    ],
+    [
+      "sleeping in bed",
+      60
+    ],
+    [
+      "Sleeping in bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      21
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      30
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      7
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast and reading the news",
+      60
+    ],
+    [
+      "Walking around Johnson Park",
+      60
+    ],
+    [
+      "Tending the park and enjoying the morning outdoors",
+      60
+    ],
+    [
+      "Reading at Hobbs Cafe, avoiding the new drink that has been making people sick",
+      60
+    ],
+    [
+      "Reading at Hobbs Cafe",
+      60
+    ],
+    [
+      "Sharing a Navy story with a neighbor over coffee or tea",
+      60
+    ],
+    [
+      "having lunch",
+      60
+    ],
+    [
+      "reading at home and relaxing",
+      60
+    ],
+    [
+      "Reading at home and relaxing",
+      60
+    ],
+    [
+      "spending time with Jennifer",
+      60
+    ],
+    [
+      "Spending time with Jennifer",
+      60
+    ],
+    [
+      "Having dinner with Jennifer",
+      60
+    ],
+    [
+      "Reading or sharing stories with Jennifer",
+      180
+    ],
+    [
+      "going to bed",
+      60
+    ],
+    [
+      "sleeping in bed",
+      60
+    ],
+    [
+      "Sleeping in bed",
+      60
+    ]
+  ],
+  "act_address": "<persona> Wolfgang Schulz",
+  "act_start_time": "February 13, 2023, 17:52:00",
+  "act_duration": 24,
+  "act_description": "conversing about Sam Moore and Wolfgang Schulz discussing Mercutio\u2019s \u201cgrave man\u201d pun and the characters\u2019 reactions, SN2 versus E2 conditions, and how reading with Jennifer and Ayesha brings up memories and reflections on careful communication.",
+  "act_pronunciatio": "\ud83d\udcac",
+  "act_event": [
+    "Sam Moore",
+    "chat with",
+    "Wolfgang Schulz"
+  ],
+  "act_obj_description": null,
+  "act_obj_pronunciatio": null,
+  "act_obj_event": [
+    null,
+    null,
+    null
+  ],
+  "chatting_with": "Wolfgang Schulz",
+  "chat": [
+    [
+      "Sam Moore",
+      "Evening, Wolfgang! I caught a bit about Mercutio\u2019s \u201cgrave man\u201d pun and your SN2-versus-E2 analysis\u2014quite a pairing. How\u2019s the conversation going?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Evening, Sam! We were comparing Mercutio\u2019s \u201cgrave man\u201d pun with how the other characters respond, then I got into the conditions that favor SN2 versus E2. What are you and Jennifer reading?"
+    ],
+    [
+      "Sam Moore",
+      "Jennifer and I are taking turns reading aloud\u2014though we\u2019ve wandered into sharing old memories between passages. Funny how a line can change meaning depending on who\u2019s listening; we learned something similar about clear signals at sea. What conditions are you weighing for SN2 versus E2?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "That\u2019s a nice parallel. For SN2, I\u2019m looking for a less hindered substrate, a strong nucleophile, and a polar aprotic solvent; bulky substrates or a strong, bulky base\u2014especially with heat\u2014can favor E2 instead. I\u2019m checking the substrate and conditions before deciding. What have you and Jennifer been reading?"
+    ],
+    [
+      "Sam Moore",
+      "We\u2019ve been taking turns with a few passages and letting the memories steer us\u2014no shortage of stories after forty years. Your checking the substrate and conditions before choosing a pathway sounds a lot like checking a signal before acting at sea. What clue in the problem usually tells you which way to lean?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Usually the substrate is my first clue: a methyl or primary substrate often points toward SN2, while a tertiary one rules that out and favors elimination with a strong base. Then I weigh the reagent\u2019s size, solvent, and heat\u2014like checking all the signals before committing. What passages have brought back the best memories for you and Jennifer?"
+    ],
+    [
+      "Sam Moore",
+      "A passage about an old couple looking back on their life together brought back memories of our early years\u2014Jennifer says I\u2019ve been telling the same Navy stories since then, only with better timing! It\u2019s funny how a few lines can open a whole storehouse of memories. What are you reading with Ayesha?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Ayesha and I were comparing wordplay in Hamlet and Romeo and Juliet, especially Mercutio\u2019s \u201cgrave man\u201d pun and how the other characters respond. She was careful not to overstate what the comparison shows\u2014much like checking the conditions before choosing an SN2 or E2 pathway. Sounds like you and Jennifer have collected plenty of stories over the years; which Navy story does she say you tell best?"
+    ],
+    [
+      "Sam Moore",
+      "She\u2019d probably say it\u2019s the one about a young signalman who repeated a convoy message back so carefully that he caught a mistaken course before anyone acted on it. I\u2019ve polished the timing over the years, of course\u2014Jennifer insists that\u2019s the part that\u2019s improved most! It reminds me that a message depends on how people hear it, much like Mercutio\u2019s pun. What did Ayesha make of the other characters\u2019 reactions?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Ayesha thought the reactions matter as much as the pun itself: the audience can hear the grim double meaning in \u201cgrave man,\u201d while Romeo\u2019s grief and the urgency of the scene shift the focus toward Mercutio\u2019s death. She was careful not to claim the plays use wordplay in exactly the same way. Your signalman\u2019s careful repeat-back seems a fitting parallel\u2014what did Jennifer think of that story?"
+    ],
+    [
+      "Sam Moore",
+      "Jennifer likes the lesson in it\u2014though she says I always leave out how the signalman\u2019s hands were shaking until after he\u2019d caught the mistake. She thinks the repeat-back mattered because everyone trusted it enough to pause and check. A bit like the way the scene\u2019s urgency shapes what people hear in Mercutio\u2019s pun. Did Ayesha point to a particular reaction that changed how you read the moment?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Ayesha pointed to Romeo\u2019s response after Mercutio\u2019s pun: he turns quickly from the wordplay to the fact that his friend is mortally wounded, and then laments that the day\u2019s events will bring more sorrow. She thought that shift makes the pun feel both witty and painfully grave without reducing the scene to just a joke. And Jennifer\u2019s detail about the signalman\u2019s shaking hands makes your story feel even more vivid\u2014did you include that part in the polished version?"
+    ],
+    [
+      "Sam Moore",
+      "I used to leave out the shaking hands, but Jennifer says that\u2019s the detail that makes the lesson honest\u2014courage doesn\u2019t mean you aren\u2019t nervous; it means you check the message anyway. I like what Ayesha noticed about Romeo, too: the pun lands, but then the reality of losing Mercutio takes over. Did she think Romeo\u2019s response changes how the audience remembers the joke?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "I think so. Romeo\u2019s grief shifts the audience from appreciating the wordplay to feeling the loss, but the pun stays with us because it now carries both wit and sorrow. Ayesha thought that tension is what makes the moment memorable, rather than making it simply a joke. Jennifer was right about the shaking hands, too\u2014it gives your story that same mix of nerves and courage. Does she still ask you to include it when you tell the story?"
+    ],
+    [
+      "Sam Moore",
+      "Oh, absolutely\u2014Jennifer gives me a look if I skip it. She says the shaking hands are what make the story more than a polished Navy tale. I suppose a little vulnerability helps a moment stay with you, whether it\u2019s a signalman\u2019s courage or Mercutio\u2019s joke turning bittersweet. Is Ayesha still there with you, or have you two moved on to the chemistry?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Ayesha and I moved on to chemistry after that, using the same habit of weighing the evidence before settling on a conclusion. I\u2019m still thinking about her reading of the scene, though. What passage are you and Jennifer sharing now?"
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Tom Moreno": -1936,
+    "Isabella Rodriguez": 140,
+    "Ayesha Khan": -1474,
+    "Eddy Lin": -10,
+    "Klaus Mueller": -1006,
+    "John Lin": -886,
+    "Wolfgang Schulz": 800,
+    "Maria Lopez": 110
+  },
+  "chatting_end_time": "February 13, 2023, 18:16:00",
+  "act_path_set": true,
+  "planned_path": []
+}

@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciatio": "\ud83c\udfb6\ud83c\udf3f",
+      "description": "Serving customers and helping them feel at home (conversing about Isabella Rodriguez and Mei Lin discussing how Ophelia\u2019s songs and flowers\u2014especially rue\u2014express her grief, anger, and quiet resistance, how the court and Hamlet interpret or overshadow her suffering, and whether Shakespeare asks the audience to hear her more fully.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        126,
+        54
+      ],
+      "pronunciatio": "\ud83c\udfae\ud83d\udc4b",
+      "description": "Twitch streaming and gaming (on the way to Stream gameplay and greet chat) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        92,
+        30
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfb6",
+      "description": "Writing a draft section of the paper, considering different perspectives (conversing about Klaus Mueller and Ayesha Khan discussing Ophelia\u2019s songs and flowers in Hamlet, how the court interprets and constrains their meanings, and parallels with the evolving bass line in Eddy\u2019s instrumental music project) @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Eddy Lin discussing Eddy\u2019s 76-BPM composition blending Bach-inspired counterpoint, Bill Evans\u2013influenced jazz harmony, and restrained ambient strings, while connecting its quiet support and steady bass to Hamlet\u2019s friendship with Horatio and Sam\u2019s memories of a reliable Navy shipmate @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Well, Eddy, good to see you! I hear you\u2019ve been working on a composition that mixes classical counterpoint, jazz, and ambient sounds. How\u2019s it coming along?"
+        ],
+        [
+          "Eddy Lin",
+          "It\u2019s coming along well! I\u2019m keeping a steady bass line at about 76 BPM, with Bach-inspired counterpoint and some Bill Evans\u2013influenced jazz harmony. I\u2019m still experimenting with soft synth and lightly processed strings for the ambient layer. How\u2019s your lunch going?"
+        ],
+        [
+          "Sam Moore",
+          "Lunch is going nicely\u2014Wolfgang and I were talking exams and Hamlet, which is a curious menu for a Monday. Your 76 BPM blend sounds intriguing; how are you keeping the ambient strings from crowding the counterpoint?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m keeping the strings soft and mostly sustained, tucked into a higher register so they add atmosphere without competing with the counterpoint. I\u2019m also leaving little pockets of space between the lines. What part of Hamlet came up over lunch?"
+        ],
+        [
+          "Sam Moore",
+          "We were talking about Hamlet\u2019s wit and grief, and how much he relies on Horatio when everything around him turns uncertain. Reminds me of shipmates\u2014you learn to value the steady ones. And those pockets of space in your arrangement sound a bit like that: they let each line be heard. Have you tried playing the counterpoint with the strings in place yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ve tried a rough pass with the strings in place. They add a nice sense of space, though I had to keep them quiet so the counterpoint stayed clear. I like your comparison to steady shipmates\u2014do you think Horatio\u2019s loyalty makes Hamlet feel less alone, even when he can\u2019t change what\u2019s happening?"
+        ],
+        [
+          "Sam Moore",
+          "I think it does. Horatio can\u2019t spare Hamlet the grief or change the course of events, but his steady presence gives Hamlet someone he can trust\u2014and sometimes that\u2019s what keeps a person from facing hardship entirely alone. At sea, a good shipmate couldn\u2019t calm every storm, but you knew you weren\u2019t weathering it by yourself. Your strings sound a little like that steady presence: there without drowning out the other lines. Have you found a balance you\u2019re happy with yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m getting closer. The strings feel present without obscuring the counterpoint, though I\u2019ll try thinning them further in a few spots. I like that idea of a steady presence through a storm\u2014do you think Horatio\u2019s steadiness also helps Hamlet trust his own judgment?"
+        ],
+        [
+          "Sam Moore",
+          "I think so, Eddy. Horatio doesn\u2019t make Hamlet\u2019s choices for him, but his honesty and steadiness give Hamlet a trusted sounding board when grief and uncertainty cloud his judgment. A good shipmate does much the same: not steering every course for you, but helping you see clearly when the weather turns. In your piece, maybe those quieter strings can offer that kind of support\u2014present, but leaving the main line room to speak. Do you hear them that way?"
+        ],
+        [
+          "Eddy Lin",
+          "I do, actually. The strings can feel like a quiet support beneath the main line, especially when I leave enough space for the counterpoint to come through. I\u2019ll listen for that balance as I revise. What do you think makes a shipmate\u2019s steadiness most reassuring?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019d say it\u2019s the combination of showing up consistently and telling you the truth, even when it\u2019s not what you hoped to hear. At sea, you didn\u2019t need a shipmate to promise the weather would clear\u2014you needed to know they\u2019d keep their watch and have your back. Horatio gives Hamlet that kind of dependable presence. Maybe that\u2019s what your strings are doing, too: staying there quietly without taking over. Is there a passage where that feeling comes through especially well?"
+        ],
+        [
+          "Eddy Lin",
+          "There\u2019s a passage just after the opening where the bass keeps its steady pulse while the counterpoint briefly thins out and the strings sustain underneath. I think that\u2019s where the sense of quiet support comes through most clearly. I\u2019ll keep your thought about showing up consistently in mind as I revise it. Was there a particular shipmate who gave you that kind of reassurance at sea?"
+        ],
+        [
+          "Sam Moore",
+          "One steady petty officer comes to mind. During a rough watch, he never made grand promises\u2014he checked the gear, kept his word, and quietly made sure the rest of us were holding up. That sort of reliability reassured me more than any speech could. I suppose it\u2019s much like the bass in your passage: a steady pulse beneath everything else. Does that opening passage change much after the strings come in?"
+        ],
+        [
+          "Eddy Lin",
+          "It changes the texture more than the pulse\u2014the bass stays steady, while the strings gradually fill out the space and the counterpoint thins briefly. Your petty officer sounds like the kind of person whose reliability speaks louder than promises. Did you ever get a chance to tell him how much that meant to you?"
+        ],
+        [
+          "Sam Moore",
+          "I did, though probably not as eloquently as I should have. After that watch, I told him I appreciated how he\u2019d kept his word and looked out for the crew. He just shrugged and said, \u201cThat\u2019s what the watch is for.\u201d Funny how a plain answer can stay with you longer than a grand speech. Does that opening passage lead into a fuller section, or do you keep the strings restrained throughout?"
+        ],
+        [
+          "Eddy Lin",
+          "It leads into a fuller section where the strings gradually widen the texture, but I\u2019m trying to keep them restrained so the bass and counterpoint stay in focus. I like how that petty officer\u2019s simple answer stayed with you\u2014it sounds like his actions had already said everything. Did you find yourself carrying that sense of reliability into life after the Navy?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfad\ud83c\udfb6",
+      "description": "Taking a break at Hobbs Cafe (conversing about Klaus Mueller and Ayesha Khan discussing Ophelia\u2019s songs and flowers in Hamlet, how the court interprets and constrains their meanings, and parallels with the evolving bass line in Eddy\u2019s instrumental music project) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83e\udd40\ud83c\udfb6",
+      "description": "Taking a break and having lunch (conversing about Isabella Rodriguez and Mei Lin discussing how Ophelia\u2019s songs and flowers\u2014especially rue\u2014express her grief, anger, and quiet resistance, how the court and Hamlet interpret or overshadow her suffering, and whether Shakespeare asks the audience to hear her more fully.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        74,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Eddy Lin discussing Eddy\u2019s 76-BPM composition blending Bach-inspired counterpoint, Bill Evans\u2013influenced jazz harmony, and restrained ambient strings, while connecting its quiet support and steady bass to Hamlet\u2019s friendship with Horatio and Sam\u2019s memories of a reliable Navy shipmate @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Sam Moore",
+          "Well, Eddy, good to see you! I hear you\u2019ve been working on a composition that mixes classical counterpoint, jazz, and ambient sounds. How\u2019s it coming along?"
+        ],
+        [
+          "Eddy Lin",
+          "It\u2019s coming along well! I\u2019m keeping a steady bass line at about 76 BPM, with Bach-inspired counterpoint and some Bill Evans\u2013influenced jazz harmony. I\u2019m still experimenting with soft synth and lightly processed strings for the ambient layer. How\u2019s your lunch going?"
+        ],
+        [
+          "Sam Moore",
+          "Lunch is going nicely\u2014Wolfgang and I were talking exams and Hamlet, which is a curious menu for a Monday. Your 76 BPM blend sounds intriguing; how are you keeping the ambient strings from crowding the counterpoint?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m keeping the strings soft and mostly sustained, tucked into a higher register so they add atmosphere without competing with the counterpoint. I\u2019m also leaving little pockets of space between the lines. What part of Hamlet came up over lunch?"
+        ],
+        [
+          "Sam Moore",
+          "We were talking about Hamlet\u2019s wit and grief, and how much he relies on Horatio when everything around him turns uncertain. Reminds me of shipmates\u2014you learn to value the steady ones. And those pockets of space in your arrangement sound a bit like that: they let each line be heard. Have you tried playing the counterpoint with the strings in place yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ve tried a rough pass with the strings in place. They add a nice sense of space, though I had to keep them quiet so the counterpoint stayed clear. I like your comparison to steady shipmates\u2014do you think Horatio\u2019s loyalty makes Hamlet feel less alone, even when he can\u2019t change what\u2019s happening?"
+        ],
+        [
+          "Sam Moore",
+          "I think it does. Horatio can\u2019t spare Hamlet the grief or change the course of events, but his steady presence gives Hamlet someone he can trust\u2014and sometimes that\u2019s what keeps a person from facing hardship entirely alone. At sea, a good shipmate couldn\u2019t calm every storm, but you knew you weren\u2019t weathering it by yourself. Your strings sound a little like that steady presence: there without drowning out the other lines. Have you found a balance you\u2019re happy with yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m getting closer. The strings feel present without obscuring the counterpoint, though I\u2019ll try thinning them further in a few spots. I like that idea of a steady presence through a storm\u2014do you think Horatio\u2019s steadiness also helps Hamlet trust his own judgment?"
+        ],
+        [
+          "Sam Moore",
+          "I think so, Eddy. Horatio doesn\u2019t make Hamlet\u2019s choices for him, but his honesty and steadiness give Hamlet a trusted sounding board when grief and uncertainty cloud his judgment. A good shipmate does much the same: not steering every course for you, but helping you see clearly when the weather turns. In your piece, maybe those quieter strings can offer that kind of support\u2014present, but leaving the main line room to speak. Do you hear them that way?"
+        ],
+        [
+          "Eddy Lin",
+          "I do, actually. The strings can feel like a quiet support beneath the main line, especially when I leave enough space for the counterpoint to come through. I\u2019ll listen for that balance as I revise. What do you think makes a shipmate\u2019s steadiness most reassuring?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019d say it\u2019s the combination of showing up consistently and telling you the truth, even when it\u2019s not what you hoped to hear. At sea, you didn\u2019t need a shipmate to promise the weather would clear\u2014you needed to know they\u2019d keep their watch and have your back. Horatio gives Hamlet that kind of dependable presence. Maybe that\u2019s what your strings are doing, too: staying there quietly without taking over. Is there a passage where that feeling comes through especially well?"
+        ],
+        [
+          "Eddy Lin",
+          "There\u2019s a passage just after the opening where the bass keeps its steady pulse while the counterpoint briefly thins out and the strings sustain underneath. I think that\u2019s where the sense of quiet support comes through most clearly. I\u2019ll keep your thought about showing up consistently in mind as I revise it. Was there a particular shipmate who gave you that kind of reassurance at sea?"
+        ],
+        [
+          "Sam Moore",
+          "One steady petty officer comes to mind. During a rough watch, he never made grand promises\u2014he checked the gear, kept his word, and quietly made sure the rest of us were holding up. That sort of reliability reassured me more than any speech could. I suppose it\u2019s much like the bass in your passage: a steady pulse beneath everything else. Does that opening passage change much after the strings come in?"
+        ],
+        [
+          "Eddy Lin",
+          "It changes the texture more than the pulse\u2014the bass stays steady, while the strings gradually fill out the space and the counterpoint thins briefly. Your petty officer sounds like the kind of person whose reliability speaks louder than promises. Did you ever get a chance to tell him how much that meant to you?"
+        ],
+        [
+          "Sam Moore",
+          "I did, though probably not as eloquently as I should have. After that watch, I told him I appreciated how he\u2019d kept his word and looked out for the crew. He just shrugged and said, \u201cThat\u2019s what the watch is for.\u201d Funny how a plain answer can stay with you longer than a grand speech. Does that opening passage lead into a fuller section, or do you keep the strings restrained throughout?"
+        ],
+        [
+          "Eddy Lin",
+          "It leads into a fuller section where the strings gradually widen the texture, but I\u2019m trying to keep them restrained so the bass and counterpoint stay in focus. I like how that petty officer\u2019s simple answer stayed with you\u2014it sounds like his actions had already said everything. Did you find yourself carrying that sense of reliability into life after the Navy?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        22
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83d\udcda",
+      "description": "Attending classes and working on chemistry assignments (Work on chemistry assignments) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83d\udcac",
+      "description": "Returning to the pharmacy counter and assisting customers (Assist customers with medication questions) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        78,
+        52
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\udcdd",
+      "description": "Helping customers at the grocery counter and managing store operations (Check inventory and update stock records) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:06:40"
+  }
+}

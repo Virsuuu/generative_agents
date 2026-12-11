@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83e\udd64",
+      "description": "Standing at the counter, serving customers and making them feel welcome (on the way to Prepare and serve drinks and food) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        111,
+        20
+      ],
+      "pronunciatio": "\ud83c\udfad\u269b\ufe0f",
+      "description": "Studying physics at Oak Hill College (conversing about Maria Lopez and Ayesha Khan comparing how audience, setting, and performance shape interpretations of Hamlet\u2019s language while discussing momentum conservation, system boundaries, and the limits of collision models) @ the Ville:Oak Hill College:classroom:blackboard",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udc42",
+      "description": "Writing and researching his gentrification paper at the library (conversing about Klaus Mueller and John Lin discussing Klaus\u2019s research on rent, displacement, and residents\u2019 experiences, alongside John\u2019s work helping pharmacy customers understand medication, and how careful listening, inviting questions, checking understanding, and making time for follow-up support people.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        112,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfbc",
+      "description": "Continuing classes at Oak Hill College (conversing about Eddy Lin and Mei Lin discussing practical wisdom, listening to diverse perspectives, and testing composition revisions to make a musical transition feel natural, reassuring, and recognizable.) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcd6\ud83d\udd8d\ufe0f",
+      "description": "Studying at the library and researching language in Shakespeare\u2019s plays (Read the play and mark notable language) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        27
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfbc",
+      "description": "Continuing to teach philosophy at Oak Hill College (conversing about Eddy Lin and Mei Lin discussing practical wisdom, listening to diverse perspectives, and testing composition revisions to make a musical transition feel natural, reassuring, and recognizable.) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        38,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcd6",
+      "description": "reading at home and relaxing (Read a book)   @ the Ville:Moore family's house:main room:bed",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83d\udcac",
+      "description": "Eating lunch and taking a break (conversing about Sam Moore and Wolfgang Schulz sharing lunch and discussing Atlantic convoy communication habits alongside Wolfgang\u2019s chemistry practice on SN2 and E2 reactions) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        76,
+        46
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83d\udc42",
+      "description": "Helping customers at the pharmacy counter (conversing about Klaus Mueller and John Lin discussing Klaus\u2019s research on rent, displacement, and residents\u2019 experiences, alongside John\u2019s work helping pharmacy customers understand medication, and how careful listening, inviting questions, checking understanding, and making time for follow-up support people.) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83d\udcb3",
+      "description": "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Ring up purchases and handle payments) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:54:00"
+  }
+}

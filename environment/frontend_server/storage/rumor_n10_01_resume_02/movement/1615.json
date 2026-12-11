@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Check in with customers and make sure they are comfortable) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        112,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Maria Lopez discussing how system boundaries and time intervals help determine whether external impulse can be neglected in collision problems, alongside Eddy\u2019s comparison of music transitions using neutral, blind listener feedback and varied listening order @ <persona> Mei Lin",
+      "chat": [
+        [
+          "Mei Lin",
+          "Hi, Maria! I see you\u2019re studying physics. How are those momentum problems going? I was thinking about your point that it helps to check whether external impulse can really be neglected."
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well! I\u2019m starting by defining the system and time interval, then checking whether the external impulse is small enough to ignore before I use momentum conservation. Hope your trip home goes smoothly!"
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a careful approach\u2014defining the system and time interval makes the assumptions much clearer. What clues do you look for to decide the external impulse is small enough to ignore?"
+        ],
+        [
+          "Maria Lopez",
+          "I compare the estimated external impulse\u2014net external force times the time interval\u2014with the system\u2019s momentum or the momentum change I\u2019m trying to calculate. If it\u2019s tiny at the accuracy we need, I can neglect it. For a brief collision, for example, gravity may have too little time to cause a meaningful impulse; I also check whether forces like friction or a wall\u2019s push act on the system."
+        ],
+        [
+          "Mei Lin",
+          "That\u2019s a helpful way to make the approximation concrete: the impulse only matters relative to the momentum change and the accuracy you need. It also reminds me how important it is to make assumptions explicit. Do you have a particular problem where choosing the system boundary changes which external forces you need to consider?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014take two carts colliding. If I define both carts as the system, the forces they exert on each other are internal, so they don\u2019t change the system\u2019s total momentum; I\u2019d still check whether track friction or another external force gives a significant impulse. If I considered just one cart, the other cart\u2019s push would be external. Do you have an example from your music work where changing the perspective changes what you focus on?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m not the one making music, but Eddy\u2019s working on a jazz-and-ambient piece. When he listens as the composer, he can focus on the cue and how he built the transition; when classmates hear it without knowing the revisions, they can say whether it actually feels natural and reassuring. He\u2019s comparing a cue that lingers longer with one that enters more gradually, while keeping the motif. It\u2019s a bit like changing the system boundary: the perspective changes what evidence matters. What kind of physics problem are you working on now?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m reviewing a collision problem set, especially how the system boundary affects which forces count as external. I\u2019m checking whether the external impulse is negligible before using momentum conservation. Eddy\u2019s blind-feedback comparison sounds like a great way to test whether the transition works for listeners\u2014has he gotten any useful reactions yet?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m not sure he\u2019s gathered reactions yet, but he\u2019s planning to compare the two versions with classmates who don\u2019t know which cue changed and ask how each transition feels. That should help him see whether the change works for listeners, not just to him as the composer. For your collision problems, do you find it helpful to sketch the system boundary before listing the forces?"
+        ],
+        [
+          "Maria Lopez",
+          "Definitely. I sketch the system boundary first, then mark the forces acting across it\u2014it's a quick way to distinguish internal collision forces from external ones like friction. After that, I check the external impulse over the collision time. I imagine Eddy\u2019s classmates\u2019 reactions could be useful for spotting whether the gradual cue feels more natural to listeners."
+        ],
+        [
+          "Mei Lin",
+          "That sketch sounds like a simple way to keep the assumptions visible\u2014especially when the boundary changes which forces count. And yes, blind feedback may help Eddy notice what listeners actually hear in the transition. Is there a collision problem in the set where drawing the boundary made the biggest difference?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014the two-cart collision is a good example. When I draw both carts inside the boundary, their collision forces are internal, so I just need to check whether track friction gives a significant external impulse. If I draw the boundary around one cart, the force from the other cart becomes external. It makes the momentum calculation much clearer. Have you ever helped Eddy think about what questions to ask classmates after they listen?"
+        ],
+        [
+          "Mei Lin",
+          "Yes\u2014I suggested he compare the two versions with listeners who don\u2019t know which cue changed, and ask whether the transition feels spacious, natural, and reassuring while keeping the motif recognizable. That way, he can hear what the cue changes for them rather than leading them toward a particular answer. Is there anything you\u2019d add to make the questions more neutral?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d start with open-ended questions like, \u201cWhat did you notice at the transition?\u201d and \u201cHow did it feel to you?\u201d Then he could ask whether the motif stayed recognizable, without suggesting which version should feel more natural or reassuring. Asking listeners to explain their impressions might reveal things he hadn\u2019t considered. Do you think varying the order they hear the versions would help, too?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, varying the order would help\u2014listeners might otherwise react differently simply because they heard one version first. He could alternate which version comes first, then begin with open-ended questions like yours before asking about the motif. That seems like a thoughtful way to keep the feedback neutral. For your collision problems, do you ever find that the choice of time interval changes whether an external impulse is negligible?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014the time interval matters a lot. I\u2019d choose one that starts just before the collision and ends just after the carts separate, so it captures the interaction without including unnecessary time for external forces like friction or gravity to build up a larger impulse. Then I\u2019d compare that impulse with the momentum change I\u2019m studying. Have you noticed how the listening order might affect classmates\u2019 reactions to Eddy\u2019s versions?"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller\u2019s effort to connect neighborhood rent and displacement data with residents\u2019 accounts fairly and protect their privacy, while he and Wolfgang Schulz compare it with Wolfgang\u2019s step-by-step approach to chemistry mechanisms and agree to review each other\u2019s work over coffee @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus, good to see you again. How\u2019s the gentrification paper coming along? Have you made progress bringing the housing data and residents\u2019 accounts together?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey, Wolfgang! I\u2019ve made some progress. I\u2019m pairing rent and displacement data with residents\u2019 accounts so the numbers don\u2019t lose the context of people\u2019s experiences. I\u2019m also being careful to protect their privacy and represent different perspectives fairly. How\u2019s your chemistry work going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds like a thoughtful way to keep the data grounded in people\u2019s experiences. My chemistry work is going well\u2014I\u2019m focusing on reaction mechanisms and breaking them into steps so I can understand the logic instead of just memorizing them. What\u2019s been the trickiest part of bringing the residents\u2019 accounts and the housing data together?"
+        ],
+        [
+          "Klaus Mueller",
+          "The trickiest part is connecting neighborhood-level rent and displacement trends to individual accounts without making the numbers seem to explain every person\u2019s experience. I\u2019m trying to show where the evidence supports a connection while preserving the differences in residents\u2019 stories. Your step-by-step approach to mechanisms sounds useful\u2014how do you check that you haven\u2019t skipped an important step?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I check each step by drawing the electron movement and tracking charges and bonds, then I make sure the intermediates and overall reaction are consistent. If something doesn\u2019t balance, I go back to find where I skipped a step. Your approach sounds similar: let each source support what it can, without asking the data to explain every individual story. Have you found a way to show those neighborhood trends and personal accounts side by side?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m thinking of presenting the neighborhood trends alongside anonymized residents\u2019 accounts, with a note about what the data can\u2014and can\u2019t\u2014tell us about individual experiences. That way readers can compare the patterns without treating them as a complete explanation of anyone\u2019s story. Do you find explaining your mechanisms aloud helps you catch gaps too?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely\u2014explaining a mechanism aloud forces me to make each step explicit, and I often notice a missing charge or an unexplained intermediate that way. Your idea of showing the trends beside anonymized accounts, with clear limits on what the data can establish, sounds like a fair way to preserve both the patterns and the individual stories. How will you choose which accounts to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll choose accounts that illuminate different experiences and perspectives, rather than only ones that fit a particular pattern. I\u2019ll make sure they\u2019re shared with consent, anonymized, and presented with enough context to avoid implying that one person\u2019s story represents everyone. How do you decide which examples are most useful when you\u2019re explaining a mechanism?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I choose examples that make a key step or contrast clear, especially cases where changing the substrate, reagent, solvent, or temperature changes whether substitution or elimination is favored. I check that the conditions support the pathway I\u2019m explaining, and I note when information is missing rather than treating one example as a universal rule. That seems similar to choosing accounts that add perspective without making one story stand for everyone. Do you have a way of checking that the context around each account is enough?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m checking that each account includes the relevant context\u2014like changes in rent, household circumstances, and how residents describe their choices\u2014without adding details that could identify them. When possible, I\u2019ll also ask whether my summary reflects what they meant, and I\u2019ll be clear about what I don\u2019t know. That should help readers understand the account without treating it as universal. Do you ever ask someone else to review your mechanism explanations?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I sometimes explain a mechanism to a classmate and ask them to follow the electron movement and point out anything unclear or inconsistent. A fresh set of eyes can catch a skipped step I\u2019ve gotten used to. I\u2019d be happy to look over your draft sometime too."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019d really appreciate a fresh set of eyes on the draft, especially on whether I\u2019m making the limits of the data clear. I can bring it by once I\u2019ve shaped this section. And if you\u2019d like, I\u2019d be happy to hear you explain one of those mechanisms sometime and help spot any gaps too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds great\u2014I'd be glad to explain one of my mechanisms and get your feedback. Bring the draft by when that section is ready, and we can trade notes over coffee."
+        ],
+        [
+          "Klaus Mueller",
+          "Sounds good\u2014I'll bring the section once it\u2019s ready, and we can trade notes over coffee. I\u2019m curious to hear how you explain one of those mechanisms, too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Perfect\u2014let me know when the section is ready, and we\u2019ll compare notes over coffee. I\u2019ll bring a mechanism that\u2019s useful to talk through."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019ll let you know when the section is ready. Good luck with your chemistry work, and I\u2019m looking forward to trading notes over coffee."
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfb6\ud83d\udcac",
+      "description": "Eating and studying at Hobbs Cafe (conversing about Maria Lopez and Eddy Lin discussing Eddy\u2019s effort to refine a natural, recognizable musical transition using classmates\u2019 blind feedback, while Maria shares her approach to momentum problems and deciding when external impulse can be neglected) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcd6\ud83d\udd8d\ufe0f",
+      "description": "Studying at the library and researching language in Shakespeare\u2019s plays (Read the play and mark notable language) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        110,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Maria Lopez discussing how system boundaries and time intervals help determine whether external impulse can be neglected in collision problems, alongside Eddy\u2019s comparison of music transitions using neutral, blind listener feedback and varied listening order @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Mei Lin",
+          "Hi, Maria! I see you\u2019re studying physics. How are those momentum problems going? I was thinking about your point that it helps to check whether external impulse can really be neglected."
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well! I\u2019m starting by defining the system and time interval, then checking whether the external impulse is small enough to ignore before I use momentum conservation. Hope your trip home goes smoothly!"
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a careful approach\u2014defining the system and time interval makes the assumptions much clearer. What clues do you look for to decide the external impulse is small enough to ignore?"
+        ],
+        [
+          "Maria Lopez",
+          "I compare the estimated external impulse\u2014net external force times the time interval\u2014with the system\u2019s momentum or the momentum change I\u2019m trying to calculate. If it\u2019s tiny at the accuracy we need, I can neglect it. For a brief collision, for example, gravity may have too little time to cause a meaningful impulse; I also check whether forces like friction or a wall\u2019s push act on the system."
+        ],
+        [
+          "Mei Lin",
+          "That\u2019s a helpful way to make the approximation concrete: the impulse only matters relative to the momentum change and the accuracy you need. It also reminds me how important it is to make assumptions explicit. Do you have a particular problem where choosing the system boundary changes which external forces you need to consider?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014take two carts colliding. If I define both carts as the system, the forces they exert on each other are internal, so they don\u2019t change the system\u2019s total momentum; I\u2019d still check whether track friction or another external force gives a significant impulse. If I considered just one cart, the other cart\u2019s push would be external. Do you have an example from your music work where changing the perspective changes what you focus on?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m not the one making music, but Eddy\u2019s working on a jazz-and-ambient piece. When he listens as the composer, he can focus on the cue and how he built the transition; when classmates hear it without knowing the revisions, they can say whether it actually feels natural and reassuring. He\u2019s comparing a cue that lingers longer with one that enters more gradually, while keeping the motif. It\u2019s a bit like changing the system boundary: the perspective changes what evidence matters. What kind of physics problem are you working on now?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m reviewing a collision problem set, especially how the system boundary affects which forces count as external. I\u2019m checking whether the external impulse is negligible before using momentum conservation. Eddy\u2019s blind-feedback comparison sounds like a great way to test whether the transition works for listeners\u2014has he gotten any useful reactions yet?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m not sure he\u2019s gathered reactions yet, but he\u2019s planning to compare the two versions with classmates who don\u2019t know which cue changed and ask how each transition feels. That should help him see whether the change works for listeners, not just to him as the composer. For your collision problems, do you find it helpful to sketch the system boundary before listing the forces?"
+        ],
+        [
+          "Maria Lopez",
+          "Definitely. I sketch the system boundary first, then mark the forces acting across it\u2014it's a quick way to distinguish internal collision forces from external ones like friction. After that, I check the external impulse over the collision time. I imagine Eddy\u2019s classmates\u2019 reactions could be useful for spotting whether the gradual cue feels more natural to listeners."
+        ],
+        [
+          "Mei Lin",
+          "That sketch sounds like a simple way to keep the assumptions visible\u2014especially when the boundary changes which forces count. And yes, blind feedback may help Eddy notice what listeners actually hear in the transition. Is there a collision problem in the set where drawing the boundary made the biggest difference?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014the two-cart collision is a good example. When I draw both carts inside the boundary, their collision forces are internal, so I just need to check whether track friction gives a significant external impulse. If I draw the boundary around one cart, the force from the other cart becomes external. It makes the momentum calculation much clearer. Have you ever helped Eddy think about what questions to ask classmates after they listen?"
+        ],
+        [
+          "Mei Lin",
+          "Yes\u2014I suggested he compare the two versions with listeners who don\u2019t know which cue changed, and ask whether the transition feels spacious, natural, and reassuring while keeping the motif recognizable. That way, he can hear what the cue changes for them rather than leading them toward a particular answer. Is there anything you\u2019d add to make the questions more neutral?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d start with open-ended questions like, \u201cWhat did you notice at the transition?\u201d and \u201cHow did it feel to you?\u201d Then he could ask whether the motif stayed recognizable, without suggesting which version should feel more natural or reassuring. Asking listeners to explain their impressions might reveal things he hadn\u2019t considered. Do you think varying the order they hear the versions would help, too?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, varying the order would help\u2014listeners might otherwise react differently simply because they heard one version first. He could alternate which version comes first, then begin with open-ended questions like yours before asking about the motif. That seems like a thoughtful way to keep the feedback neutral. For your collision problems, do you ever find that the choice of time interval changes whether an external impulse is negligible?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014the time interval matters a lot. I\u2019d choose one that starts just before the collision and ends just after the carts separate, so it captures the interaction without including unnecessary time for external forces like friction or gravity to build up a larger impulse. Then I\u2019d compare that impulse with the momentum change I\u2019m studying. Have you noticed how the listening order might affect classmates\u2019 reactions to Eddy\u2019s versions?"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        40,
+        60
+      ],
+      "pronunciatio": "\u2615\ufe0f\ud83d\udde3",
+      "description": "spending time with Jennifer (Share a cup of tea and catch up with Jennifer) @ the Ville:Moore family's house:main room:common room sofa",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller\u2019s effort to connect neighborhood rent and displacement data with residents\u2019 accounts fairly and protect their privacy, while he and Wolfgang Schulz compare it with Wolfgang\u2019s step-by-step approach to chemistry mechanisms and agree to review each other\u2019s work over coffee @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus, good to see you again. How\u2019s the gentrification paper coming along? Have you made progress bringing the housing data and residents\u2019 accounts together?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey, Wolfgang! I\u2019ve made some progress. I\u2019m pairing rent and displacement data with residents\u2019 accounts so the numbers don\u2019t lose the context of people\u2019s experiences. I\u2019m also being careful to protect their privacy and represent different perspectives fairly. How\u2019s your chemistry work going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds like a thoughtful way to keep the data grounded in people\u2019s experiences. My chemistry work is going well\u2014I\u2019m focusing on reaction mechanisms and breaking them into steps so I can understand the logic instead of just memorizing them. What\u2019s been the trickiest part of bringing the residents\u2019 accounts and the housing data together?"
+        ],
+        [
+          "Klaus Mueller",
+          "The trickiest part is connecting neighborhood-level rent and displacement trends to individual accounts without making the numbers seem to explain every person\u2019s experience. I\u2019m trying to show where the evidence supports a connection while preserving the differences in residents\u2019 stories. Your step-by-step approach to mechanisms sounds useful\u2014how do you check that you haven\u2019t skipped an important step?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I check each step by drawing the electron movement and tracking charges and bonds, then I make sure the intermediates and overall reaction are consistent. If something doesn\u2019t balance, I go back to find where I skipped a step. Your approach sounds similar: let each source support what it can, without asking the data to explain every individual story. Have you found a way to show those neighborhood trends and personal accounts side by side?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m thinking of presenting the neighborhood trends alongside anonymized residents\u2019 accounts, with a note about what the data can\u2014and can\u2019t\u2014tell us about individual experiences. That way readers can compare the patterns without treating them as a complete explanation of anyone\u2019s story. Do you find explaining your mechanisms aloud helps you catch gaps too?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely\u2014explaining a mechanism aloud forces me to make each step explicit, and I often notice a missing charge or an unexplained intermediate that way. Your idea of showing the trends beside anonymized accounts, with clear limits on what the data can establish, sounds like a fair way to preserve both the patterns and the individual stories. How will you choose which accounts to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll choose accounts that illuminate different experiences and perspectives, rather than only ones that fit a particular pattern. I\u2019ll make sure they\u2019re shared with consent, anonymized, and presented with enough context to avoid implying that one person\u2019s story represents everyone. How do you decide which examples are most useful when you\u2019re explaining a mechanism?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I choose examples that make a key step or contrast clear, especially cases where changing the substrate, reagent, solvent, or temperature changes whether substitution or elimination is favored. I check that the conditions support the pathway I\u2019m explaining, and I note when information is missing rather than treating one example as a universal rule. That seems similar to choosing accounts that add perspective without making one story stand for everyone. Do you have a way of checking that the context around each account is enough?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m checking that each account includes the relevant context\u2014like changes in rent, household circumstances, and how residents describe their choices\u2014without adding details that could identify them. When possible, I\u2019ll also ask whether my summary reflects what they meant, and I\u2019ll be clear about what I don\u2019t know. That should help readers understand the account without treating it as universal. Do you ever ask someone else to review your mechanism explanations?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I sometimes explain a mechanism to a classmate and ask them to follow the electron movement and point out anything unclear or inconsistent. A fresh set of eyes can catch a skipped step I\u2019ve gotten used to. I\u2019d be happy to look over your draft sometime too."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019d really appreciate a fresh set of eyes on the draft, especially on whether I\u2019m making the limits of the data clear. I can bring it by once I\u2019ve shaped this section. And if you\u2019d like, I\u2019d be happy to hear you explain one of those mechanisms sometime and help spot any gaps too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds great\u2014I'd be glad to explain one of my mechanisms and get your feedback. Bring the draft by when that section is ready, and we can trade notes over coffee."
+        ],
+        [
+          "Klaus Mueller",
+          "Sounds good\u2014I'll bring the section once it\u2019s ready, and we can trade notes over coffee. I\u2019m curious to hear how you explain one of those mechanisms, too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Perfect\u2014let me know when the section is ready, and we\u2019ll compare notes over coffee. I\u2019ll bring a mechanism that\u2019s useful to talk through."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019ll let you know when the section is ready. Good luck with your chemistry work, and I\u2019m looking forward to trading notes over coffee."
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        51
+      ],
+      "pronunciatio": "\ud83d\udc42\ud83d\udc8a",
+      "description": "Helping customers at the pharmacy counter (Listen to medication questions and concerns) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        79,
+        48
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\uddc4\ufe0f",
+      "description": "Helping customers at the grocery counter and managing store operations (Handle store operations and organize supplies) (Organize supplies and restock shelves) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:29:10"
+  }
+}

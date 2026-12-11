@@ -1,0 +1,442 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    91,
+    67
+  ],
+  "daily_plan_req": "Mei Lin goes to Oak Hill college to teach starting 10 am, teaches until 2pm, and returns home to work. Mei Lin would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "Mei Lin",
+  "first_name": "Mei",
+  "last_name": "Lin",
+  "age": 44,
+  "innate": "nurturing, kind, patient",
+  "learned": "Mei Lin is a college professor and a mom who loves to help people reach their goals. She is always looking for ways to support her students and her family.",
+  "currently": "Mei Lin is living with her husband, John Lin, and son, Eddy Lin, and is teaching a course on philosophy and working on her research paper. She also is helping her two kids with their schoolwork.",
+  "lifestyle": "Mei Lin goes to bed around 11pm, awakes up around 7am, eats dinner around 5pm.",
+  "living_area": "the Ville:Lin family's house:Mei and John Lin's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 69,
+  "importance_ele_n": 84,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00 am",
+    "7:00 am\u20137:30 am: Wake up, wash up, and get ready for the day",
+    "7:30 am\u20138:00 am: Have breakfast with John and Eddy",
+    "8:00 am\u20139:00 am: Help the kids with their schoolwork",
+    "9:00 am\u20139:45 am: Review teaching materials and get ready to leave",
+    "9:45 am\u201310:00 am: Travel to Oak Hill College",
+    "10:00 am\u201312:00 pm: Teach philosophy at Oak Hill College",
+    "12:00 pm\u201312:30 pm: Take a break and stop by Hobbs Cafe",
+    "12:30 pm\u20132:00 pm: Continue teaching at Oak Hill College",
+    "2:00 pm\u20132:30 pm: Travel home",
+    "2:30 pm\u20134:30 pm: Work on research paper",
+    "4:30 pm\u20135:00 pm: Help the kids with their schoolwork",
+    "5:00 pm\u20136:00 pm: Have dinner with the family and tidy up",
+    "6:00 pm\u20137:00 pm: Spend time with John and the kids",
+    "7:00 pm\u20138:30 pm: Continue research work or prepare for class",
+    "8:30 pm\u20139:30 pm: Relax with the family",
+    "9:30 pm\u201310:30 pm: Get ready for bed and unwind",
+    "10:30 pm\u201311:00 pm: Quiet time before bed",
+    "11:00 pm: Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up, washing up, and getting ready for the day",
+      60
+    ],
+    [
+      "Helping the kids with their schoolwork",
+      60
+    ],
+    [
+      "Reviewing teaching materials and getting ready to leave",
+      60
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (Settle in and prepare philosophy materials)",
+      10
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (on the way to Introduce the topic and learning goals)",
+      0
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon)",
+      5
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (Teach core philosophical concepts)",
+      35
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (on the way to on the way to Guide discussion and student questions)",
+      0
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (conversing about Mei Lin, a philosophy teacher, and Wolfgang Schulz, a chemistry student, discussing how practical wisdom guides context-sensitive choices and how experience, reflection, and weighing evidence help them judge between possible responses or reaction pathways.)",
+      25
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (conversing about Mei Lin and Eddy Lin discussing ethical approaches, virtue, and practical wisdom while connecting them to Eddy\u2019s jazz-and-ambient composition project and his process of refining it through listening and feedback)",
+      22
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (Lead an applied exercise or close reading)",
+      25
+    ],
+    [
+      "Teaching philosophy at Oak Hill College (Summarize key ideas and assign follow-up work)",
+      15
+    ],
+    [
+      "Taking a break at Hobbs Cafe",
+      35
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (on the way to on the way to Continue lecturing on philosophy)",
+      0
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (conversing about John Lin and Mei Lin taking a brief coffee-and-muffin break, discussing his busy morning at the pharmacy, her philosophy class preparation, and his return to work by 12:30)",
+      9
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (on the way to on the way to conversing about Ayesha Khan and Mei Lin discussing Ayesha\u2019s thesis comparison of Hamlet\u2019s ambiguous courtly wordplay and Mercutio\u2019s public pun about death, how audience and setting shape their effects, and their respective teaching.)",
+      0
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (conversing about Mei Lin and Klaus Mueller discussing how practical wisdom requires interpreting evidence in context, as Klaus researches redevelopment\u2019s effects on longtime residents using rent and displacement data alongside residents\u2019 accounts while protecting their privacy and inviting them to explain their experiences.)",
+      24
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (conversing about Mei Lin ordering a coffee and muffin from Isabella Rodriguez while waiting for John to join her for a break.)",
+      3
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (Continue teaching philosophy at Oak Hill College) (Guide students through a discussion)",
+      20
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (on the way to Answer questions and wrap up the lesson)",
+      0
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College (conversing about Eddy Lin and Mei Lin discussing practical wisdom, listening to diverse perspectives, and testing composition revisions to make a musical transition feel natural, reassuring, and recognizable.)",
+      22
+    ],
+    [
+      "Traveling home from Oak Hill College (Wrap up teaching and gather materials)",
+      5
+    ],
+    [
+      "Traveling home from Oak Hill College (Walk to the parking area)",
+      5
+    ],
+    [
+      "Traveling home from Oak Hill College (on the way to Drive home from Oak Hill College)",
+      0
+    ],
+    [
+      "Traveling home from Oak Hill College (conversing about Mei Lin and Maria Lopez discussing how system boundaries and time intervals help determine whether external impulse can be neglected in collision problems, alongside Eddy\u2019s comparison of music transitions using neutral, blind listener feedback and varied listening order)",
+      25
+    ],
+    [
+      "Traveling home from Oak Hill College (on the way to Park and bring belongings inside)",
+      0
+    ],
+    [
+      "Traveling home from Oak Hill College (conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions)",
+      20
+    ],
+    [
+      "Traveling home from Oak Hill College (Settle in at home)",
+      5
+    ],
+    [
+      "Working on her research paper (Review research notes and outline)",
+      15
+    ],
+    [
+      "Working on her research paper (Analyze sources and evidence)",
+      25
+    ],
+    [
+      "Working on her research paper (Draft a section of the paper)",
+      35
+    ],
+    [
+      "Working on her research paper (Check citations and supporting details)",
+      18
+    ],
+    [
+      "Working on her research paper (Revise for clarity and coherence)",
+      15
+    ],
+    [
+      "Having dinner with her family and tidying up (on the way to Having dinner with her family and tidying u)",
+      0
+    ],
+    [
+      "Having dinner with her family and tidying up (conversing about Mei Lin and John Lin catching up after his trip home and discussing how she is revising her research paper to ensure her claims accurately reflect the evidence in her sources)",
+      15
+    ],
+    [
+      "Spending time with her family (Check in with John and Eddy about their day)",
+      10
+    ],
+    [
+      "Spending time with her family (Help the kids with schoolwork)",
+      25
+    ],
+    [
+      "Spending time with her family (Spend time together talking and sharing)",
+      15
+    ],
+    [
+      "Spending time with her family (Tidy up and get ready for the evening)",
+      10
+    ],
+    [
+      "Continuing research work or preparing for class (Review research notes and class materials)",
+      20
+    ],
+    [
+      "Continuing research work or preparing for class (Identify the key research question or class topic)",
+      15
+    ],
+    [
+      "Continuing research work or preparing for class (Read sources and gather supporting evidence)",
+      30
+    ],
+    [
+      "Continuing research work or preparing for class (Develop the argument and organize ideas)",
+      25
+    ],
+    [
+      "Continuing research work or preparing for class (Draft or revise the research paper)",
+      20
+    ],
+    [
+      "Continuing research work or preparing for class (Check citations and save progress)",
+      10
+    ],
+    [
+      "Relaxing with the family",
+      60
+    ],
+    [
+      "Getting ready for bed and unwinding",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      5
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      3
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      15
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      12
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      12
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up, washing up, and getting ready for the day",
+      60
+    ],
+    [
+      "Helping the kids with their schoolwork",
+      60
+    ],
+    [
+      "Reviewing teaching materials and getting ready to leave",
+      60
+    ],
+    [
+      "Teaching philosophy at Oak Hill College",
+      120
+    ],
+    [
+      "Taking a break at Hobbs Cafe",
+      60
+    ],
+    [
+      "Continuing to teach philosophy at Oak Hill College",
+      60
+    ],
+    [
+      "Traveling home from Oak Hill College",
+      60
+    ],
+    [
+      "Working on her research paper",
+      120
+    ],
+    [
+      "Having dinner with her family and tidying up",
+      60
+    ],
+    [
+      "Spending time with her family",
+      60
+    ],
+    [
+      "Continuing research work or preparing for class",
+      120
+    ],
+    [
+      "Relaxing with the family",
+      60
+    ],
+    [
+      "Getting ready for bed and unwinding",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Lin family's house:common room:common room table",
+  "act_start_time": "February 13, 2023, 17:52:00",
+  "act_duration": 15,
+  "act_description": "Spending time with her family (Spend time together talking and sharing)",
+  "act_pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcac",
+  "act_event": [
+    "Mei Lin",
+    "Mei Lin",
+    "is"
+  ],
+  "act_obj_description": "being used",
+  "act_obj_pronunciatio": "\ud83d\udee0\ufe0f",
+  "act_obj_event": [
+    "common room table",
+    "common room table",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "John Lin": 452,
+    "Eddy Lin": -676,
+    "Wolfgang Schulz": -256,
+    "Ayesha Khan": -1138,
+    "Isabella Rodriguez": -1012,
+    "Klaus Mueller": -862,
+    "Maria Lopez": -382
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

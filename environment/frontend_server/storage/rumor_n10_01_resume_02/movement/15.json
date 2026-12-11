@@ -1,0 +1,285 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Greet customers warmly and help them settle in) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\u23f0\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        124,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "Working on his gentrification research paper at the library (Review research notes and sources) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        92,
+        63
+      ],
+      "pronunciatio": "\ud83e\uddf3\ud83c\udfeb",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        117,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Wolfgang Schulz discussing their studies: Ayesha\u2019s thesis on Shakespearean wordplay and imagery, especially examples in Hamlet, and Wolfgang\u2019s chemistry exam preparation, including reaction mechanisms and effective study strategies @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Wolfgang! How\u2019s your chemistry coursework going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hi, Ayesha! It\u2019s going well\u2014I\u2019ve been reviewing chemistry for my exams and trying to make my study sessions more efficient. How are your classes going?"
+        ],
+        [
+          "Ayesha Khan",
+          "My classes are going well, thanks! I\u2019m taking writing classes and working on my thesis about language in Shakespeare\u2019s plays. What\u2019s been helping you make your study sessions more efficient?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019ve been using focused, timed study sessions and taking short breaks between them. Working through practice problems instead of just rereading my notes has helped too. Your thesis sounds fascinating\u2014what part of Shakespeare\u2019s language are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at how Shakespeare uses wordplay and imagery to shape the characters and themes. I\u2019m still narrowing down my focus, so your tip about working through practice problems is helpful\u2014good luck with your exams!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Ayesha! Your thesis sounds really interesting\u2014wordplay and imagery must give you plenty to explore. Good luck narrowing down your focus!"
+        ],
+        [
+          "Ayesha Khan",
+          "Thanks, Wolfgang! I\u2019ll keep exploring those ideas. Which chemistry topics are you focusing on for your exams?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on the topics most likely to come up on the exam, especially reaction mechanisms and chemical equilibrium. I\u2019m using practice problems to see which areas need more work. What Shakespeare play are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I haven\u2019t settled on one play yet\u2014I\u2019m comparing a few to see where wordplay and imagery most strongly shape the characters and themes. Hamlet is one possibility. What do you find most challenging about reaction mechanisms?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I find keeping track of electron movement and predicting which pathway is favored the most challenging. Drawing out each step helps, but I still need plenty of practice. Hamlet sounds like an interesting choice\u2014have you found a passage where the wordplay really stands out?"
+        ],
+        [
+          "Ayesha Khan",
+          "One passage I\u2019m considering is Hamlet\u2019s \u201ca little more than kin, and less than kind\u201d\u2014the play on \u201ckin\u201d and \u201ckind\u201d hints at his hostility toward Claudius. I\u2019m still comparing it with other examples. Do drawing out the steps help you see which reaction pathway is favored?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, drawing out each step helps me follow the electron movement and compare possible pathways. I still have to consider things like the reaction conditions and the stability of intermediates to decide which route is favored. That \u201ckin\u201d and \u201ckind\u201d example is great\u2014have you found any other wordplay that might make a useful comparison?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m also considering Hamlet\u2019s \u201cI am too much i\u2019 the sun,\u201d which plays on \u201csun\u201d and \u201cson\u201d to capture his discomfort with being Claudius\u2019s stepson. It could make an interesting comparison with \u201ckin\u201d and \u201ckind.\u201d Thanks for asking! For your reaction mechanisms, do you have a particular way of practicing electron movement?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually draw the mechanism one step at a time, adding curved arrows for each electron movement and checking the charges and intermediates after every step. Then I compare possible pathways under the reaction conditions and work a few problems without looking at the solutions. The \u201csun\u201d and \u201cson\u201d example is a great comparison with \u201ckin\u201d and \u201ckind\u201d\u2014are you leaning toward Hamlet for your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m leaning toward Hamlet, especially with those two examples, but I want to compare them with a few passages from other plays before deciding. Your step-by-step approach sounds really helpful\u2014what reaction conditions do you find most important when comparing pathways?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I pay closest attention to the solvent, temperature, and whether there\u2019s a catalyst, since they can affect intermediate stability and which pathway is favored. The concentrations of the reactants can matter too, depending on the reaction. Comparing those conditions alongside the mechanism helps me decide. What other plays are you considering for comparison?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        90,
+        74
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon @ <persona> John Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, how's the philosophy class preparation going? Do you have a moment to talk?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks! I\u2019m getting the philosophy materials ready, and I have a moment to talk. How are things at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "Things are going well at the pharmacy\u2014it's been a steady morning helping customers. I'm hoping to take a quick break at Hobbs Cafe later. What materials are you getting ready for class?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m organizing the readings and discussion questions for today\u2019s philosophy class. Hobbs Cafe sounds nice\u2014I may stop by during my break too. What are you hoping to get there?"
+        ],
+        [
+          "John Lin",
+          "Probably a coffee and a small snack. If your break lines up with mine, it\u2019d be nice to see you there around noon. I hope the class prep goes smoothly!"
+        ],
+        [
+          "Mei Lin",
+          "Thanks! The prep is going smoothly. I\u2019m planning to stop by Hobbs Cafe around noon, so it would be lovely to see you there. Enjoy your coffee and snack!"
+        ],
+        [
+          "John Lin",
+          "That sounds great, Mei. I\u2019ll see you at Hobbs Cafe around noon\u2014good luck with the class!"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        38,
+        51
+      ],
+      "pronunciatio": "\ud83d\udcd6\u2615",
+      "description": "Reading at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        114,
+        53
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Wolfgang Schulz discussing their studies: Ayesha\u2019s thesis on Shakespearean wordplay and imagery, especially examples in Hamlet, and Wolfgang\u2019s chemistry exam preparation, including reaction mechanisms and effective study strategies @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Wolfgang! How\u2019s your chemistry coursework going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hi, Ayesha! It\u2019s going well\u2014I\u2019ve been reviewing chemistry for my exams and trying to make my study sessions more efficient. How are your classes going?"
+        ],
+        [
+          "Ayesha Khan",
+          "My classes are going well, thanks! I\u2019m taking writing classes and working on my thesis about language in Shakespeare\u2019s plays. What\u2019s been helping you make your study sessions more efficient?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019ve been using focused, timed study sessions and taking short breaks between them. Working through practice problems instead of just rereading my notes has helped too. Your thesis sounds fascinating\u2014what part of Shakespeare\u2019s language are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at how Shakespeare uses wordplay and imagery to shape the characters and themes. I\u2019m still narrowing down my focus, so your tip about working through practice problems is helpful\u2014good luck with your exams!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Ayesha! Your thesis sounds really interesting\u2014wordplay and imagery must give you plenty to explore. Good luck narrowing down your focus!"
+        ],
+        [
+          "Ayesha Khan",
+          "Thanks, Wolfgang! I\u2019ll keep exploring those ideas. Which chemistry topics are you focusing on for your exams?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on the topics most likely to come up on the exam, especially reaction mechanisms and chemical equilibrium. I\u2019m using practice problems to see which areas need more work. What Shakespeare play are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I haven\u2019t settled on one play yet\u2014I\u2019m comparing a few to see where wordplay and imagery most strongly shape the characters and themes. Hamlet is one possibility. What do you find most challenging about reaction mechanisms?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I find keeping track of electron movement and predicting which pathway is favored the most challenging. Drawing out each step helps, but I still need plenty of practice. Hamlet sounds like an interesting choice\u2014have you found a passage where the wordplay really stands out?"
+        ],
+        [
+          "Ayesha Khan",
+          "One passage I\u2019m considering is Hamlet\u2019s \u201ca little more than kin, and less than kind\u201d\u2014the play on \u201ckin\u201d and \u201ckind\u201d hints at his hostility toward Claudius. I\u2019m still comparing it with other examples. Do drawing out the steps help you see which reaction pathway is favored?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, drawing out each step helps me follow the electron movement and compare possible pathways. I still have to consider things like the reaction conditions and the stability of intermediates to decide which route is favored. That \u201ckin\u201d and \u201ckind\u201d example is great\u2014have you found any other wordplay that might make a useful comparison?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m also considering Hamlet\u2019s \u201cI am too much i\u2019 the sun,\u201d which plays on \u201csun\u201d and \u201cson\u201d to capture his discomfort with being Claudius\u2019s stepson. It could make an interesting comparison with \u201ckin\u201d and \u201ckind.\u201d Thanks for asking! For your reaction mechanisms, do you have a particular way of practicing electron movement?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually draw the mechanism one step at a time, adding curved arrows for each electron movement and checking the charges and intermediates after every step. Then I compare possible pathways under the reaction conditions and work a few problems without looking at the solutions. The \u201csun\u201d and \u201cson\u201d example is a great comparison with \u201ckin\u201d and \u201ckind\u201d\u2014are you leaning toward Hamlet for your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m leaning toward Hamlet, especially with those two examples, but I want to compare them with a few passages from other plays before deciding. Your step-by-step approach sounds really helpful\u2014what reaction conditions do you find most important when comparing pathways?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I pay closest attention to the solvent, temperature, and whether there\u2019s a catalyst, since they can affect intermediate stability and which pathway is favored. The concentrations of the reactants can matter too, depending on the reaction. Comparing those conditions alongside the mechanism helps me decide. What other plays are you considering for comparison?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        74
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon @ <persona> Mei Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, how's the philosophy class preparation going? Do you have a moment to talk?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks! I\u2019m getting the philosophy materials ready, and I have a moment to talk. How are things at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "Things are going well at the pharmacy\u2014it's been a steady morning helping customers. I'm hoping to take a quick break at Hobbs Cafe later. What materials are you getting ready for class?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m organizing the readings and discussion questions for today\u2019s philosophy class. Hobbs Cafe sounds nice\u2014I may stop by during my break too. What are you hoping to get there?"
+        ],
+        [
+          "John Lin",
+          "Probably a coffee and a small snack. If your break lines up with mine, it\u2019d be nice to see you there around noon. I hope the class prep goes smoothly!"
+        ],
+        [
+          "Mei Lin",
+          "Thanks! The prep is going smoothly. I\u2019m planning to stop by Hobbs Cafe around noon, so it would be lovely to see you there. Enjoy your coffee and snack!"
+        ],
+        [
+          "John Lin",
+          "That sounds great, Mei. I\u2019ll see you at Hobbs Cafe around noon\u2014good luck with the class!"
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        64
+      ],
+      "pronunciatio": "\u2615\ufe0f\ud83d\ude0c",
+      "description": "Taking a break at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:02:30"
+  }
+}

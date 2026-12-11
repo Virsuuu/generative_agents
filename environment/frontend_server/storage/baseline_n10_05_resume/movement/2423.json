@@ -1,0 +1,269 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller asking Isabella Rodriguez for local leads for his paper on neighborhoods around Oak Hill College, including community groups and public sources, while planning to check with his professor about consent before contacting anyone @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi, Klaus! How\u2019s dinner? I remember you were looking for local perspectives for your paper on the neighborhoods around Oak Hill College. Have you found any interesting leads?"
+        ],
+        [
+          "Klaus Mueller",
+          "Dinner\u2019s good, thanks! I\u2019ve got a few promising leads: Maria suggested Oak Hill\u2019s community engagement office, and Sam recommended comparing planning documents and housing data with tenant and neighborhood-group reports. I\u2019m going to check with my professor about the consent process before contacting anyone. Do you know any local groups or sources I should look into?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Those sound like thoughtful leads, especially comparing official records with what residents say. I don\u2019t know a specific tenant group well enough to point you to one, but people who come through the caf\u00e9 may know neighborhood associations or local housing groups you could contact\u2014with their permission, of course. The public library might also help you find local reports and meeting notes. Let me know what your professor says about consent, and I can keep an ear out for useful leads."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Isabella\u2014that\u2019s really helpful. I\u2019ll check the public library for local reports and meeting notes, and I\u2019ll ask my professor about consent before reaching out to anyone. If you hear of a neighborhood group or useful source, I\u2019d appreciate the lead, but no pressure."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Of course, Klaus\u2014I\u2019ll keep an ear out for any useful leads. Enjoy your dinner, and good luck with the paper!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        22
+      ],
+      "pronunciatio": "\ud83d\ude97\u269b\ufe0f",
+      "description": "working on physics coursework (on the way to Work through assigned physics problems) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        74,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller asking Isabella Rodriguez for local leads for his paper on neighborhoods around Oak Hill College, including community groups and public sources, while planning to check with his professor about consent before contacting anyone @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi, Klaus! How\u2019s dinner? I remember you were looking for local perspectives for your paper on the neighborhoods around Oak Hill College. Have you found any interesting leads?"
+        ],
+        [
+          "Klaus Mueller",
+          "Dinner\u2019s good, thanks! I\u2019ve got a few promising leads: Maria suggested Oak Hill\u2019s community engagement office, and Sam recommended comparing planning documents and housing data with tenant and neighborhood-group reports. I\u2019m going to check with my professor about the consent process before contacting anyone. Do you know any local groups or sources I should look into?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Those sound like thoughtful leads, especially comparing official records with what residents say. I don\u2019t know a specific tenant group well enough to point you to one, but people who come through the caf\u00e9 may know neighborhood associations or local housing groups you could contact\u2014with their permission, of course. The public library might also help you find local reports and meeting notes. Let me know what your professor says about consent, and I can keep an ear out for useful leads."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Isabella\u2014that\u2019s really helpful. I\u2019ll check the public library for local reports and meeting notes, and I\u2019ll ask my professor about consent before reaching out to anyone. If you hear of a neighborhood group or useful source, I\u2019d appreciate the lead, but no pressure."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Of course, Klaus\u2014I\u2019ll keep an ear out for any useful leads. Enjoy your dinner, and good luck with the paper!"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        91,
+        66
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy and his father John discussing John\u2019s errands at Willow Market and the busy pharmacy, preparing and sharing dinner with Mei, and catching up about their day and Eddy\u2019s plans to write a composition @ <persona> John Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey, Dad, welcome home! How did things go at Willow Market and the pharmacy? Dinner\u2019s cooking\u2014can I help you with anything?"
+        ],
+        [
+          "John Lin",
+          "Thanks, Eddy! The pharmacy was busy, but things went smoothly. I\u2019ll wash up and set the table\u2014would that help?"
+        ],
+        [
+          "Eddy Lin",
+          "That would help a lot, thanks, Dad. I\u2019ll finish up dinner while you set the table. Glad the pharmacy went smoothly\u2014was it busy all day?"
+        ],
+        [
+          "John Lin",
+          "It was fairly busy most of the day, though there were a few quieter moments. I\u2019ll get the table set now\u2014thanks for finishing dinner."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, Dad. Dinner should be ready soon. Did you get everything you needed at Willow Market?"
+        ],
+        [
+          "John Lin",
+          "Yes, everything I needed at Willow Market was taken care of. Thanks for asking! How\u2019s dinner coming along?"
+        ],
+        [
+          "Eddy Lin",
+          "It\u2019s coming along well\u2014just about ready. Thanks for setting the table; we can eat in a few minutes."
+        ],
+        [
+          "John Lin",
+          "That\u2019s great\u2014thanks for finishing dinner, Eddy. Let\u2019s call Mei and sit down to eat."
+        ],
+        [
+          "Eddy Lin",
+          "Sure, I\u2019ll call Mei. Dinner\u2019s ready\u2014let\u2019s sit down and eat."
+        ],
+        [
+          "John Lin",
+          "Thanks, Eddy. Let\u2019s sit down and enjoy dinner together."
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m glad we can all sit down together. Mei, come join us\u2014let\u2019s enjoy dinner!"
+        ],
+        [
+          "John Lin",
+          "Thanks, Eddy. Dinner looks wonderful\u2014let\u2019s enjoy it together, Mei."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, Dad! I\u2019m glad dinner looks good. Let\u2019s dig in and enjoy it together."
+        ],
+        [
+          "John Lin",
+          "This is delicious, Eddy. How was your day today?"
+        ],
+        [
+          "Eddy Lin",
+          "It was good, Dad. I had classes at Oak Hill and spent some time studying at Hobbs Cafe. I\u2019m looking forward to working on my composition tonight. How was the rest of your day?"
+        ],
+        [
+          "John Lin",
+          "The rest of my day went well. The pharmacy was busy, but I enjoyed helping customers, and I\u2019m glad to be home with you and Mei now. What are you planning to write your composition about?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcd6",
+      "description": "Studying at the library and working on thesis notes (Record thesis notes with quotations and page references) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        93,
+        66
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83e\udd58",
+      "description": "Having dinner with John and Eddy (Set the table and get dinner ready) @ the Ville:Lin family's house:kitchen:cooking area",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfd8\ufe0f",
+      "description": "Having dinner with Jennifer (conversing about Klaus Mueller and Sam Moore chatting about dinner and Klaus\u2019s search for diverse perspectives and local sources for his gentrification paper focused on neighborhoods around Oak Hill College) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        107,
+        57
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcda",
+      "description": "Reviewing notes and preparing for exams (Create a concise exam review sheet) @ the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room:desk",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        65
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy and his father John discussing John\u2019s errands at Willow Market and the busy pharmacy, preparing and sharing dinner with Mei, and catching up about their day and Eddy\u2019s plans to write a composition @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey, Dad, welcome home! How did things go at Willow Market and the pharmacy? Dinner\u2019s cooking\u2014can I help you with anything?"
+        ],
+        [
+          "John Lin",
+          "Thanks, Eddy! The pharmacy was busy, but things went smoothly. I\u2019ll wash up and set the table\u2014would that help?"
+        ],
+        [
+          "Eddy Lin",
+          "That would help a lot, thanks, Dad. I\u2019ll finish up dinner while you set the table. Glad the pharmacy went smoothly\u2014was it busy all day?"
+        ],
+        [
+          "John Lin",
+          "It was fairly busy most of the day, though there were a few quieter moments. I\u2019ll get the table set now\u2014thanks for finishing dinner."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, Dad. Dinner should be ready soon. Did you get everything you needed at Willow Market?"
+        ],
+        [
+          "John Lin",
+          "Yes, everything I needed at Willow Market was taken care of. Thanks for asking! How\u2019s dinner coming along?"
+        ],
+        [
+          "Eddy Lin",
+          "It\u2019s coming along well\u2014just about ready. Thanks for setting the table; we can eat in a few minutes."
+        ],
+        [
+          "John Lin",
+          "That\u2019s great\u2014thanks for finishing dinner, Eddy. Let\u2019s call Mei and sit down to eat."
+        ],
+        [
+          "Eddy Lin",
+          "Sure, I\u2019ll call Mei. Dinner\u2019s ready\u2014let\u2019s sit down and eat."
+        ],
+        [
+          "John Lin",
+          "Thanks, Eddy. Let\u2019s sit down and enjoy dinner together."
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m glad we can all sit down together. Mei, come join us\u2014let\u2019s enjoy dinner!"
+        ],
+        [
+          "John Lin",
+          "Thanks, Eddy. Dinner looks wonderful\u2014let\u2019s enjoy it together, Mei."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, Dad! I\u2019m glad dinner looks good. Let\u2019s dig in and enjoy it together."
+        ],
+        [
+          "John Lin",
+          "This is delicious, Eddy. How was your day today?"
+        ],
+        [
+          "Eddy Lin",
+          "It was good, Dad. I had classes at Oak Hill and spent some time studying at Hobbs Cafe. I\u2019m looking forward to working on my composition tonight. How was the rest of your day?"
+        ],
+        [
+          "John Lin",
+          "The rest of my day went well. The pharmacy was busy, but I enjoyed helping customers, and I\u2019m glad to be home with you and Mei now. What are you planning to write your composition about?"
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        70,
+        67
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0c",
+      "description": "spending the evening at home with Jane (Greet Jane and unwind together) @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:43:50"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciatio": "\ud83c\udfb6\ud83c\udf3f",
+      "description": "Serving customers and helping them feel at home (conversing about Isabella Rodriguez and Mei Lin discussing how Ophelia\u2019s songs and flowers\u2014especially rue\u2014express her grief, anger, and quiet resistance, how the court and Hamlet interpret or overshadow her suffering, and whether Shakespeare asks the audience to hear her more fully.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        126,
+        54
+      ],
+      "pronunciatio": "\ud83c\udfae\ud83d\udc4b",
+      "description": "Twitch streaming and gaming (on the way to Stream gameplay and greet chat) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        131,
+        46
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfb6",
+      "description": "Writing a draft section of the paper, considering different perspectives (conversing about Klaus Mueller and Ayesha Khan discussing Ophelia\u2019s songs and flowers in Hamlet, how the court interprets and constrains their meanings, and parallels with the evolving bass line in Eddy\u2019s instrumental music project) @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciatio": "\ud83c\udfbc\ud83e\udd1d",
+      "description": "Going to Hobbs Cafe (conversing about Sam Moore and Eddy Lin discussing Eddy\u2019s 76-BPM composition blending Bach-inspired counterpoint, Bill Evans\u2013influenced jazz harmony, and restrained ambient strings, while connecting its quiet support and steady bass to Hamlet\u2019s friendship with Horatio and Sam\u2019s memories of a reliable Navy shipmate) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfad\ud83c\udfb6",
+      "description": "Taking a break at Hobbs Cafe (conversing about Klaus Mueller and Ayesha Khan discussing Ophelia\u2019s songs and flowers in Hamlet, how the court interprets and constrains their meanings, and parallels with the evolving bass line in Eddy\u2019s instrumental music project) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83e\udd40\ud83c\udfb6",
+      "description": "Taking a break and having lunch (conversing about Isabella Rodriguez and Mei Lin discussing how Ophelia\u2019s songs and flowers\u2014especially rue\u2014express her grief, anger, and quiet resistance, how the court and Hamlet interpret or overshadow her suffering, and whether Shakespeare asks the audience to hear her more fully.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        75,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfbc\ud83e\udd1d",
+      "description": "Sharing navy stories and advice with a friend or neighbor (conversing about Sam Moore and Eddy Lin discussing Eddy\u2019s 76-BPM composition blending Bach-inspired counterpoint, Bill Evans\u2013influenced jazz harmony, and restrained ambient strings, while connecting its quiet support and steady bass to Hamlet\u2019s friendship with Horatio and Sam\u2019s memories of a reliable Navy shipmate) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83d\udcda",
+      "description": "Working on chemistry assignments @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        53
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83d\udcb0",
+      "description": "Returning to the pharmacy counter and assisting customers (Process sales and prepare prescriptions) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        78,
+        52
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\udcdd",
+      "description": "Helping customers at the grocery counter and managing store operations (Check inventory and update stock records) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:21:00"
+  }
+}

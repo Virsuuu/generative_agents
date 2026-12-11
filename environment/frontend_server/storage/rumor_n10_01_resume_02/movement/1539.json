@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83e\udd64",
+      "description": "Standing at the counter, serving customers and making them feel welcome (on the way to Prepare and serve drinks and food) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        110,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Eddy Lin discussing Eddy\u2019s effort to refine a natural, recognizable musical transition using classmates\u2019 blind feedback, while Maria shares her approach to momentum problems and deciding when external impulse can be neglected @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey, Eddy! How are classes going? I remember you and Mei were working on making a musical transition feel natural and recognizable\u2014have you made any progress with it?"
+        ],
+        [
+          "Eddy Lin",
+          "Classes are going well! I\u2019ve been testing a smoother handoff from the ambient section back to the soft jazz motif, and it\u2019s starting to feel more natural. I\u2019m hoping to get some classmates\u2019 feedback after class. How\u2019s your physics studying going?"
+        ],
+        [
+          "Maria Lopez",
+          "It\u2019s going pretty well! I\u2019m working through momentum problems and practicing how to choose the right system boundaries. Your transition sounds like it\u2019s coming together\u2014getting classmates\u2019 feedback should be helpful. What kind of reaction are you hoping the handoff will create?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m hoping it feels reassuring, like the motif\u2019s return belongs there rather than arriving abruptly, while still sounding a little fresh. I\u2019ll ask my classmates whether they recognize it and whether the shift feels natural. For your momentum problems, what clues help you decide which objects to include in the system?"
+        ],
+        [
+          "Maria Lopez",
+          "I start by identifying which objects interact during the collision and include them if I want those collision forces to be internal. Then I check whether external forces give the system a significant impulse over the time involved; if not, total momentum is conserved to the accuracy I need. I hope your classmates can tell you whether the motif feels both familiar and a little fresh\u2014what would you change if they say the handoff still feels abrupt?"
+        ],
+        [
+          "Eddy Lin",
+          "If they still find it abrupt, I could try letting a note or texture from the ambient section carry into the motif\u2019s return, or make the transition unfold a little more gradually. I might compare two versions and ask which feels more natural while keeping the motif recognizable. With your momentum problems, how do you judge whether an external force\u2019s impulse is small enough to ignore?"
+        ],
+        [
+          "Maria Lopez",
+          "I estimate the external impulse over the collision interval\u2014roughly the net external force times the time involved\u2014and compare it with the system\u2019s momentum or the accuracy the problem requires. If it\u2019s negligible on that scale, I treat total momentum as conserved; otherwise, I account for it. Your idea of comparing two transition versions sounds useful\u2014would you have classmates listen without telling them which one is the revision?"
+        ],
+        [
+          "Eddy Lin",
+          "Yeah, that could help me get a more honest first impression. I\u2019ll play them without saying which one I changed, then ask which transition feels more natural and whether the motif still feels recognizable. For your problems, do you have a quick way to estimate the external impulse when the force changes during the collision?"
+        ],
+        [
+          "Maria Lopez",
+          "If the force changes during the collision, I\u2019d estimate its average value over the collision interval and use impulse \u2248 average net external force \u00d7 time. If I have a force-time graph, the area under the curve gives the impulse; then I\u2019d compare it with the system\u2019s momentum change or the problem\u2019s required accuracy. Your blind comparison sounds like a great way to get useful feedback\u2014will you ask classmates what specifically made one version feel more natural?"
+        ],
+        [
+          "Eddy Lin",
+          "Definitely\u2014I\u2019ll ask what specifically made one version feel more natural, like whether the lingering texture or the gradual entrance helped, and whether the motif still felt recognizable. That should give me something concrete to revise. Thanks for the force-time graph tip, too!"
+        ],
+        [
+          "Maria Lopez",
+          "That sounds like a useful way to turn their impressions into specific revision ideas. I\u2019d be curious whether the lingering texture or the gradual entrance makes the bigger difference\u2014do you already have a favorite version?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m leaning toward the gradual entrance, but I don\u2019t want to trust my own first impression too much\u2014I\u2019ll compare it with the lingering-texture version and see what classmates notice. Which one would you guess will feel more natural?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d guess the gradual entrance may feel more natural because it gives listeners time to settle into the motif, though the lingering texture could make the connection feel especially smooth. Comparing both versions without telling your classmates which is which should help you find out\u2014what do you think you\u2019ll listen for in their feedback?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ll listen for whether the ambient section has enough room to breathe, whether the motif still feels recognizable when it returns, and what specifically makes the handoff feel natural\u2014like the gradual entrance or the lingering texture. I\u2019m curious to see if my classmates notice the same things I do. How are your momentum problems coming along?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going well! I\u2019m getting better at defining the system and collision interval first, then checking whether the external impulse is small enough to neglect before using momentum conservation. I\u2019m also being careful not to assume kinetic energy is conserved unless the collision is elastic. Your feedback checklist sounds thoughtful\u2014will you try both versions with the same classmates?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes, I\u2019ll try both versions with the same classmates so their reactions are easier to compare. I might switch the order for different listeners to avoid one version getting an advantage. Glad your momentum approach is clicking\u2014being careful about kinetic energy is a good reminder. Do your problems usually specify whether a collision is elastic?"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller\u2019s effort to connect neighborhood rent and displacement data with residents\u2019 accounts fairly and protect their privacy, while he and Wolfgang Schulz compare it with Wolfgang\u2019s step-by-step approach to chemistry mechanisms and agree to review each other\u2019s work over coffee @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus, good to see you again. How\u2019s the gentrification paper coming along? Have you made progress bringing the housing data and residents\u2019 accounts together?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey, Wolfgang! I\u2019ve made some progress. I\u2019m pairing rent and displacement data with residents\u2019 accounts so the numbers don\u2019t lose the context of people\u2019s experiences. I\u2019m also being careful to protect their privacy and represent different perspectives fairly. How\u2019s your chemistry work going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds like a thoughtful way to keep the data grounded in people\u2019s experiences. My chemistry work is going well\u2014I\u2019m focusing on reaction mechanisms and breaking them into steps so I can understand the logic instead of just memorizing them. What\u2019s been the trickiest part of bringing the residents\u2019 accounts and the housing data together?"
+        ],
+        [
+          "Klaus Mueller",
+          "The trickiest part is connecting neighborhood-level rent and displacement trends to individual accounts without making the numbers seem to explain every person\u2019s experience. I\u2019m trying to show where the evidence supports a connection while preserving the differences in residents\u2019 stories. Your step-by-step approach to mechanisms sounds useful\u2014how do you check that you haven\u2019t skipped an important step?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I check each step by drawing the electron movement and tracking charges and bonds, then I make sure the intermediates and overall reaction are consistent. If something doesn\u2019t balance, I go back to find where I skipped a step. Your approach sounds similar: let each source support what it can, without asking the data to explain every individual story. Have you found a way to show those neighborhood trends and personal accounts side by side?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m thinking of presenting the neighborhood trends alongside anonymized residents\u2019 accounts, with a note about what the data can\u2014and can\u2019t\u2014tell us about individual experiences. That way readers can compare the patterns without treating them as a complete explanation of anyone\u2019s story. Do you find explaining your mechanisms aloud helps you catch gaps too?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely\u2014explaining a mechanism aloud forces me to make each step explicit, and I often notice a missing charge or an unexplained intermediate that way. Your idea of showing the trends beside anonymized accounts, with clear limits on what the data can establish, sounds like a fair way to preserve both the patterns and the individual stories. How will you choose which accounts to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll choose accounts that illuminate different experiences and perspectives, rather than only ones that fit a particular pattern. I\u2019ll make sure they\u2019re shared with consent, anonymized, and presented with enough context to avoid implying that one person\u2019s story represents everyone. How do you decide which examples are most useful when you\u2019re explaining a mechanism?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I choose examples that make a key step or contrast clear, especially cases where changing the substrate, reagent, solvent, or temperature changes whether substitution or elimination is favored. I check that the conditions support the pathway I\u2019m explaining, and I note when information is missing rather than treating one example as a universal rule. That seems similar to choosing accounts that add perspective without making one story stand for everyone. Do you have a way of checking that the context around each account is enough?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m checking that each account includes the relevant context\u2014like changes in rent, household circumstances, and how residents describe their choices\u2014without adding details that could identify them. When possible, I\u2019ll also ask whether my summary reflects what they meant, and I\u2019ll be clear about what I don\u2019t know. That should help readers understand the account without treating it as universal. Do you ever ask someone else to review your mechanism explanations?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I sometimes explain a mechanism to a classmate and ask them to follow the electron movement and point out anything unclear or inconsistent. A fresh set of eyes can catch a skipped step I\u2019ve gotten used to. I\u2019d be happy to look over your draft sometime too."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019d really appreciate a fresh set of eyes on the draft, especially on whether I\u2019m making the limits of the data clear. I can bring it by once I\u2019ve shaped this section. And if you\u2019d like, I\u2019d be happy to hear you explain one of those mechanisms sometime and help spot any gaps too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds great\u2014I'd be glad to explain one of my mechanisms and get your feedback. Bring the draft by when that section is ready, and we can trade notes over coffee."
+        ],
+        [
+          "Klaus Mueller",
+          "Sounds good\u2014I'll bring the section once it\u2019s ready, and we can trade notes over coffee. I\u2019m curious to hear how you explain one of those mechanisms, too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Perfect\u2014let me know when the section is ready, and we\u2019ll compare notes over coffee. I\u2019ll bring a mechanism that\u2019s useful to talk through."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019ll let you know when the section is ready. Good luck with your chemistry work, and I\u2019m looking forward to trading notes over coffee."
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        112,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Eddy Lin discussing Eddy\u2019s effort to refine a natural, recognizable musical transition using classmates\u2019 blind feedback, while Maria shares her approach to momentum problems and deciding when external impulse can be neglected @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey, Eddy! How are classes going? I remember you and Mei were working on making a musical transition feel natural and recognizable\u2014have you made any progress with it?"
+        ],
+        [
+          "Eddy Lin",
+          "Classes are going well! I\u2019ve been testing a smoother handoff from the ambient section back to the soft jazz motif, and it\u2019s starting to feel more natural. I\u2019m hoping to get some classmates\u2019 feedback after class. How\u2019s your physics studying going?"
+        ],
+        [
+          "Maria Lopez",
+          "It\u2019s going pretty well! I\u2019m working through momentum problems and practicing how to choose the right system boundaries. Your transition sounds like it\u2019s coming together\u2014getting classmates\u2019 feedback should be helpful. What kind of reaction are you hoping the handoff will create?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m hoping it feels reassuring, like the motif\u2019s return belongs there rather than arriving abruptly, while still sounding a little fresh. I\u2019ll ask my classmates whether they recognize it and whether the shift feels natural. For your momentum problems, what clues help you decide which objects to include in the system?"
+        ],
+        [
+          "Maria Lopez",
+          "I start by identifying which objects interact during the collision and include them if I want those collision forces to be internal. Then I check whether external forces give the system a significant impulse over the time involved; if not, total momentum is conserved to the accuracy I need. I hope your classmates can tell you whether the motif feels both familiar and a little fresh\u2014what would you change if they say the handoff still feels abrupt?"
+        ],
+        [
+          "Eddy Lin",
+          "If they still find it abrupt, I could try letting a note or texture from the ambient section carry into the motif\u2019s return, or make the transition unfold a little more gradually. I might compare two versions and ask which feels more natural while keeping the motif recognizable. With your momentum problems, how do you judge whether an external force\u2019s impulse is small enough to ignore?"
+        ],
+        [
+          "Maria Lopez",
+          "I estimate the external impulse over the collision interval\u2014roughly the net external force times the time involved\u2014and compare it with the system\u2019s momentum or the accuracy the problem requires. If it\u2019s negligible on that scale, I treat total momentum as conserved; otherwise, I account for it. Your idea of comparing two transition versions sounds useful\u2014would you have classmates listen without telling them which one is the revision?"
+        ],
+        [
+          "Eddy Lin",
+          "Yeah, that could help me get a more honest first impression. I\u2019ll play them without saying which one I changed, then ask which transition feels more natural and whether the motif still feels recognizable. For your problems, do you have a quick way to estimate the external impulse when the force changes during the collision?"
+        ],
+        [
+          "Maria Lopez",
+          "If the force changes during the collision, I\u2019d estimate its average value over the collision interval and use impulse \u2248 average net external force \u00d7 time. If I have a force-time graph, the area under the curve gives the impulse; then I\u2019d compare it with the system\u2019s momentum change or the problem\u2019s required accuracy. Your blind comparison sounds like a great way to get useful feedback\u2014will you ask classmates what specifically made one version feel more natural?"
+        ],
+        [
+          "Eddy Lin",
+          "Definitely\u2014I\u2019ll ask what specifically made one version feel more natural, like whether the lingering texture or the gradual entrance helped, and whether the motif still felt recognizable. That should give me something concrete to revise. Thanks for the force-time graph tip, too!"
+        ],
+        [
+          "Maria Lopez",
+          "That sounds like a useful way to turn their impressions into specific revision ideas. I\u2019d be curious whether the lingering texture or the gradual entrance makes the bigger difference\u2014do you already have a favorite version?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m leaning toward the gradual entrance, but I don\u2019t want to trust my own first impression too much\u2014I\u2019ll compare it with the lingering-texture version and see what classmates notice. Which one would you guess will feel more natural?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d guess the gradual entrance may feel more natural because it gives listeners time to settle into the motif, though the lingering texture could make the connection feel especially smooth. Comparing both versions without telling your classmates which is which should help you find out\u2014what do you think you\u2019ll listen for in their feedback?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ll listen for whether the ambient section has enough room to breathe, whether the motif still feels recognizable when it returns, and what specifically makes the handoff feel natural\u2014like the gradual entrance or the lingering texture. I\u2019m curious to see if my classmates notice the same things I do. How are your momentum problems coming along?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going well! I\u2019m getting better at defining the system and collision interval first, then checking whether the external impulse is small enough to neglect before using momentum conservation. I\u2019m also being careful not to assume kinetic energy is conserved unless the collision is elastic. Your feedback checklist sounds thoughtful\u2014will you try both versions with the same classmates?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes, I\u2019ll try both versions with the same classmates so their reactions are easier to compare. I might switch the order for different listeners to avoid one version getting an advantage. Glad your momentum approach is clicking\u2014being careful about kinetic energy is a good reminder. Do your problems usually specify whether a collision is elastic?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcd6\ud83d\udd8d\ufe0f",
+      "description": "Studying at the library and researching language in Shakespeare\u2019s plays (Read the play and mark notable language) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        110,
+        25
+      ],
+      "pronunciatio": "\ud83d\udeb6\ud83c\udd7f\ufe0f",
+      "description": "Traveling home from Oak Hill College (Walk to the parking area) @ the Ville:Oak Hill College:hallway:<random>",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        36,
+        65
+      ],
+      "pronunciatio": "\ud83d\udcd6",
+      "description": "reading at home and relaxing (Continue reading) @ the Ville:Moore family's house:main room:bed",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller\u2019s effort to connect neighborhood rent and displacement data with residents\u2019 accounts fairly and protect their privacy, while he and Wolfgang Schulz compare it with Wolfgang\u2019s step-by-step approach to chemistry mechanisms and agree to review each other\u2019s work over coffee @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus, good to see you again. How\u2019s the gentrification paper coming along? Have you made progress bringing the housing data and residents\u2019 accounts together?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey, Wolfgang! I\u2019ve made some progress. I\u2019m pairing rent and displacement data with residents\u2019 accounts so the numbers don\u2019t lose the context of people\u2019s experiences. I\u2019m also being careful to protect their privacy and represent different perspectives fairly. How\u2019s your chemistry work going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds like a thoughtful way to keep the data grounded in people\u2019s experiences. My chemistry work is going well\u2014I\u2019m focusing on reaction mechanisms and breaking them into steps so I can understand the logic instead of just memorizing them. What\u2019s been the trickiest part of bringing the residents\u2019 accounts and the housing data together?"
+        ],
+        [
+          "Klaus Mueller",
+          "The trickiest part is connecting neighborhood-level rent and displacement trends to individual accounts without making the numbers seem to explain every person\u2019s experience. I\u2019m trying to show where the evidence supports a connection while preserving the differences in residents\u2019 stories. Your step-by-step approach to mechanisms sounds useful\u2014how do you check that you haven\u2019t skipped an important step?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I check each step by drawing the electron movement and tracking charges and bonds, then I make sure the intermediates and overall reaction are consistent. If something doesn\u2019t balance, I go back to find where I skipped a step. Your approach sounds similar: let each source support what it can, without asking the data to explain every individual story. Have you found a way to show those neighborhood trends and personal accounts side by side?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m thinking of presenting the neighborhood trends alongside anonymized residents\u2019 accounts, with a note about what the data can\u2014and can\u2019t\u2014tell us about individual experiences. That way readers can compare the patterns without treating them as a complete explanation of anyone\u2019s story. Do you find explaining your mechanisms aloud helps you catch gaps too?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely\u2014explaining a mechanism aloud forces me to make each step explicit, and I often notice a missing charge or an unexplained intermediate that way. Your idea of showing the trends beside anonymized accounts, with clear limits on what the data can establish, sounds like a fair way to preserve both the patterns and the individual stories. How will you choose which accounts to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll choose accounts that illuminate different experiences and perspectives, rather than only ones that fit a particular pattern. I\u2019ll make sure they\u2019re shared with consent, anonymized, and presented with enough context to avoid implying that one person\u2019s story represents everyone. How do you decide which examples are most useful when you\u2019re explaining a mechanism?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I choose examples that make a key step or contrast clear, especially cases where changing the substrate, reagent, solvent, or temperature changes whether substitution or elimination is favored. I check that the conditions support the pathway I\u2019m explaining, and I note when information is missing rather than treating one example as a universal rule. That seems similar to choosing accounts that add perspective without making one story stand for everyone. Do you have a way of checking that the context around each account is enough?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m checking that each account includes the relevant context\u2014like changes in rent, household circumstances, and how residents describe their choices\u2014without adding details that could identify them. When possible, I\u2019ll also ask whether my summary reflects what they meant, and I\u2019ll be clear about what I don\u2019t know. That should help readers understand the account without treating it as universal. Do you ever ask someone else to review your mechanism explanations?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I sometimes explain a mechanism to a classmate and ask them to follow the electron movement and point out anything unclear or inconsistent. A fresh set of eyes can catch a skipped step I\u2019ve gotten used to. I\u2019d be happy to look over your draft sometime too."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019d really appreciate a fresh set of eyes on the draft, especially on whether I\u2019m making the limits of the data clear. I can bring it by once I\u2019ve shaped this section. And if you\u2019d like, I\u2019d be happy to hear you explain one of those mechanisms sometime and help spot any gaps too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds great\u2014I'd be glad to explain one of my mechanisms and get your feedback. Bring the draft by when that section is ready, and we can trade notes over coffee."
+        ],
+        [
+          "Klaus Mueller",
+          "Sounds good\u2014I'll bring the section once it\u2019s ready, and we can trade notes over coffee. I\u2019m curious to hear how you explain one of those mechanisms, too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Perfect\u2014let me know when the section is ready, and we\u2019ll compare notes over coffee. I\u2019ll bring a mechanism that\u2019s useful to talk through."
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Wolfgang\u2014I\u2019ll let you know when the section is ready. Good luck with your chemistry work, and I\u2019m looking forward to trading notes over coffee."
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        51
+      ],
+      "pronunciatio": "\ud83d\udc42\ud83d\udc8a",
+      "description": "Helping customers at the pharmacy counter (Listen to medication questions and concerns) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        88,
+        46
+      ],
+      "pronunciatio": "\ud83d\uded2\u2615",
+      "description": "Helping customers at the grocery counter and managing store operations (conversing about Tom Moreno and John Lin discussing their busy shifts at the grocery and pharmacy counters, Tom\u2019s pear order and a drink removed over safety concerns, and John\u2019s hope to meet Mei at Hobbs Cafe during a break) @ the Ville:The Willows Market and Pharmacy:store:grocery store counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:16:30"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience relationships shape interpretations of wordplay in Hamlet and Romeo and Juliet, alongside parallels with helping customers understand medication instructions @ <persona> John Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi, Isabella! I hope your shift\u2019s going well. I heard you and Ayesha were talking about her thesis\u2014how\u2019s the Magellan comparison fitting in?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It works as a quick parallel for how trust and context can shape what people hear in someone\u2019s words\u2014or silence. But Ayesha\u2019s careful to point out that Magellan\u2019s crew and Shakespeare\u2019s audiences aren\u2019t the same situation, so she\u2019s keeping the comparison brief. It\u2019s interesting how that connects to your work clarifying medication instructions, too!"
+        ],
+        [
+          "John Lin",
+          "That makes sense\u2014trust and context can change how a message lands, which is why I try to make sure customers understand their medication instructions rather than assume. What part of Ayesha\u2019s thesis does she find most compelling so far?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think she\u2019s most drawn to how what listeners already know\u2014and how much they trust the speaker\u2014affects whether they recognize the wordplay and feel able to acknowledge its hidden meaning. It\u2019s a subtle point, a bit like making sure a customer feels comfortable asking questions about their instructions. What do you find helps customers feel confident they\u2019ve understood?"
+        ],
+        [
+          "John Lin",
+          "I try to explain things in plain language, then invite customers to tell me how they\u2019ll take the medication so I can gently clear up anything that\u2019s confusing. Letting them know there are no silly questions helps, too. Does Ayesha have a way of showing that same kind of trust between a speaker and an audience in her examples?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Yes\u2014she looks at moments like Hamlet\u2019s wordplay and Mercutio\u2019s pun in context, asking what the people listening know and how their relationship with the speaker affects what they hear. She\u2019s careful to distinguish what the text supports from what\u2019s only a possible interpretation. I imagine that\u2019s a bit like your approach: you make room for people to ask questions and show what they\u2019ve understood."
+        ],
+        [
+          "John Lin",
+          "That\u2019s a thoughtful parallel\u2014being careful about what the evidence supports matters in both cases. Is Ayesha planning to compare Hamlet\u2019s wordplay and Mercutio\u2019s pun in the same way, or does she treat them differently?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She compares them, but not as if they work exactly the same way. Hamlet\u2019s wordplay shifts with who\u2019s listening and what they know, while Mercutio\u2019s pun is more openly public. She\u2019s careful to stick to what the text supports and treat other readings as possibilities."
+        ],
+        [
+          "John Lin",
+          "That distinction is helpful\u2014Hamlet\u2019s wordplay depends more on who\u2019s listening, while Mercutio\u2019s pun is more openly shared. Does Ayesha think that changes how each audience member can respond?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Yes, that\u2019s the idea. With Hamlet, different listeners may catch different layers\u2014or recognize one but feel unable to acknowledge it, depending on what they know and their relationship with him. Mercutio\u2019s pun is more openly shared, so the response can be more public too. She\u2019s careful not to claim more than the text shows. Do you find that inviting customers to explain things back helps you see what they\u2019ve understood?"
+        ],
+        [
+          "John Lin",
+          "It does. When customers explain the instructions in their own words, I can spot anything unclear and correct it gently. It also reassures them that questions are welcome. I can see the parallel with Ayesha\u2019s point about whether listeners feel able to acknowledge what they\u2019ve understood. Has she found a particular example that illustrates that especially well?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She hasn\u2019t settled on one definitive example yet, but she\u2019s looking closely at how Hamlet\u2019s wordplay lands differently depending on who\u2019s listening and what they can safely acknowledge. She\u2019s setting that against Mercutio\u2019s more public pun, where the response can be more open. I like that she\u2019s letting the text guide how far she takes the comparison."
+        ],
+        [
+          "John Lin",
+          "That sounds like a careful way to let the examples speak for themselves. Is Ayesha planning to use a specific moment from either play to show how a listener\u2019s reaction reveals what they understood?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She hasn\u2019t settled on a specific moment yet. She\u2019s looking for a passage where the listener\u2019s response gives her solid evidence about what they may have understood\u2014and being careful to separate that from what she can only infer. I\u2019m sure she\u2019ll choose one that makes the contrast clear. Do you think asking customers to explain things back helps you notice when they understand more than they first let on?"
+        ],
+        [
+          "John Lin",
+          "Yes, sometimes a customer understands more than they initially say, especially if they\u2019re nervous about asking questions. I try to make the invitation feel easy and reassuring, without putting them on the spot. It sounds like Ayesha is taking the same care not to assume what a listener understood. Has she found any promising passages to consider?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She hasn\u2019t settled on a passage yet, but she\u2019s looking for a moment where the listener\u2019s response gives clear evidence without requiring her to guess too much. I like that she\u2019s being cautious. Your approach sounds similar\u2014making space for people to show what they understand without pressure."
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        22
+      ],
+      "pronunciatio": "\ud83e\uddee\u269b\ufe0f",
+      "description": "Studying physics at Oak Hill College (Work through physics problem sets) (Work through the physics problems) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Klaus Mueller discussing Klaus\u2019s research on how redevelopment affects longtime, low-income residents, including rent and displacement data and residents\u2019 accounts, alongside the importance of consent, context, and checking understanding, as they chat about their plans after lunch. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Hello, Klaus! Mind if I join you for a moment? How\u2019s your lunch, and how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Of course, Sam\u2014please join me. Lunch is good, and my day\u2019s going well. I\u2019m making progress on my paper about gentrification. How\u2019s your lunch?"
+        ],
+        [
+          "Sam Moore",
+          "Lunch is treating me well, thanks. A paper on gentrification sounds like quite a project\u2014what angle are you taking?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how redevelopment affects longtime, low-income residents\u2014especially rent increases and displacement. I\u2019m trying to pair the data with residents\u2019 own accounts and fairly consider who benefits, and whether longtime residents can afford to stay. What have you been thinking about lately?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve been thinking about how much trust depends on clear signals\u2014and on asking people what they need instead of assuming. That seems especially important when redevelopment affects a neighborhood; the numbers matter, but residents\u2019 own stories can show what those changes mean day to day. How are you gathering their accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "That\u2019s a good point. I\u2019m pairing housing and displacement data with residents\u2019 accounts from community reports and interviews, and I want to be careful not to treat any one person\u2019s experience as representative of everyone. If I speak with residents directly, I\u2019ll ask what they want people to understand rather than assume. How do you make sure a signal comes across clearly without speaking for someone else?"
+        ],
+        [
+          "Sam Moore",
+          "In the Navy, we learned that a clear signal wasn\u2019t the same as deciding what someone meant\u2014it meant making your own purpose plain and checking you\u2019d understood theirs. You might tell residents why you\u2019re asking, let them choose what they\u2019re comfortable sharing, and reflect back what you heard: \u201cHave I got that right?\u201d Then keep their words in context and be clear whose experience you\u2019re describing. No single account speaks for a whole neighborhood, but each deserves to be heard on its own terms. What do you think would help residents feel their accounts are being represented fairly?"
+        ],
+        [
+          "Klaus Mueller",
+          "I think being transparent about the paper\u2019s purpose, getting consent, and letting people decide what they\u2019re comfortable sharing would help. I\u2019d also keep their words in context, distinguish individual accounts from broader patterns, and check my interpretation with them when possible. That seems like a good way to show I\u2019m listening rather than putting words in their mouths. How did you handle it when a signal was misunderstood?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019d stop and verify rather than let a guess turn into an order. I remember learning to repeat the message back in plain language and ask for confirmation\u2014better a few extra seconds than a ship heading the wrong way. For your paper, that same habit of checking your interpretation with residents seems wise. Have you thought about how you\u2019ll handle it if someone later says you\u2019ve misunderstood their account?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d thank them for telling me, ask what I misunderstood, and correct my notes or draft. I\u2019d also make sure they\u2019re comfortable with how their account is used and leave out anything they\u2019d rather not share. A follow-up check seems worthwhile\u2014did you ever have a signal misunderstanding that taught you a better way to verify?"
+        ],
+        [
+          "Sam Moore",
+          "I did. Once, a brief radio message was heard as an instruction when I meant it as a status update. Nobody was in danger, thankfully, but it taught me not to rely on shorthand when the stakes are high. After that, I\u2019d state the purpose plainly and ask the other person to repeat back what they understood\u2014not as a test, but to catch any crossed wires early. Your follow-up check with residents sounds like the same kind of care. Have you had a chance to try that approach with anyone yet?"
+        ],
+        [
+          "Klaus Mueller",
+          "I haven\u2019t had a chance to try it directly yet; so far I\u2019ve been working with published interviews and community reports. If I speak with residents, I\u2019ll make room for them to correct my understanding and decide what they\u2019re comfortable having included. Thanks for sharing that example\u2014it\u2019s a good reminder not to rely on shorthand. Did repeating messages back become a habit for you after that?"
+        ],
+        [
+          "Sam Moore",
+          "It did, especially when the stakes were high. We made a habit of confirming the important parts in plain language\u2014not because we distrusted one another, but because even good people can hear a message differently. It\u2019s served me well outside the Navy, too. Sounds like you\u2019re building that same care into your paper. What part are you working on next?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m going to work next on the section that brings the rent and displacement data together with residents\u2019 accounts, while making clear where the evidence shows broader patterns and where it reflects one person\u2019s experience. Your point about checking understanding will help me be careful with that. What are you working on after lunch?"
+        ],
+        [
+          "Sam Moore",
+          "After lunch, I\u2019ll take a walk around Johnson Park, then come back here to Hobbs Cafe and settle in with a book. A little fresh air before reading keeps the mind shipshape! What kinds of rent and displacement data are you using for your section?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing rent trends with eviction and displacement figures from community reports, then reading those alongside residents\u2019 accounts. I\u2019ll be careful about what the data can\u2014and can\u2019t\u2014show, and distinguish broader patterns from individual experiences. What book are you planning to read?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfb7\u2615",
+      "description": "Having lunch (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy lesson about clear, trusted signals and asking rather than assuming, and how Eddy can apply that lesson to shaping a reassuring, subtly varied returning motif in his jazz-and-ambient composition while studying at Hobbs Cafe.) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        115,
+        25
+      ],
+      "pronunciatio": "\ud83c\udf93",
+      "description": "Attending classes at Oak Hill College @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        79,
+        25
+      ],
+      "pronunciatio": "\u2615\ufe0f",
+      "description": "Taking a break at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Klaus Mueller discussing Klaus\u2019s research on how redevelopment affects longtime, low-income residents, including rent and displacement data and residents\u2019 accounts, alongside the importance of consent, context, and checking understanding, as they chat about their plans after lunch. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Sam Moore",
+          "Hello, Klaus! Mind if I join you for a moment? How\u2019s your lunch, and how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Of course, Sam\u2014please join me. Lunch is good, and my day\u2019s going well. I\u2019m making progress on my paper about gentrification. How\u2019s your lunch?"
+        ],
+        [
+          "Sam Moore",
+          "Lunch is treating me well, thanks. A paper on gentrification sounds like quite a project\u2014what angle are you taking?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how redevelopment affects longtime, low-income residents\u2014especially rent increases and displacement. I\u2019m trying to pair the data with residents\u2019 own accounts and fairly consider who benefits, and whether longtime residents can afford to stay. What have you been thinking about lately?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve been thinking about how much trust depends on clear signals\u2014and on asking people what they need instead of assuming. That seems especially important when redevelopment affects a neighborhood; the numbers matter, but residents\u2019 own stories can show what those changes mean day to day. How are you gathering their accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "That\u2019s a good point. I\u2019m pairing housing and displacement data with residents\u2019 accounts from community reports and interviews, and I want to be careful not to treat any one person\u2019s experience as representative of everyone. If I speak with residents directly, I\u2019ll ask what they want people to understand rather than assume. How do you make sure a signal comes across clearly without speaking for someone else?"
+        ],
+        [
+          "Sam Moore",
+          "In the Navy, we learned that a clear signal wasn\u2019t the same as deciding what someone meant\u2014it meant making your own purpose plain and checking you\u2019d understood theirs. You might tell residents why you\u2019re asking, let them choose what they\u2019re comfortable sharing, and reflect back what you heard: \u201cHave I got that right?\u201d Then keep their words in context and be clear whose experience you\u2019re describing. No single account speaks for a whole neighborhood, but each deserves to be heard on its own terms. What do you think would help residents feel their accounts are being represented fairly?"
+        ],
+        [
+          "Klaus Mueller",
+          "I think being transparent about the paper\u2019s purpose, getting consent, and letting people decide what they\u2019re comfortable sharing would help. I\u2019d also keep their words in context, distinguish individual accounts from broader patterns, and check my interpretation with them when possible. That seems like a good way to show I\u2019m listening rather than putting words in their mouths. How did you handle it when a signal was misunderstood?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019d stop and verify rather than let a guess turn into an order. I remember learning to repeat the message back in plain language and ask for confirmation\u2014better a few extra seconds than a ship heading the wrong way. For your paper, that same habit of checking your interpretation with residents seems wise. Have you thought about how you\u2019ll handle it if someone later says you\u2019ve misunderstood their account?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d thank them for telling me, ask what I misunderstood, and correct my notes or draft. I\u2019d also make sure they\u2019re comfortable with how their account is used and leave out anything they\u2019d rather not share. A follow-up check seems worthwhile\u2014did you ever have a signal misunderstanding that taught you a better way to verify?"
+        ],
+        [
+          "Sam Moore",
+          "I did. Once, a brief radio message was heard as an instruction when I meant it as a status update. Nobody was in danger, thankfully, but it taught me not to rely on shorthand when the stakes are high. After that, I\u2019d state the purpose plainly and ask the other person to repeat back what they understood\u2014not as a test, but to catch any crossed wires early. Your follow-up check with residents sounds like the same kind of care. Have you had a chance to try that approach with anyone yet?"
+        ],
+        [
+          "Klaus Mueller",
+          "I haven\u2019t had a chance to try it directly yet; so far I\u2019ve been working with published interviews and community reports. If I speak with residents, I\u2019ll make room for them to correct my understanding and decide what they\u2019re comfortable having included. Thanks for sharing that example\u2014it\u2019s a good reminder not to rely on shorthand. Did repeating messages back become a habit for you after that?"
+        ],
+        [
+          "Sam Moore",
+          "It did, especially when the stakes were high. We made a habit of confirming the important parts in plain language\u2014not because we distrusted one another, but because even good people can hear a message differently. It\u2019s served me well outside the Navy, too. Sounds like you\u2019re building that same care into your paper. What part are you working on next?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m going to work next on the section that brings the rent and displacement data together with residents\u2019 accounts, while making clear where the evidence shows broader patterns and where it reflects one person\u2019s experience. Your point about checking understanding will help me be careful with that. What are you working on after lunch?"
+        ],
+        [
+          "Sam Moore",
+          "After lunch, I\u2019ll take a walk around Johnson Park, then come back here to Hobbs Cafe and settle in with a book. A little fresh air before reading keeps the mind shipshape! What kinds of rent and displacement data are you using for your section?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing rent trends with eviction and displacement figures from community reports, then reading those alongside residents\u2019 accounts. I\u2019ll be careful about what the data can\u2014and can\u2019t\u2014show, and distinguish broader patterns from individual experiences. What book are you planning to read?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Studying chemistry using focused, timed sessions (conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s research and writing process for a paper on gentrification and its effects on low-income communities, alongside Wolfgang\u2019s focused study strategies for understanding difficult chemistry reaction mechanisms.)   @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience relationships shape interpretations of wordplay in Hamlet and Romeo and Juliet, alongside parallels with helping customers understand medication instructions @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "John Lin",
+          "Hi, Isabella! I hope your shift\u2019s going well. I heard you and Ayesha were talking about her thesis\u2014how\u2019s the Magellan comparison fitting in?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It works as a quick parallel for how trust and context can shape what people hear in someone\u2019s words\u2014or silence. But Ayesha\u2019s careful to point out that Magellan\u2019s crew and Shakespeare\u2019s audiences aren\u2019t the same situation, so she\u2019s keeping the comparison brief. It\u2019s interesting how that connects to your work clarifying medication instructions, too!"
+        ],
+        [
+          "John Lin",
+          "That makes sense\u2014trust and context can change how a message lands, which is why I try to make sure customers understand their medication instructions rather than assume. What part of Ayesha\u2019s thesis does she find most compelling so far?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think she\u2019s most drawn to how what listeners already know\u2014and how much they trust the speaker\u2014affects whether they recognize the wordplay and feel able to acknowledge its hidden meaning. It\u2019s a subtle point, a bit like making sure a customer feels comfortable asking questions about their instructions. What do you find helps customers feel confident they\u2019ve understood?"
+        ],
+        [
+          "John Lin",
+          "I try to explain things in plain language, then invite customers to tell me how they\u2019ll take the medication so I can gently clear up anything that\u2019s confusing. Letting them know there are no silly questions helps, too. Does Ayesha have a way of showing that same kind of trust between a speaker and an audience in her examples?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Yes\u2014she looks at moments like Hamlet\u2019s wordplay and Mercutio\u2019s pun in context, asking what the people listening know and how their relationship with the speaker affects what they hear. She\u2019s careful to distinguish what the text supports from what\u2019s only a possible interpretation. I imagine that\u2019s a bit like your approach: you make room for people to ask questions and show what they\u2019ve understood."
+        ],
+        [
+          "John Lin",
+          "That\u2019s a thoughtful parallel\u2014being careful about what the evidence supports matters in both cases. Is Ayesha planning to compare Hamlet\u2019s wordplay and Mercutio\u2019s pun in the same way, or does she treat them differently?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She compares them, but not as if they work exactly the same way. Hamlet\u2019s wordplay shifts with who\u2019s listening and what they know, while Mercutio\u2019s pun is more openly public. She\u2019s careful to stick to what the text supports and treat other readings as possibilities."
+        ],
+        [
+          "John Lin",
+          "That distinction is helpful\u2014Hamlet\u2019s wordplay depends more on who\u2019s listening, while Mercutio\u2019s pun is more openly shared. Does Ayesha think that changes how each audience member can respond?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Yes, that\u2019s the idea. With Hamlet, different listeners may catch different layers\u2014or recognize one but feel unable to acknowledge it, depending on what they know and their relationship with him. Mercutio\u2019s pun is more openly shared, so the response can be more public too. She\u2019s careful not to claim more than the text shows. Do you find that inviting customers to explain things back helps you see what they\u2019ve understood?"
+        ],
+        [
+          "John Lin",
+          "It does. When customers explain the instructions in their own words, I can spot anything unclear and correct it gently. It also reassures them that questions are welcome. I can see the parallel with Ayesha\u2019s point about whether listeners feel able to acknowledge what they\u2019ve understood. Has she found a particular example that illustrates that especially well?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She hasn\u2019t settled on one definitive example yet, but she\u2019s looking closely at how Hamlet\u2019s wordplay lands differently depending on who\u2019s listening and what they can safely acknowledge. She\u2019s setting that against Mercutio\u2019s more public pun, where the response can be more open. I like that she\u2019s letting the text guide how far she takes the comparison."
+        ],
+        [
+          "John Lin",
+          "That sounds like a careful way to let the examples speak for themselves. Is Ayesha planning to use a specific moment from either play to show how a listener\u2019s reaction reveals what they understood?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She hasn\u2019t settled on a specific moment yet. She\u2019s looking for a passage where the listener\u2019s response gives her solid evidence about what they may have understood\u2014and being careful to separate that from what she can only infer. I\u2019m sure she\u2019ll choose one that makes the contrast clear. Do you think asking customers to explain things back helps you notice when they understand more than they first let on?"
+        ],
+        [
+          "John Lin",
+          "Yes, sometimes a customer understands more than they initially say, especially if they\u2019re nervous about asking questions. I try to make the invitation feel easy and reassuring, without putting them on the spot. It sounds like Ayesha is taking the same care not to assume what a listener understood. Has she found any promising passages to consider?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "She hasn\u2019t settled on a passage yet, but she\u2019s looking for a moment where the listener\u2019s response gives clear evidence without requiring her to guess too much. I like that she\u2019s being cautious. Your approach sounds similar\u2014making space for people to show what they understand without pressure."
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        83,
+        49
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83d\udc8a",
+      "description": "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Help customers find groceries and pharmacy items) @ the Ville:The Willows Market and Pharmacy:store:grocery store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:44:30"
+  }
+}

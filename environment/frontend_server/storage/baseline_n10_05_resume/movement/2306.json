@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\ud83d\uddfa\ufe0f\ud83d\udcac",
+      "description": "Serving customers and helping them feel at home (Share local recommendations and conversation) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        108,
+        41
+      ],
+      "pronunciatio": "\ud83d\ude97\u269b\ufe0f",
+      "description": "working on physics coursework (on the way to Work through assigned physics problems) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        101,
+        47
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Eating dinner at Hobbs Cafe (conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s gentrification paper and search for varied sources, Maria\u2019s inclined-plane physics problem involving friction, and plans to compare notes after dinner) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        57,
+        23
+      ],
+      "pronunciatio": "\u2693\ud83d\udcac",
+      "description": "Eating dinner (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy experiences with steady shipmates, pump maintenance, and watch logs alongside Eddy and Wolfgang\u2019s buffer calculations, with Jennifer also present) @ the Ville:The Rose and Crown Pub:pub:bar customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcd6",
+      "description": "Studying at the library and working on thesis notes (Record thesis notes with quotations and page references) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83e\uded6\ud83d\udcac",
+      "description": "continuing work on her research paper at home (conversing about John Lin helping Mei Lin refine her paper\u2019s argument that everyday acts of kindness make care tangible, strengthen relationships, and contribute to a meaningful life, while sharing tea) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        80,
+        21
+      ],
+      "pronunciatio": "\ud83d\udea2\ud83e\uddee",
+      "description": "Relaxing and spending time with Jennifer (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy experiences with steady shipmates, pump maintenance, and watch logs alongside Eddy and Wolfgang\u2019s buffer calculations, with Jennifer also present) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        107,
+        57
+      ],
+      "pronunciatio": "\u2705\ud83d\udd01",
+      "description": "Reviewing notes and preparing for exams (Check answers and revisit weak areas) @ the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room:desk",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udfe0",
+      "description": "Heading home (Travel home from Willow Market and Pharmacy) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        70,
+        67
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0c",
+      "description": "spending the evening at home with Jane (Greet Jane and unwind together) @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:24:20"
+  }
+}

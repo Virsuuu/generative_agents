@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83c\udfb6",
+      "description": "Serving customers and helping them feel at home (conversing about Isabella Rodriguez and Klaus Mueller chatting over lunch about Eddy\u2019s music project, their musical tastes, and choosing relaxed music for the caf\u00e9.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        83,
+        30
+      ],
+      "pronunciatio": "\ud83c\udfae\ud83d\udc4b",
+      "description": "Twitch streaming and gaming (Stream gameplay and interact with chat) (Stream gameplay and greet chat) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83c\udfb6",
+      "description": "Eating lunch at Hobbs Cafe (conversing about Isabella Rodriguez and Klaus Mueller chatting over lunch about Eddy\u2019s music project, their musical tastes, and choosing relaxed music for the caf\u00e9.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        91,
+        34
+      ],
+      "pronunciatio": "\ud83d\udeb6\u2615",
+      "description": "Going to Hobbs Cafe (Travel to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        74,
+        26
+      ],
+      "pronunciatio": "\ud83e\udd40\ud83c\udfad",
+      "description": "Taking a break at Hobbs Cafe (conversing about Ayesha Khan and Mei Lin discussing how Ophelia\u2019s songs and flowers express grief, anger, and vulnerability while resisting Gertrude\u2019s idealized account, and how Hamlet\u2019s treatment and belated grief complicate the play\u2019s portrayal of Ophelia\u2019s suffering and agency) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        75,
+        25
+      ],
+      "pronunciatio": "\ud83c\udf38\ud83d\udc94",
+      "description": "Taking a break and having lunch (conversing about Ayesha Khan and Mei Lin discussing how Ophelia\u2019s songs and flowers express grief, anger, and vulnerability while resisting Gertrude\u2019s idealized account, and how Hamlet\u2019s treatment and belated grief complicate the play\u2019s portrayal of Ophelia\u2019s suffering and agency) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        73,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Wolfgang Schulz discussing Wolfgang and Maria\u2019s exam preparation in chemistry and physics, Hamlet and Horatio\u2019s loyalty, and how study partners and shipmates rely on one another @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Sam Moore",
+          "Morning, Wolfgang. Those look like serious study notes\u2014chemistry and physics keeping you busy? I won\u2019t interrupt your lunch, but I\u2019d be glad to hear how the exam prep is going."
+        ],
+        [
+          "Wolfgang Schulz",
+          "It\u2019s going well\u2014Maria and I have been comparing strategies for equilibrium and buffer problems, along with some physics. I\u2019m taking a quick lunch break now. What were you and Mei Lin discussing?"
+        ],
+        [
+          "Sam Moore",
+          "Mei and I were talking about Hamlet\u2014how his wit can mask his grief, and how much he relies on Horatio\u2019s loyalty when things get rough. It reminded me of the way shipmates learn to depend on one another at sea. Your equilibrium and buffer problems sound like a different kind of balancing act\u2014what strategy has been working best for you and Maria?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "We\u2019ve had the best luck writing the balanced equation first, setting up an ICE table, and checking the result against the equilibrium expression. For buffers, we track the acid and conjugate-base amounts before using Henderson\u2013Hasselbalch. I like that comparison to shipmates, too\u2014having someone dependable makes a tough stretch easier. What did you make of Horatio\u2019s loyalty?"
+        ],
+        [
+          "Sam Moore",
+          "I think Horatio\u2019s loyalty gives Hamlet something steady to hold on to, even though it can\u2019t take away his grief or uncertainty. At sea, a dependable shipmate doesn\u2019t solve every problem, but you know you\u2019re not facing it alone. Sounds like you and Maria have a bit of that partnership with your study sessions\u2014does comparing notes help you feel more confident for the exams?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely. Comparing notes helps me catch gaps in my understanding, and explaining the steps to Maria makes me more confident. It\u2019s reassuring to have someone working through the hard parts with you. Do you think Hamlet ever fully appreciated how much Horatio\u2019s steady friendship meant to him?"
+        ],
+        [
+          "Sam Moore",
+          "I think he did, especially near the end, when he trusts Horatio to stay alive and tell his story. Hamlet can\u2019t undo what\u2019s happened, but he knows his friend will see him through those final moments. That sort of trust says a lot\u2014though, like a good sailor, Horatio doesn\u2019t need applause to prove he\u2019s dependable. It sounds as though you and Maria have found that same steady support in your studies."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That\u2019s a thoughtful way to put it. Maria\u2019s support really does make the hard parts feel less solitary. I\u2019m curious\u2014did your own time at sea shape how you read Horatio\u2019s loyalty?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, you learn that loyalty isn\u2019t always grand gestures\u2014it\u2019s the shipmate who keeps watch, tells you the truth, and stays steady when the weather turns. That made Horatio\u2019s quiet reliability feel very familiar to me. Have you and Maria found that explaining a tough problem to each other helps more than studying it alone?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Absolutely. Explaining a difficult problem to each other makes us slow down and check our reasoning, and we often catch things we\u2019d miss studying alone. It sounds a lot like keeping watch for a shipmate. What kind of moments at sea taught you most about relying on one another?"
+        ],
+        [
+          "Sam Moore",
+          "Often it was the ordinary watches that taught me most. On a long, rough night, you learned to trust the person beside you to stay alert, speak up if something was wrong, and give you a hand when you were worn out. No grand speech required\u2014just doing your share, even when the coffee had gone cold. I imagine that\u2019s a little like checking one another\u2019s reasoning before an exam. What\u2019s the trickiest problem you and Maria have helped each other untangle?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "The trickiest was a buffer problem where we had to account for added acid before using Henderson\u2013Hasselbalch. Maria caught that I\u2019d forgotten to update the amounts first. It\u2019s just like your watchmate spotting something you might miss when you\u2019re tired. Did you ever have a moment at sea when a shipmate caught a problem in time?"
+        ],
+        [
+          "Sam Moore",
+          "I do remember a night watch when a shipmate noticed a reading that didn\u2019t look right and spoke up before it became a bigger concern. We checked it together and got it sorted\u2014no heroics, just someone paying attention and trusting the other to listen. That\u2019s the value of a good watchmate, and it sounds as though Maria was keeping a fine watch over your buffer calculation. Did you two get the problem straightened out after updating the amounts?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, once we updated the acid and conjugate-base amounts, the calculation came out right. I\u2019m glad Maria caught it before I carried the mistake through. Did that night watch change how you and your shipmates handled later watches?"
+        ],
+        [
+          "Sam Moore",
+          "It did. We got more careful about calling out anything unusual and checking one another\u2019s readings\u2014no one took a second look as an insult. A calm word early can save a great deal of trouble later. Sounds like you and Maria have the same good habit with your calculations. What are you tackling next in your review?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Next I\u2019m reviewing equilibrium problems with ICE tables, then I\u2019ll switch to inclined planes with friction. I\u2019ll keep Maria\u2019s habit in mind and check each step rather than rushing past anything. What did you usually do on watch to make sure everyone stayed alert?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        73,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Wolfgang Schulz discussing Wolfgang and Maria\u2019s exam preparation in chemistry and physics, Hamlet and Horatio\u2019s loyalty, and how study partners and shipmates rely on one another @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Morning, Wolfgang. Those look like serious study notes\u2014chemistry and physics keeping you busy? I won\u2019t interrupt your lunch, but I\u2019d be glad to hear how the exam prep is going."
+        ],
+        [
+          "Wolfgang Schulz",
+          "It\u2019s going well\u2014Maria and I have been comparing strategies for equilibrium and buffer problems, along with some physics. I\u2019m taking a quick lunch break now. What were you and Mei Lin discussing?"
+        ],
+        [
+          "Sam Moore",
+          "Mei and I were talking about Hamlet\u2014how his wit can mask his grief, and how much he relies on Horatio\u2019s loyalty when things get rough. It reminded me of the way shipmates learn to depend on one another at sea. Your equilibrium and buffer problems sound like a different kind of balancing act\u2014what strategy has been working best for you and Maria?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "We\u2019ve had the best luck writing the balanced equation first, setting up an ICE table, and checking the result against the equilibrium expression. For buffers, we track the acid and conjugate-base amounts before using Henderson\u2013Hasselbalch. I like that comparison to shipmates, too\u2014having someone dependable makes a tough stretch easier. What did you make of Horatio\u2019s loyalty?"
+        ],
+        [
+          "Sam Moore",
+          "I think Horatio\u2019s loyalty gives Hamlet something steady to hold on to, even though it can\u2019t take away his grief or uncertainty. At sea, a dependable shipmate doesn\u2019t solve every problem, but you know you\u2019re not facing it alone. Sounds like you and Maria have a bit of that partnership with your study sessions\u2014does comparing notes help you feel more confident for the exams?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely. Comparing notes helps me catch gaps in my understanding, and explaining the steps to Maria makes me more confident. It\u2019s reassuring to have someone working through the hard parts with you. Do you think Hamlet ever fully appreciated how much Horatio\u2019s steady friendship meant to him?"
+        ],
+        [
+          "Sam Moore",
+          "I think he did, especially near the end, when he trusts Horatio to stay alive and tell his story. Hamlet can\u2019t undo what\u2019s happened, but he knows his friend will see him through those final moments. That sort of trust says a lot\u2014though, like a good sailor, Horatio doesn\u2019t need applause to prove he\u2019s dependable. It sounds as though you and Maria have found that same steady support in your studies."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That\u2019s a thoughtful way to put it. Maria\u2019s support really does make the hard parts feel less solitary. I\u2019m curious\u2014did your own time at sea shape how you read Horatio\u2019s loyalty?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, you learn that loyalty isn\u2019t always grand gestures\u2014it\u2019s the shipmate who keeps watch, tells you the truth, and stays steady when the weather turns. That made Horatio\u2019s quiet reliability feel very familiar to me. Have you and Maria found that explaining a tough problem to each other helps more than studying it alone?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Absolutely. Explaining a difficult problem to each other makes us slow down and check our reasoning, and we often catch things we\u2019d miss studying alone. It sounds a lot like keeping watch for a shipmate. What kind of moments at sea taught you most about relying on one another?"
+        ],
+        [
+          "Sam Moore",
+          "Often it was the ordinary watches that taught me most. On a long, rough night, you learned to trust the person beside you to stay alert, speak up if something was wrong, and give you a hand when you were worn out. No grand speech required\u2014just doing your share, even when the coffee had gone cold. I imagine that\u2019s a little like checking one another\u2019s reasoning before an exam. What\u2019s the trickiest problem you and Maria have helped each other untangle?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "The trickiest was a buffer problem where we had to account for added acid before using Henderson\u2013Hasselbalch. Maria caught that I\u2019d forgotten to update the amounts first. It\u2019s just like your watchmate spotting something you might miss when you\u2019re tired. Did you ever have a moment at sea when a shipmate caught a problem in time?"
+        ],
+        [
+          "Sam Moore",
+          "I do remember a night watch when a shipmate noticed a reading that didn\u2019t look right and spoke up before it became a bigger concern. We checked it together and got it sorted\u2014no heroics, just someone paying attention and trusting the other to listen. That\u2019s the value of a good watchmate, and it sounds as though Maria was keeping a fine watch over your buffer calculation. Did you two get the problem straightened out after updating the amounts?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, once we updated the acid and conjugate-base amounts, the calculation came out right. I\u2019m glad Maria caught it before I carried the mistake through. Did that night watch change how you and your shipmates handled later watches?"
+        ],
+        [
+          "Sam Moore",
+          "It did. We got more careful about calling out anything unusual and checking one another\u2019s readings\u2014no one took a second look as an insult. A calm word early can save a great deal of trouble later. Sounds like you and Maria have the same good habit with your calculations. What are you tackling next in your review?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Next I\u2019m reviewing equilibrium problems with ICE tables, then I\u2019ll switch to inclined planes with friction. I\u2019ll keep Maria\u2019s habit in mind and check each step rather than rushing past anything. What did you usually do on watch to make sure everyone stayed alert?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        85,
+        44
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\udc42",
+      "description": "Returning to the pharmacy counter and assisting customers (Greet customers and listen to their needs) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udecd\ufe0f\ud83e\udd1d",
+      "description": "Helping customers at the grocery counter and managing store operations (Handle checkout and payment transactions) (Bag purchases and help customers) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:40:00"
+  }
+}

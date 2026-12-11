@@ -1,0 +1,333 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Isabella Rodriguez discussing how Ophelia\u2019s rue and \u201cwith a difference\u201d express grief and possible blame, while leaving her intentions and control over how the court interprets her gesture uncertain. @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Isabella! I\u2019m taking a quick break from my Shakespeare research. I\u2019ve been thinking about Ophelia\u2019s rue\u2014do you feel her flowers let her express things the court refuses to hear?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think so. Rue carries grief, but the way Ophelia gives it \u201cwith a difference\u201d also feels like a quiet way of claiming her own meaning when everyone else is speaking for her. What do you make of that in your research?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m starting to read \u201cwith a difference\u201d as important: Ophelia may be using the flowers to speak in her own way, even as the court tries to assign them meanings. Rue can hold grief and anger at once. Do you think her gestures reach the people around her, or do they mostly reveal how little they\u2019re listening?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a lovely distinction. Maybe the court hears the flowers but filters them through what it already expects of Ophelia, while we in the audience can notice how much she\u2019s trying to say. Do you think Shakespeare wants us to listen more carefully than the people around her do?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think so. The audience hears her songs and sees the flowers without the court\u2019s need to make them fit a tidy story, though we still have to question how others interpret her. That tension feels central to my thesis. Do you think the play gives Ophelia enough space to speak for herself?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a hard question. She gets moments where her songs and flowers speak powerfully, but so much of what she says is interrupted, interpreted, or explained by others. Maybe Shakespeare gives her a voice without giving her much control over how it\u2019s heard\u2014which makes the audience\u2019s responsibility to listen even greater. How are you framing that tension in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m framing it as a tension between voice and control: her songs and flowers let her express grief and anger, but the court keeps interpreting them for her. I want to look at how Shakespeare invites the audience to hear what those interpretations leave out. Do you think her \u201cwith a difference\u201d gesture suggests she\u2019s deliberately resisting the meanings others impose?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think it can suggest resistance, though perhaps not in a fully deliberate or uncomplicated way. By giving rue \u201cwith a difference,\u201d Ophelia seems to make room for her own meaning even as the court tries to define it for her. That ambiguity may be what makes the moment so powerful. What evidence in the scene are you leaning on most for that reading?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m focusing on the exchange where Ophelia says, \u201cThere\u2019s rue for you, and here\u2019s some for me,\u201d then adds, \u201cwe may call it herb of grace o\u2019 Sundays,\u201d and that Gertrude may \u201cwear your rue with a difference.\u201d The shared flower makes the gesture feel pointed, but the difference keeps its meaning open\u2014perhaps rue marks both grief and blame. I\u2019m cautious about calling it fully deliberate resistance, since the scene leaves us unsure how much control she has. What do you think the contrast between her rue and Gertrude\u2019s suggests?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That contrast makes the flower feel shared but not interchangeable: Ophelia\u2019s rue may hold her own grief, while Gertrude\u2019s \u201cwith a difference\u201d could carry blame or a different kind of sorrow. I like that the line leaves room for both meanings without making Ophelia\u2019s intention certain. How are you planning to handle that ambiguity in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll keep the ambiguity in view rather than claim Ophelia\u2019s intention with certainty. I can trace how the shared rue and the phrase \u201cwith a difference\u201d invite readings of grief and blame, then consider how the scene leaves the audience to weigh them. That seems to fit my voice-and-control argument. Does that sound like a careful way to frame it?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That sounds careful and thoughtful. You\u2019re showing how the scene opens up meanings without pretending we can know exactly what Ophelia intends, which fits your voice-and-control argument well. Have you found a way to phrase that ambiguity in your thesis yet?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m thinking of phrasing it this way: Ophelia\u2019s rue and \u201cwith a difference\u201d give grief and possible blame a voice, while leaving her intention\u2014and control over how the gesture is read\u2014uncertain. I\u2019ll refine that as I compare the scene\u2019s language with the court\u2019s responses. Thanks, Isabella; this gives me a useful way to frame it."
+        ],
+        [
+          "Isabella Rodriguez",
+          "You\u2019re very welcome, Ayesha. That\u2019s a thoughtful, nuanced way to frame it. I\u2019m glad our conversation helped\u2014enjoy the rest of your break, and good luck with your research!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        127,
+        54
+      ],
+      "pronunciatio": "\ud83c\udfae\ud83d\udcac",
+      "description": "Twitch streaming and gaming (Stream gameplay and interact with chat) (Stream gameplay and interact with viewers) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s research on varied perspectives and sources about gentrification, alongside Wolfgang\u2019s chemistry equilibrium problem and their plans to share useful community resources and the reaction equation. @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hey Wolfgang, how are the chemistry assignments going? I\u2019m working on a draft section about gentrification and different perspectives\u2014hope your equilibrium problems are going smoothly."
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re going pretty well\u2014I\u2019m working through equilibrium problems and checking my ICE tables carefully. Your draft sounds interesting; are you focusing on how longtime residents and newcomers experience the changes differently?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, I\u2019m looking at how longtime residents and newcomers may experience neighborhood changes, while being careful not to assume either group has one shared perspective. I\u2019m also pairing published community accounts with academic research. Good idea checking those ICE tables carefully\u2014what equilibrium problem are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m working through a problem where I need to set up the ICE table and use the equilibrium constant to find the concentrations at equilibrium. It\u2019s helping to check each step carefully. Pairing community accounts with research sounds thoughtful\u2014how are you handling cases where the accounts and broader research point in different directions?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll treat those differences as something to investigate rather than as one account disproving the other. I can compare who was interviewed, when and where the research was done, and what each source is measuring, then look for variation within both longtime residents and newcomers. That way I can represent the evidence carefully without forcing it into a single story. For your problem, are you using the equilibrium constant to solve for the change in concentration?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I\u2019m setting the concentration changes as x and substituting them into the equilibrium expression. I\u2019ll solve for x and then check that the resulting concentrations make sense. I like your approach of treating differences between sources as something to investigate\u2014how will you decide which community accounts to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll choose accounts that are clearly sourced, relevant to the neighborhoods and period I\u2019m studying, and transparent about whose experiences they represent. I\u2019ll also look for a range of perspectives rather than treating one account as typical, and note how each account\u2019s context differs from the academic studies. If I later speak with residents, I\u2019ll follow the consent process and ask permission before taking notes or quoting them. How\u2019s the ICE-table problem coming along\u2014have you solved for x yet?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I haven\u2019t solved for x just yet, but I\u2019m checking that the root I get gives positive concentrations and satisfies the equilibrium expression. Your criteria for choosing accounts sound careful\u2014how will you make sure less-heard perspectives aren\u2019t overlooked?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll look for accounts from different sources and formats, including perspectives shared through local community groups, and pay attention to whose voices are missing rather than assuming one source represents a whole neighborhood. I\u2019ll also be clear about the limits of what I find. I may check with Oak Hill\u2019s community engagement office for guidance. How\u2019s your solution looking\u2014do the concentrations check out?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m still working through the algebra, so I haven\u2019t confirmed the concentrations yet. I\u2019ll check that they\u2019re positive and satisfy the equilibrium expression once I solve for x. Looking for whose voices are missing sounds important\u2014if the community engagement office has suggestions for finding local perspectives, I\u2019d be interested to hear what they recommend."
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll check with the community engagement office and let you know if they suggest useful local sources or groups. Good luck with the algebra\u2014what reaction are you working with?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I should have mentioned the reaction, but I don\u2019t have the equation in front of me right now. I\u2019ll check my assignment and share it with you. Thanks\u2014and let me know what the community engagement office recommends."
+        ],
+        [
+          "Klaus Mueller",
+          "Sure, I\u2019ll check with the community engagement office and share anything useful they recommend. And whenever you have the reaction handy, feel free to send it over\u2014we can look at the setup together."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus\u2014I\u2019ll check the assignment and send you the reaction when I have it. I appreciate you checking with the community engagement office, too; let me know what they recommend."
+        ],
+        [
+          "Klaus Mueller",
+          "You\u2019re welcome, Wolfgang. I\u2019ll let you know if I find any useful local sources or groups. Good luck with the algebra, and send me the reaction whenever you have it."
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfbc\ud83d\udcda",
+      "description": "Going to Hobbs Cafe (Study music theory) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        73,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Isabella Rodriguez discussing how Ophelia\u2019s rue and \u201cwith a difference\u201d express grief and possible blame, while leaving her intentions and control over how the court interprets her gesture uncertain. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Isabella! I\u2019m taking a quick break from my Shakespeare research. I\u2019ve been thinking about Ophelia\u2019s rue\u2014do you feel her flowers let her express things the court refuses to hear?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think so. Rue carries grief, but the way Ophelia gives it \u201cwith a difference\u201d also feels like a quiet way of claiming her own meaning when everyone else is speaking for her. What do you make of that in your research?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m starting to read \u201cwith a difference\u201d as important: Ophelia may be using the flowers to speak in her own way, even as the court tries to assign them meanings. Rue can hold grief and anger at once. Do you think her gestures reach the people around her, or do they mostly reveal how little they\u2019re listening?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a lovely distinction. Maybe the court hears the flowers but filters them through what it already expects of Ophelia, while we in the audience can notice how much she\u2019s trying to say. Do you think Shakespeare wants us to listen more carefully than the people around her do?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think so. The audience hears her songs and sees the flowers without the court\u2019s need to make them fit a tidy story, though we still have to question how others interpret her. That tension feels central to my thesis. Do you think the play gives Ophelia enough space to speak for herself?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a hard question. She gets moments where her songs and flowers speak powerfully, but so much of what she says is interrupted, interpreted, or explained by others. Maybe Shakespeare gives her a voice without giving her much control over how it\u2019s heard\u2014which makes the audience\u2019s responsibility to listen even greater. How are you framing that tension in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m framing it as a tension between voice and control: her songs and flowers let her express grief and anger, but the court keeps interpreting them for her. I want to look at how Shakespeare invites the audience to hear what those interpretations leave out. Do you think her \u201cwith a difference\u201d gesture suggests she\u2019s deliberately resisting the meanings others impose?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think it can suggest resistance, though perhaps not in a fully deliberate or uncomplicated way. By giving rue \u201cwith a difference,\u201d Ophelia seems to make room for her own meaning even as the court tries to define it for her. That ambiguity may be what makes the moment so powerful. What evidence in the scene are you leaning on most for that reading?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m focusing on the exchange where Ophelia says, \u201cThere\u2019s rue for you, and here\u2019s some for me,\u201d then adds, \u201cwe may call it herb of grace o\u2019 Sundays,\u201d and that Gertrude may \u201cwear your rue with a difference.\u201d The shared flower makes the gesture feel pointed, but the difference keeps its meaning open\u2014perhaps rue marks both grief and blame. I\u2019m cautious about calling it fully deliberate resistance, since the scene leaves us unsure how much control she has. What do you think the contrast between her rue and Gertrude\u2019s suggests?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That contrast makes the flower feel shared but not interchangeable: Ophelia\u2019s rue may hold her own grief, while Gertrude\u2019s \u201cwith a difference\u201d could carry blame or a different kind of sorrow. I like that the line leaves room for both meanings without making Ophelia\u2019s intention certain. How are you planning to handle that ambiguity in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll keep the ambiguity in view rather than claim Ophelia\u2019s intention with certainty. I can trace how the shared rue and the phrase \u201cwith a difference\u201d invite readings of grief and blame, then consider how the scene leaves the audience to weigh them. That seems to fit my voice-and-control argument. Does that sound like a careful way to frame it?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That sounds careful and thoughtful. You\u2019re showing how the scene opens up meanings without pretending we can know exactly what Ophelia intends, which fits your voice-and-control argument well. Have you found a way to phrase that ambiguity in your thesis yet?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m thinking of phrasing it this way: Ophelia\u2019s rue and \u201cwith a difference\u201d give grief and possible blame a voice, while leaving her intention\u2014and control over how the gesture is read\u2014uncertain. I\u2019ll refine that as I compare the scene\u2019s language with the court\u2019s responses. Thanks, Isabella; this gives me a useful way to frame it."
+        ],
+        [
+          "Isabella Rodriguez",
+          "You\u2019re very welcome, Ayesha. That\u2019s a thoughtful, nuanced way to frame it. I\u2019m glad our conversation helped\u2014enjoy the rest of your break, and good luck with your research!"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        94,
+        30
+      ],
+      "pronunciatio": "\ud83e\uddd1\u200d\ud83c\udfeb",
+      "description": "Continuing to teach philosophy at Oak Hill College (Teach philosophy lecture and guide discussion) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        81,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcd6\ud83d\udca1",
+      "description": "Sharing navy stories and advice with a friend or neighbor (Describe the people, challenges, and lessons behind the story) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        27
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s research on varied perspectives and sources about gentrification, alongside Wolfgang\u2019s chemistry equilibrium problem and their plans to share useful community resources and the reaction equation. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hey Wolfgang, how are the chemistry assignments going? I\u2019m working on a draft section about gentrification and different perspectives\u2014hope your equilibrium problems are going smoothly."
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re going pretty well\u2014I\u2019m working through equilibrium problems and checking my ICE tables carefully. Your draft sounds interesting; are you focusing on how longtime residents and newcomers experience the changes differently?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, I\u2019m looking at how longtime residents and newcomers may experience neighborhood changes, while being careful not to assume either group has one shared perspective. I\u2019m also pairing published community accounts with academic research. Good idea checking those ICE tables carefully\u2014what equilibrium problem are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m working through a problem where I need to set up the ICE table and use the equilibrium constant to find the concentrations at equilibrium. It\u2019s helping to check each step carefully. Pairing community accounts with research sounds thoughtful\u2014how are you handling cases where the accounts and broader research point in different directions?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll treat those differences as something to investigate rather than as one account disproving the other. I can compare who was interviewed, when and where the research was done, and what each source is measuring, then look for variation within both longtime residents and newcomers. That way I can represent the evidence carefully without forcing it into a single story. For your problem, are you using the equilibrium constant to solve for the change in concentration?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I\u2019m setting the concentration changes as x and substituting them into the equilibrium expression. I\u2019ll solve for x and then check that the resulting concentrations make sense. I like your approach of treating differences between sources as something to investigate\u2014how will you decide which community accounts to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll choose accounts that are clearly sourced, relevant to the neighborhoods and period I\u2019m studying, and transparent about whose experiences they represent. I\u2019ll also look for a range of perspectives rather than treating one account as typical, and note how each account\u2019s context differs from the academic studies. If I later speak with residents, I\u2019ll follow the consent process and ask permission before taking notes or quoting them. How\u2019s the ICE-table problem coming along\u2014have you solved for x yet?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I haven\u2019t solved for x just yet, but I\u2019m checking that the root I get gives positive concentrations and satisfies the equilibrium expression. Your criteria for choosing accounts sound careful\u2014how will you make sure less-heard perspectives aren\u2019t overlooked?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll look for accounts from different sources and formats, including perspectives shared through local community groups, and pay attention to whose voices are missing rather than assuming one source represents a whole neighborhood. I\u2019ll also be clear about the limits of what I find. I may check with Oak Hill\u2019s community engagement office for guidance. How\u2019s your solution looking\u2014do the concentrations check out?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m still working through the algebra, so I haven\u2019t confirmed the concentrations yet. I\u2019ll check that they\u2019re positive and satisfy the equilibrium expression once I solve for x. Looking for whose voices are missing sounds important\u2014if the community engagement office has suggestions for finding local perspectives, I\u2019d be interested to hear what they recommend."
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll check with the community engagement office and let you know if they suggest useful local sources or groups. Good luck with the algebra\u2014what reaction are you working with?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I should have mentioned the reaction, but I don\u2019t have the equation in front of me right now. I\u2019ll check my assignment and share it with you. Thanks\u2014and let me know what the community engagement office recommends."
+        ],
+        [
+          "Klaus Mueller",
+          "Sure, I\u2019ll check with the community engagement office and share anything useful they recommend. And whenever you have the reaction handy, feel free to send it over\u2014we can look at the setup together."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus\u2014I\u2019ll check the assignment and send you the reaction when I have it. I appreciate you checking with the community engagement office, too; let me know what they recommend."
+        ],
+        [
+          "Klaus Mueller",
+          "You\u2019re welcome, Wolfgang. I\u2019ll let you know if I find any useful local sources or groups. Good luck with the algebra, and send me the reaction whenever you have it."
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udc4b\u2753",
+      "description": "assisting customers at the pharmacy counter (Greet customers and ask how he can help) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        88,
+        46
+      ],
+      "pronunciatio": "\ud83e\uddfd\ud83d\uded2",
+      "description": "Helping customers at the grocery counter and managing store operations (Clean and maintain the grocery counter) @ the Ville:The Willows Market and Pharmacy:store:grocery store counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:44:40"
+  }
+}

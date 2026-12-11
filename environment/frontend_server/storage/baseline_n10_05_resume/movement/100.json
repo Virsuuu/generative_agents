@@ -1,0 +1,293 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Isabella Rodriguez serving Tom Moreno a strong coffee during his break, while they chat about their busy workdays and the rest of Isabella\u2019s shift. @ <persona> Tom Moreno",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hey, Tom! How\u2019s your break going? Can I get you anything while you relax?"
+        ],
+        [
+          "Tom Moreno",
+          "Going great, thanks! I\u2019ll have a coffee, please\u2014make it strong. How\u2019s your shift going?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Coming right up\u2014one strong coffee! My shift\u2019s going well, thanks. It\u2019s always nice to see people enjoying a break here."
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! This should keep me going when I head back to the store. Has it been busy here today?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It\u2019s been a steady day, with plenty of people stopping by to relax. I\u2019m glad you could take a break\u2014how\u2019s things at the store?"
+        ],
+        [
+          "Tom Moreno",
+          "The store's been busy, as usual, but I keep things moving. This coffee should help me get back to it\u2014how's the rest of your shift looking?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ll be here serving the evening crowd until we close at eight. I\u2019m glad the coffee will help\u2014let me know if you need anything else before you head back to the store!"
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! I\u2019m all set. I\u2019d better head back to the store\u2014hope the rest of your shift goes well!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\ud83c\udf05\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        117,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s paper on gentrification and Wolfgang\u2019s chemistry exam preparation. @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hey Wolfgang, taking a quick break between study sessions? How are your classes going today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus! Classes are going well, and I\u2019ve been making good progress on my chemistry work between sessions. Just taking a quick breather\u2014how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Glad to hear your classes are going well! My day\u2019s been productive\u2014I\u2019ve been researching gentrification for my paper. What chemistry work are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m reviewing my chemistry notes and working through some exam assignments. Gentrification sounds interesting\u2014what angle are you taking for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how gentrification affects low-income residents\u2014especially displacement, changing local businesses, and the different perspectives of longtime residents and newcomers. It\u2019s a lot to untangle! Good luck with those exam assignments; what topics are you reviewing?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks! I\u2019m reviewing the main concepts from my chemistry notes and working through practice problems for the exam. Your paper sounds really thoughtful\u2014how are you gathering the perspectives of longtime residents and newcomers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing academic studies and local reporting, and looking for accounts from both longtime residents and newcomers. I want to understand how their experiences differ without assuming everyone sees the changes the same way. How are you finding the practice problems?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re helpful so far\u2014working through them is showing me which concepts I need to review more closely. I\u2019m finding a few tricky ones, but I think the practice is paying off. Your approach sounds thoughtful; have you found any accounts that especially surprised you?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing the accounts, but I\u2019ve been struck by how the same changes can feel very different: some newcomers value new amenities, while longtime residents worry about rising costs and losing familiar businesses. It\u2019s a good reminder not to treat either group as having a single perspective. Which chemistry concepts are giving you the most trouble?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That\u2019s a thoughtful point\u2014people can experience the same changes so differently. I\u2019m having the most trouble with equilibrium and acid\u2013base practice problems, so I\u2019m going to spend a little more time on those. Have you found enough firsthand accounts to balance the academic studies?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m finding a useful mix in local reporting and community accounts, though I\u2019m still looking for more firsthand perspectives so I don\u2019t over-rely on academic studies. Good luck with equilibrium and acid\u2013base problems\u2014are there particular types of questions you\u2019re focusing on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on equilibrium questions with ICE tables, and for acid\u2013base, mainly pH calculations and buffer problems. I\u2019ll keep working through the ones that trip me up. Hope you find more firsthand accounts for your paper\u2014are you planning to include interviews or stick with published community accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m planning to use published community accounts for now, since they\u2019ll let me compare a range of perspectives without making assumptions based on a small number of interviews. If I find a good opportunity to speak with residents, I might consider that too. Good luck with the ICE tables and buffer problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! I\u2019ll keep practicing those problems. Your approach to representing a range of perspectives sounds solid\u2014what\u2019s the next step for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "Next I\u2019m going to organize the accounts alongside the academic studies, then draft a section comparing how longtime residents and newcomers describe the changes. I\u2019ll keep looking for firsthand perspectives as I go. Good luck with the rest of your practice problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! Good luck organizing the accounts and drafting your comparison. I should get back to my chemistry practice, but I hope the paper comes together well."
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        112,
+        25
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udf93",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        123,
+        27
+      ],
+      "pronunciatio": "\ud83d\udeb6\ud83d\udcda",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College library) @ the Ville:Oak Hill College:library:bookshelf",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        88,
+        70
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83e\udd1d",
+      "description": "teaching philosophy at Oak Hill College (conversing about Mei Lin, a philosophy teacher, and John Lin, a pharmacist, discussing what makes life meaningful, including kindness, relationships, happiness, and caring contributions through small acts of practical help) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        28,
+        48
+      ],
+      "pronunciatio": "\ud83d\udeb6\u200d\u2642",
+      "description": "Walking around Johnson Park @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        118,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s paper on gentrification and Wolfgang\u2019s chemistry exam preparation. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hey Wolfgang, taking a quick break between study sessions? How are your classes going today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus! Classes are going well, and I\u2019ve been making good progress on my chemistry work between sessions. Just taking a quick breather\u2014how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Glad to hear your classes are going well! My day\u2019s been productive\u2014I\u2019ve been researching gentrification for my paper. What chemistry work are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m reviewing my chemistry notes and working through some exam assignments. Gentrification sounds interesting\u2014what angle are you taking for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how gentrification affects low-income residents\u2014especially displacement, changing local businesses, and the different perspectives of longtime residents and newcomers. It\u2019s a lot to untangle! Good luck with those exam assignments; what topics are you reviewing?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks! I\u2019m reviewing the main concepts from my chemistry notes and working through practice problems for the exam. Your paper sounds really thoughtful\u2014how are you gathering the perspectives of longtime residents and newcomers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing academic studies and local reporting, and looking for accounts from both longtime residents and newcomers. I want to understand how their experiences differ without assuming everyone sees the changes the same way. How are you finding the practice problems?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re helpful so far\u2014working through them is showing me which concepts I need to review more closely. I\u2019m finding a few tricky ones, but I think the practice is paying off. Your approach sounds thoughtful; have you found any accounts that especially surprised you?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing the accounts, but I\u2019ve been struck by how the same changes can feel very different: some newcomers value new amenities, while longtime residents worry about rising costs and losing familiar businesses. It\u2019s a good reminder not to treat either group as having a single perspective. Which chemistry concepts are giving you the most trouble?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That\u2019s a thoughtful point\u2014people can experience the same changes so differently. I\u2019m having the most trouble with equilibrium and acid\u2013base practice problems, so I\u2019m going to spend a little more time on those. Have you found enough firsthand accounts to balance the academic studies?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m finding a useful mix in local reporting and community accounts, though I\u2019m still looking for more firsthand perspectives so I don\u2019t over-rely on academic studies. Good luck with equilibrium and acid\u2013base problems\u2014are there particular types of questions you\u2019re focusing on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on equilibrium questions with ICE tables, and for acid\u2013base, mainly pH calculations and buffer problems. I\u2019ll keep working through the ones that trip me up. Hope you find more firsthand accounts for your paper\u2014are you planning to include interviews or stick with published community accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m planning to use published community accounts for now, since they\u2019ll let me compare a range of perspectives without making assumptions based on a small number of interviews. If I find a good opportunity to speak with residents, I might consider that too. Good luck with the ICE tables and buffer problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! I\u2019ll keep practicing those problems. Your approach to representing a range of perspectives sounds solid\u2014what\u2019s the next step for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "Next I\u2019m going to organize the accounts alongside the academic studies, then draft a section comparing how longtime residents and newcomers describe the changes. I\u2019ll keep looking for firsthand perspectives as I go. Good luck with the rest of your practice problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! Good luck organizing the accounts and drafting your comparison. I should get back to my chemistry practice, but I hope the paper comes together well."
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        73
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83e\udd1d",
+      "description": "Opening the pharmacy counter and helping customers (conversing about Mei Lin, a philosophy teacher, and John Lin, a pharmacist, discussing what makes life meaningful, including kindness, relationships, happiness, and caring contributions through small acts of practical help) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Isabella Rodriguez serving Tom Moreno a strong coffee during his break, while they chat about their busy workdays and the rest of Isabella\u2019s shift. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hey, Tom! How\u2019s your break going? Can I get you anything while you relax?"
+        ],
+        [
+          "Tom Moreno",
+          "Going great, thanks! I\u2019ll have a coffee, please\u2014make it strong. How\u2019s your shift going?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Coming right up\u2014one strong coffee! My shift\u2019s going well, thanks. It\u2019s always nice to see people enjoying a break here."
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! This should keep me going when I head back to the store. Has it been busy here today?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It\u2019s been a steady day, with plenty of people stopping by to relax. I\u2019m glad you could take a break\u2014how\u2019s things at the store?"
+        ],
+        [
+          "Tom Moreno",
+          "The store's been busy, as usual, but I keep things moving. This coffee should help me get back to it\u2014how's the rest of your shift looking?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ll be here serving the evening crowd until we close at eight. I\u2019m glad the coffee will help\u2014let me know if you need anything else before you head back to the store!"
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! I\u2019m all set. I\u2019d better head back to the store\u2014hope the rest of your shift goes well!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:16:40"
+  }
+}

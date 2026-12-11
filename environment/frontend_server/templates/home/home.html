@@ -5,15 +5,11 @@
 <br>
 <br>
 <div>
-	<div id="game-container" style="text-align: center"></div>
+	{% include 'simulation_map.html' %}
 
 	<div style="width:55%; margin: 0 auto; margin-top:4.5em">
-		<h3 style="margin-bottom:-0.5em; font-size:1.5em">Current Time:</h3>
 		<div class="row">
-			<div class="col-md-8" id="game-time" style="">
-				<h2><span id="game-time-content"></span></h2> 
-			</div>
-			<div class="col-md-4">
+			<div class="col-md-12">
 				
 				<h2 style="text-align: right; {% if mode == 'simulate' %} display: none {% endif %}">
 					<button id="play_button" type="button" class="btn btn-default">
@@ -37,7 +33,10 @@
 			<div class="media" style="background-color:#EEEEEE; padding:1em; padding-left:3.5em; padding-right:2em; border-radius:10px">
 			  <div class="media-left media-middle">
 			    <a href="#">
-			      <img class="media-object" src="{% static 'img/atlas.png' %}" style="width:5em">
+			      {% with 'assets/characters/profile/'|add:p_name_os|add:'.png' as portrait %}
+			        <img class="media-object" src="{% static portrait %}" alt="{{ p_name }}" style="width:5em"
+			             onerror="this.onerror=null;this.src='{% static 'img/atlas.png' %}'">
+			      {% endwith %}
 			    </a>
 			  </div>
 			  <div class="media-body" style='padding-left:3em; padding-top:0.5em; padding-bottom:1em'>

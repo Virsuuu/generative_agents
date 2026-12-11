@@ -1,0 +1,433 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    74,
+    23
+  ],
+  "daily_plan_req": "Sam Moore likes to talk a walk around Johnson Park, and sit at Hobbs cafe reading.",
+  "name": "Sam Moore",
+  "first_name": "Sam",
+  "last_name": "Moore",
+  "age": 65,
+  "innate": "wise, resourceful, humorous",
+  "learned": "Sam Moore is a retired navy officer who loves to share stories from his time in the military. He is always full of interesting stories and advice.",
+  "currently": "Sam Moore lives with his wife of 40 years, Jennifer Moore, and spends his free time tending the park and is an avid reader.",
+  "lifestyle": "Sam Moore goes to bed around 9pm, awakes up around 5am, eats dinner around 5pm.",
+  "living_area": "the Ville:Moore family's house:main room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 18,
+  "importance_ele_n": 131,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 5:00 am",
+    "5:00 am\u20135:30 am: Wake up and get ready for the day",
+    "5:30 am\u20136:00 am: Enjoy breakfast and coffee with Jennifer",
+    "6:00 am\u20138:00 am: Read a book at home",
+    "8:00 am\u201310:00 am: Tend the park",
+    "10:00 am\u201311:00 am: Take a walk around Johnson Park",
+    "11:00 am\u201312:00 pm: Sit at Hobbs Cafe and read",
+    "12:00 pm\u20131:00 pm: Have lunch",
+    "1:00 pm\u20133:00 pm: Share navy stories and advice with a friend or neighbor",
+    "3:00 pm\u20134:30 pm: Relax and spend time with Jennifer",
+    "4:30 pm\u20135:00 pm: Help prepare dinner",
+    "5:00 pm\u20136:00 pm: Have dinner with Jennifer",
+    "6:00 pm\u20138:30 pm: Read or enjoy a quiet evening together",
+    "8:30 pm\u20139:00 pm: Get ready for bed",
+    "9:00 pm: Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "waking up and getting ready for the day",
+      60
+    ],
+    [
+      "reading a book at home",
+      120
+    ],
+    [
+      "Tending the park",
+      120
+    ],
+    [
+      "Walking around Johnson Park",
+      60
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (Choose a seat and get settled)",
+      5
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (Order a drink)",
+      5
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (Choose a book and find a place)",
+      5
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (on the way to Read)",
+      0
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another)",
+      21
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (on the way to Gather belongings and leave)",
+      0
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship.)",
+      16
+    ],
+    [
+      "Having lunch (Choose and order lunch)",
+      5
+    ],
+    [
+      "Having lunch (on the way to Eat lunch)",
+      0
+    ],
+    [
+      "Having lunch (conversing about Sam Moore and Mei Lin discussing how Hamlet\u2019s wit, grief, and trust in Horatio illuminate the importance of loyal companionship and dependable friendship during hardship, drawing on Sam\u2019s experiences at sea)",
+      22
+    ],
+    [
+      "Having lunch (Enjoy a cup of coffee and chat)",
+      10
+    ],
+    [
+      "Having lunch (on the way to Clear the table)",
+      0
+    ],
+    [
+      "Having lunch (conversing about Sam Moore and Wolfgang Schulz discussing Wolfgang and Maria\u2019s exam preparation in chemistry and physics, Hamlet and Horatio\u2019s loyalty, and how study partners and shipmates rely on one another)",
+      22
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Choose a comfortable place to sit and settle in)",
+      5
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Ask about their day and what they would like to hear)",
+      8
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (on the way to Share a memorable story from navy service)",
+      0
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (conversing about Sam Moore and Eddy Lin discussing Eddy\u2019s 76-BPM composition blending Bach-inspired counterpoint, Bill Evans\u2013influenced jazz harmony, and restrained ambient strings, while connecting its quiet support and steady bass to Hamlet\u2019s friendship with Horatio and Sam\u2019s memories of a reliable Navy shipmate)",
+      23
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Describe the people, challenges, and lessons behind the story)",
+      20
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Share practical advice drawn from military experience)",
+      20
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (on the way to Listen to their questions and swap related stories)",
+      0
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (conversing about Sam Moore and Ayesha Khan discussing the uncertain meaning of Ophelia\u2019s rue, songs, and flowers, and how careful listening\u2014like checking ambiguous signals at sea\u2014can acknowledge grief without assuming what someone means.)",
+      31
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (on the way to Wrap up with a final reflection and say goodbye)",
+      0
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (conversing about Sam Moore and Isabella Rodriguez discussing Ophelia\u2019s flowers and grief, how the court misreads her signals, and the importance of listening without judgment and offering steady companionship.)",
+      24
+    ],
+    [
+      "Relaxing and spending time with Jennifer (Ask Jennifer how her day is going)",
+      1
+    ],
+    [
+      "Relaxing and spending time with Jennifer (Share stories from Sam\u2019s Navy days)",
+      25
+    ],
+    [
+      "Relaxing and spending time with Jennifer (Listen to music and talk about favorite memories)",
+      20
+    ],
+    [
+      "Relaxing and spending time with Jennifer (on the way to Relax together with a book)",
+      0
+    ],
+    [
+      "Relaxing and spending time with Jennifer (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy experiences with steady shipmates, pump maintenance, and watch logs alongside Eddy and Wolfgang\u2019s buffer calculations, with Jennifer also present)",
+      25
+    ],
+    [
+      "Relaxing and spending time with Jennifer (Plan something enjoyable for tomorrow)",
+      10
+    ],
+    [
+      "Having dinner with Jennifer (Set the table and get dinner ready)",
+      10
+    ],
+    [
+      "Having dinner with Jennifer (on the way to Have dinner with Jennifer)",
+      0
+    ],
+    [
+      "Having dinner with Jennifer (conversing about Klaus Mueller and Sam Moore chatting about dinner and Klaus\u2019s search for diverse perspectives and local sources for his gentrification paper focused on neighborhoods around Oak Hill College)",
+      13
+    ],
+    [
+      "Having dinner with Jennifer (Clear the table and tidy up)",
+      10
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Settle in and choose something to read)",
+      10
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Read quietly together) (Settle in together after dinner)",
+      10
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Read quietly together) (Choose books and get comfortable)",
+      5
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Read quietly together) (Read quietly side by side)",
+      50
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (on the way to Share a favorite passage or thought)",
+      0
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (conversing about Sam Moore and Isabella Rodriguez reflecting on their earlier talk about Ophelia, sharing a kind moment during a busy evening, and Sam asking for coffee while he reads)",
+      3
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Read quietly together) (Put books away and enjoy a peaceful moment)",
+      5
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Take a short break and chat with Jennifer)",
+      15
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Continue reading or enjoy a quiet evening together) (Settle in with a book or choose something to read together)",
+      5
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Continue reading or enjoy a quiet evening together) (Read quietly or enjoy a relaxed conversation with Jennifer)",
+      45
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Continue reading or enjoy a quiet evening together) (Share a favorite passage or reflect on the day together)",
+      10
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Continue reading or enjoy a quiet evening together) (Put the book away and wind down for the evening)",
+      5
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer (Share reflections and wind down for bed)",
+      10
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "Sleeping",
+      120
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      19
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      18
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      7
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      20
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      7
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "waking up and getting ready for the day",
+      60
+    ],
+    [
+      "reading a book at home",
+      120
+    ],
+    [
+      "Tending the park",
+      120
+    ],
+    [
+      "Walking around Johnson Park",
+      60
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading",
+      60
+    ],
+    [
+      "Having lunch",
+      60
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor",
+      120
+    ],
+    [
+      "Relaxing and spending time with Jennifer",
+      120
+    ],
+    [
+      "Having dinner with Jennifer",
+      60
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer",
+      180
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "Sleeping",
+      120
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+  "act_start_time": "February 13, 2023, 17:35:00",
+  "act_duration": 50,
+  "act_description": "Reading or enjoying a quiet evening with Jennifer (Read quietly together) (Read quietly side by side)",
+  "act_pronunciatio": "\ud83d\udc65\ud83d\udcd6",
+  "act_event": [
+    "Sam Moore",
+    "Sam Moore",
+    "is"
+  ],
+  "act_obj_description": "occupied",
+  "act_obj_pronunciatio": "\ud83d\udebb",
+  "act_obj_event": [
+    "cafe customer seating",
+    "cafe customer seating",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Ayesha Khan": -526,
+    "Isabella Rodriguez": 650,
+    "Mei Lin": -1276,
+    "Wolfgang Schulz": -1108,
+    "Eddy Lin": 92,
+    "Klaus Mueller": 332
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

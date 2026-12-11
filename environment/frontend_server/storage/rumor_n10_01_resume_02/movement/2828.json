@@ -1,0 +1,163 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        79,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin discussing his jazzier harmonic progressions for a returning musical motif with Isabella Rodriguez, who offers to listen and share her first impressions after she finishes closing up. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey Isabella! I was just experimenting with some harmonic progressions for my composition. I know you\u2019re closing up, so I won\u2019t keep you\u2014but how did your shift go?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It went well\u2014busy, but that\u2019s always nice when people feel at home here. I\u2019m just restocking before I close up. What kind of harmonic progressions are you trying out?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m trying a few jazzier harmonies under the returning motif, while keeping it recognizable\u2014mostly changing the chords rather than the melody. I\u2019m curious whether that makes the transition feel more natural, but I can tell you more another time if you\u2019re busy."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That sounds lovely\u2014changing the harmony while keeping the motif recognizable could give it a fresh feel. I\u2019ve got a little restocking left, but I\u2019d love to hear what you\u2019re noticing so far. How does the transition feel to you with these progressions?"
+        ],
+        [
+          "Eddy Lin",
+          "So far, changing the chords makes the returning motif feel warmer and more open, while its familiar shape still comes through. I\u2019m going to keep listening and see how it lands for other people, too. What do you think\u2014does that kind of shift sound like it would feel natural to a listener?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "From how you describe it, that warmer harmony sounds like it could make the return feel natural while keeping the motif familiar. I\u2019d love to hear it sometime\u2014maybe I could tell you what stands out to me before you share what you were aiming for."
+        ],
+        [
+          "Eddy Lin",
+          "That sounds great\u2014I'd love your first impressions before I tell you what I was aiming for. I\u2019ll let you finish closing up, and maybe I can play it for you next time you\u2019re free."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That sounds lovely, Eddy\u2014I\u2019m looking forward to hearing it and sharing my first impressions. Thanks for letting me finish up; I\u2019ll see you next time!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83e\udde0\ud83d\udccb",
+      "description": "Studying physics at Oak Hill College (Summarize concepts and plan next steps) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        122,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udcdd",
+      "description": "Continuing his research paper at the library (Review sources and notes) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        79,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin discussing his jazzier harmonic progressions for a returning musical motif with Isabella Rodriguez, who offers to listen and share her first impressions after she finishes closing up. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey Isabella! I was just experimenting with some harmonic progressions for my composition. I know you\u2019re closing up, so I won\u2019t keep you\u2014but how did your shift go?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It went well\u2014busy, but that\u2019s always nice when people feel at home here. I\u2019m just restocking before I close up. What kind of harmonic progressions are you trying out?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m trying a few jazzier harmonies under the returning motif, while keeping it recognizable\u2014mostly changing the chords rather than the melody. I\u2019m curious whether that makes the transition feel more natural, but I can tell you more another time if you\u2019re busy."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That sounds lovely\u2014changing the harmony while keeping the motif recognizable could give it a fresh feel. I\u2019ve got a little restocking left, but I\u2019d love to hear what you\u2019re noticing so far. How does the transition feel to you with these progressions?"
+        ],
+        [
+          "Eddy Lin",
+          "So far, changing the chords makes the returning motif feel warmer and more open, while its familiar shape still comes through. I\u2019m going to keep listening and see how it lands for other people, too. What do you think\u2014does that kind of shift sound like it would feel natural to a listener?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "From how you describe it, that warmer harmony sounds like it could make the return feel natural while keeping the motif familiar. I\u2019d love to hear it sometime\u2014maybe I could tell you what stands out to me before you share what you were aiming for."
+        ],
+        [
+          "Eddy Lin",
+          "That sounds great\u2014I'd love your first impressions before I tell you what I was aiming for. I\u2019ll let you finish closing up, and maybe I can play it for you next time you\u2019re free."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That sounds lovely, Eddy\u2014I\u2019m looking forward to hearing it and sharing my first impressions. Thanks for letting me finish up; I\u2019ll see you next time!"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        49
+      ],
+      "pronunciatio": "\ud83c\udfad\u2697\ufe0f",
+      "description": "Working on her senior thesis and reviewing writing-class material (conversing about Ayesha Khan\u2019s cautious comparison of wordplay in Hamlet and Romeo and Juliet, especially Mercutio\u2019s \u201cgrave man\u201d pun and the other characters\u2019 responses, alongside Wolfgang Schulz\u2019s conditional analysis of an SN2-versus-E2 reaction mechanism) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        69
+      ],
+      "pronunciatio": "\ud83d\udc69\u200d\ud83c\udfeb",
+      "description": "Spending time with her family (Help the kids with schoolwork) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        79,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcd6\ud83d\udde3\ufe0f",
+      "description": "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Read together, taking turns with passages) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        77,
+        29
+      ],
+      "pronunciatio": "\ud83c\udfad\u2697\ufe0f",
+      "description": "Eating dinner (conversing about Ayesha Khan\u2019s cautious comparison of wordplay in Hamlet and Romeo and Juliet, especially Mercutio\u2019s \u201cgrave man\u201d pun and the other characters\u2019 responses, alongside Wolfgang Schulz\u2019s conditional analysis of an SN2-versus-E2 reaction mechanism) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        69
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83d\udc65",
+      "description": "having dinner with his family (Eat dinner with Mei and Eddy) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+      "description": "Spending the evening at home with Jane and winding down for bed @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 17:51:20"
+  }
+}

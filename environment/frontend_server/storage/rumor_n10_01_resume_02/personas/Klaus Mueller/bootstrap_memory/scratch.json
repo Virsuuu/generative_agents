@@ -1,0 +1,341 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    122,
+    22
+  ],
+  "daily_plan_req": "Klaus Mueller goes to the library at Oak Hill College early in the morning, spends his days writing, and eats at Hobbs Cafe.",
+  "name": "Klaus Mueller",
+  "first_name": "Klaus",
+  "last_name": "Mueller",
+  "age": 20,
+  "innate": "kind, inquisitive, passionate",
+  "learned": "Klaus Mueller is a student at Oak Hill College studying sociology. He is passionate about social justice and loves to explore different perspectives.",
+  "currently": "Klaus Mueller is writing a research paper on the effects of gentrification in low-income communities.",
+  "lifestyle": "Klaus Mueller goes to bed around 11pm, awakes up around 7am, eats dinner around 5pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Klaus Mueller's room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 200,
+  "importance_ele_n": 27,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00 am",
+    "7:00 am\u20137:30 am: Wake up, get ready, and have breakfast",
+    "7:30 am\u20138:00 am: Travel to Oak Hill College",
+    "8:00 am\u201312:00 pm: Work at the library on the gentrification research paper",
+    "12:00 pm\u20131:00 pm: Eat lunch at Hobbs Cafe",
+    "1:00 pm\u20134:30 pm: Write and research at the library, exploring different perspectives on gentrification",
+    "4:30 pm\u20135:00 pm: Take a break and walk to Hobbs Cafe",
+    "5:00 pm\u20136:00 pm: Eat dinner at Hobbs Cafe",
+    "6:00 pm\u20138:30 pm: Continue writing the research paper at the library",
+    "8:30 pm\u20139:00 pm: Travel home",
+    "9:00 pm\u201310:30 pm: Relax and prepare for the next day",
+    "10:30 pm\u201311:00 pm: Get ready for bed",
+    "11:00 pm\u20137:00 am: Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up, getting ready, and having breakfast",
+      60
+    ],
+    [
+      "Working on his gentrification research paper at the library (Review research notes and sources)",
+      35
+    ],
+    [
+      "Working on his gentrification research paper at the library (Identify key themes in gentrification research)",
+      40
+    ],
+    [
+      "Working on his gentrification research paper at the library (Outline the paper section)",
+      25
+    ],
+    [
+      "Working on his gentrification research paper at the library (Write a draft on effects in low-income communities)",
+      90
+    ],
+    [
+      "Working on his gentrification research paper at the library (Find supporting evidence and citations)",
+      35
+    ],
+    [
+      "Working on his gentrification research paper at the library (on the way to Revise the draft and note next steps)",
+      0
+    ],
+    [
+      "Working on his gentrification research paper at the library (conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s research and writing process for a paper on gentrification and its effects on low-income communities, alongside Wolfgang\u2019s focused study strategies for understanding difficult chemistry reaction mechanisms.)",
+      15
+    ],
+    [
+      "Eating lunch at Hobbs Cafe (Choose a table and settle in)",
+      5
+    ],
+    [
+      "Eating lunch at Hobbs Cafe (Decide what to eat and place the order)",
+      10
+    ],
+    [
+      "Eating lunch at Hobbs Cafe (Wait for the food)",
+      10
+    ],
+    [
+      "Eating lunch at Hobbs Cafe (on the way to Eat lunch)",
+      0
+    ],
+    [
+      "Eating lunch at Hobbs Cafe (conversing about Klaus Mueller asking Isabella Rodriguez for a cup of plain tea with his lunch, which she agrees to bring)",
+      3
+    ],
+    [
+      "Eating lunch at Hobbs Cafe (Clear the table and leave)",
+      5
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (Review research notes and sources)",
+      30
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (on the way to on the way to Review research question and choose case studies)",
+      0
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Mei Lin and Klaus Mueller discussing how practical wisdom requires interpreting evidence in context, as Klaus researches redevelopment\u2019s effects on longtime residents using rent and displacement data alongside residents\u2019 accounts while protecting their privacy and inviting them to explain their experiences.)",
+      24
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (on the way to conversing about Sam Moore and Klaus Mueller discussing Klaus\u2019s research on how redevelopment affects longtime, low-income residents, including rent and displacement data and residents\u2019 accounts, alongside the importance of consent, context, and checking understanding, as they chat about their plans after lunch.)",
+      0
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Klaus Mueller and John Lin discussing Klaus\u2019s research on rent, displacement, and residents\u2019 experiences, alongside John\u2019s work helping pharmacy customers understand medication, and how careful listening, inviting questions, checking understanding, and making time for follow-up support people.)",
+      25
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (Research gentrification case studies) (Gather sources on neighborhood demographics and housing trends)",
+      15
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (Research gentrification case studies) (Analyze displacement and affordability data)",
+      15
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (on the way to Compare community impacts across case studies)",
+      0
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Klaus Mueller\u2019s effort to connect neighborhood rent and displacement data with residents\u2019 accounts fairly and protect their privacy, while he and Wolfgang Schulz compare it with Wolfgang\u2019s step-by-step approach to chemistry mechanisms and agree to review each other\u2019s work over coffee)",
+      22
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (on the way to Take notes and record citations)",
+      0
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Eddy Lin and Klaus Mueller discussing how to gather and interpret feedback carefully\u2014Klaus on comparing rent and displacement data with residents\u2019 accounts while protecting privacy and preserving context, and Eddy on testing musical transitions through open-ended, order-aware listening.)",
+      28
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (on the way to on the way to Analyze effects on low-income communities)",
+      0
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s research comparing rent records with residents\u2019 accounts while protecting privacy and documenting uncertainty, alongside Maria\u2019s physics work on system boundaries and external impulse.)",
+      28
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Klaus Mueller\u2019s research on rent and displacement, his efforts to fairly represent residents\u2019 experiences, and Isabella Rodriguez\u2019s busy caf\u00e9 shift and questions about a drink removed from the menu while the cause of an illness is investigated)",
+      9
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (Draft paper sections)",
+      57
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (on the way to Revise and organize citations)",
+      0
+    ],
+    [
+      "Writing and researching his gentrification paper at the library (conversing about Ayesha Khan and Klaus Mueller discussing their theses\u2014Ayesha\u2019s study of audience-dependent wordplay in Hamlet and Romeo and Juliet, and Klaus\u2019s comparison of rent records and residents\u2019 accounts in gentrification research, including privacy, uncertainty, and how to avoid overstating evidence.)",
+      29
+    ],
+    [
+      "Continuing his research paper at the library (Review sources and notes)",
+      30
+    ],
+    [
+      "Continuing his research paper at the library (Refine the paper\u2019s argument)",
+      35
+    ],
+    [
+      "Continuing his research paper at the library (Write and develop a section)",
+      50
+    ],
+    [
+      "Continuing his research paper at the library (Add citations and evidence)",
+      22
+    ],
+    [
+      "Continuing his research paper at the library (Proofread and save revisions)",
+      15
+    ],
+    [
+      "Relaxing and preparing for the next day",
+      120
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      27
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      46
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up, getting ready, and having breakfast",
+      60
+    ],
+    [
+      "Working on his gentrification research paper at the library",
+      240
+    ],
+    [
+      "Eating lunch at Hobbs Cafe",
+      60
+    ],
+    [
+      "Writing and researching his gentrification paper at the library",
+      240
+    ],
+    [
+      "Eating dinner at Hobbs Cafe",
+      60
+    ],
+    [
+      "Continuing his research paper at the library",
+      180
+    ],
+    [
+      "Relaxing and preparing for the next day",
+      120
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Oak Hill College:library:library table",
+  "act_start_time": "February 13, 2023, 17:59:00",
+  "act_duration": 35,
+  "act_description": "Continuing his research paper at the library (Refine the paper\u2019s argument)",
+  "act_pronunciatio": "\ud83d\udcdd\ud83d\udd0d",
+  "act_event": [
+    "Klaus Mueller",
+    "Klaus Mueller",
+    "is"
+  ],
+  "act_obj_description": "being used",
+  "act_obj_pronunciatio": "\ud83d\udee0\ufe0f",
+  "act_obj_event": [
+    "library table",
+    "library table",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Wolfgang Schulz": -460,
+    "Isabella Rodriguez": -232,
+    "Sam Moore": -1006,
+    "Mei Lin": -862,
+    "John Lin": -706,
+    "Eddy Lin": -286,
+    "Maria Lopez": -64,
+    "Ayesha Khan": 272
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

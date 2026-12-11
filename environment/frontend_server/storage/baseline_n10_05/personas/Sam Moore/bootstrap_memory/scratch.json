@@ -1,0 +1,348 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 12:26:30",
+  "curr_tile": [
+    73,
+    24
+  ],
+  "daily_plan_req": "Sam Moore likes to talk a walk around Johnson Park, and sit at Hobbs cafe reading.",
+  "name": "Sam Moore",
+  "first_name": "Sam",
+  "last_name": "Moore",
+  "age": 65,
+  "innate": "wise, resourceful, humorous",
+  "learned": "Sam Moore is a retired navy officer who loves to share stories from his time in the military. He is always full of interesting stories and advice.",
+  "currently": "Sam Moore lives with his wife of 40 years, Jennifer Moore, and spends his free time tending the park and is an avid reader.",
+  "lifestyle": "Sam Moore goes to bed around 9pm, awakes up around 5am, eats dinner around 5pm.",
+  "living_area": "the Ville:Moore family's house:main room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 79,
+  "importance_ele_n": 62,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 5:00 am",
+    "5:00 am\u20135:30 am: Wake up and get ready for the day",
+    "5:30 am\u20136:00 am: Enjoy breakfast and coffee with Jennifer",
+    "6:00 am\u20138:00 am: Read a book at home",
+    "8:00 am\u201310:00 am: Tend the park",
+    "10:00 am\u201311:00 am: Take a walk around Johnson Park",
+    "11:00 am\u201312:00 pm: Sit at Hobbs Cafe and read",
+    "12:00 pm\u20131:00 pm: Have lunch",
+    "1:00 pm\u20133:00 pm: Share navy stories and advice with a friend or neighbor",
+    "3:00 pm\u20134:30 pm: Relax and spend time with Jennifer",
+    "4:30 pm\u20135:00 pm: Help prepare dinner",
+    "5:00 pm\u20136:00 pm: Have dinner with Jennifer",
+    "6:00 pm\u20138:30 pm: Read or enjoy a quiet evening together",
+    "8:30 pm\u20139:00 pm: Get ready for bed",
+    "9:00 pm: Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "waking up and getting ready for the day",
+      60
+    ],
+    [
+      "reading a book at home",
+      120
+    ],
+    [
+      "Tending the park",
+      120
+    ],
+    [
+      "Walking around Johnson Park",
+      60
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (Choose a seat and get settled)",
+      5
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (Order a drink)",
+      5
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (Choose a book and find a place)",
+      5
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (on the way to Read)",
+      0
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another)",
+      21
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (on the way to Gather belongings and leave)",
+      0
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading (conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship.)",
+      16
+    ],
+    [
+      "Having lunch (Choose and order lunch)",
+      5
+    ],
+    [
+      "Having lunch (on the way to Eat lunch)",
+      0
+    ],
+    [
+      "Having lunch (conversing about Sam Moore and Mei Lin discussing how Hamlet\u2019s wit, grief, and trust in Horatio illuminate the importance of loyal companionship and dependable friendship during hardship, drawing on Sam\u2019s experiences at sea)",
+      22
+    ],
+    [
+      "Having lunch (Enjoy a cup of coffee and chat)",
+      10
+    ],
+    [
+      "Having lunch (on the way to Clear the table)",
+      0
+    ],
+    [
+      "Having lunch (conversing about Sam Moore and Wolfgang Schulz discussing Wolfgang and Maria\u2019s exam preparation in chemistry and physics, Hamlet and Horatio\u2019s loyalty, and how study partners and shipmates rely on one another)",
+      22
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Choose a comfortable place to sit and settle in)",
+      5
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Ask about their day and what they would like to hear)",
+      8
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Share a memorable story from navy service)",
+      30
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Describe the people, challenges, and lessons behind the story)",
+      20
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Share practical advice drawn from military experience)",
+      20
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Listen to their questions and swap related stories)",
+      20
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor (Wrap up with a final reflection and say goodbye)",
+      6
+    ],
+    [
+      "Relaxing and spending time with Jennifer",
+      103
+    ],
+    [
+      "Having dinner with Jennifer",
+      60
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer",
+      180
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "Sleeping",
+      120
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      19
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      18
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "waking up and getting ready for the day",
+      60
+    ],
+    [
+      "reading a book at home",
+      120
+    ],
+    [
+      "Tending the park",
+      120
+    ],
+    [
+      "Walking around Johnson Park",
+      60
+    ],
+    [
+      "Sitting at Hobbs Cafe and reading",
+      60
+    ],
+    [
+      "Having lunch",
+      60
+    ],
+    [
+      "Sharing navy stories and advice with a friend or neighbor",
+      120
+    ],
+    [
+      "Relaxing and spending time with Jennifer",
+      120
+    ],
+    [
+      "Having dinner with Jennifer",
+      60
+    ],
+    [
+      "Reading or enjoying a quiet evening with Jennifer",
+      180
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "Sleeping",
+      120
+    ]
+  ],
+  "act_address": "<persona> Wolfgang Schulz",
+  "act_start_time": "February 13, 2023, 12:20:10",
+  "act_duration": 22,
+  "act_description": "conversing about Sam Moore and Wolfgang Schulz discussing Wolfgang and Maria\u2019s exam preparation in chemistry and physics, Hamlet and Horatio\u2019s loyalty, and how study partners and shipmates rely on one another",
+  "act_pronunciatio": "\ud83d\udcac",
+  "act_event": [
+    "Sam Moore",
+    "chat with",
+    "Wolfgang Schulz"
+  ],
+  "act_obj_description": null,
+  "act_obj_pronunciatio": null,
+  "act_obj_event": [
+    null,
+    null,
+    null
+  ],
+  "chatting_with": "Wolfgang Schulz",
+  "chat": [
+    [
+      "Sam Moore",
+      "Morning, Wolfgang. Those look like serious study notes\u2014chemistry and physics keeping you busy? I won\u2019t interrupt your lunch, but I\u2019d be glad to hear how the exam prep is going."
+    ],
+    [
+      "Wolfgang Schulz",
+      "It\u2019s going well\u2014Maria and I have been comparing strategies for equilibrium and buffer problems, along with some physics. I\u2019m taking a quick lunch break now. What were you and Mei Lin discussing?"
+    ],
+    [
+      "Sam Moore",
+      "Mei and I were talking about Hamlet\u2014how his wit can mask his grief, and how much he relies on Horatio\u2019s loyalty when things get rough. It reminded me of the way shipmates learn to depend on one another at sea. Your equilibrium and buffer problems sound like a different kind of balancing act\u2014what strategy has been working best for you and Maria?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "We\u2019ve had the best luck writing the balanced equation first, setting up an ICE table, and checking the result against the equilibrium expression. For buffers, we track the acid and conjugate-base amounts before using Henderson\u2013Hasselbalch. I like that comparison to shipmates, too\u2014having someone dependable makes a tough stretch easier. What did you make of Horatio\u2019s loyalty?"
+    ],
+    [
+      "Sam Moore",
+      "I think Horatio\u2019s loyalty gives Hamlet something steady to hold on to, even though it can\u2019t take away his grief or uncertainty. At sea, a dependable shipmate doesn\u2019t solve every problem, but you know you\u2019re not facing it alone. Sounds like you and Maria have a bit of that partnership with your study sessions\u2014does comparing notes help you feel more confident for the exams?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Definitely. Comparing notes helps me catch gaps in my understanding, and explaining the steps to Maria makes me more confident. It\u2019s reassuring to have someone working through the hard parts with you. Do you think Hamlet ever fully appreciated how much Horatio\u2019s steady friendship meant to him?"
+    ],
+    [
+      "Sam Moore",
+      "I think he did, especially near the end, when he trusts Horatio to stay alive and tell his story. Hamlet can\u2019t undo what\u2019s happened, but he knows his friend will see him through those final moments. That sort of trust says a lot\u2014though, like a good sailor, Horatio doesn\u2019t need applause to prove he\u2019s dependable. It sounds as though you and Maria have found that same steady support in your studies."
+    ],
+    [
+      "Wolfgang Schulz",
+      "That\u2019s a thoughtful way to put it. Maria\u2019s support really does make the hard parts feel less solitary. I\u2019m curious\u2014did your own time at sea shape how you read Horatio\u2019s loyalty?"
+    ],
+    [
+      "Sam Moore",
+      "It did. At sea, you learn that loyalty isn\u2019t always grand gestures\u2014it\u2019s the shipmate who keeps watch, tells you the truth, and stays steady when the weather turns. That made Horatio\u2019s quiet reliability feel very familiar to me. Have you and Maria found that explaining a tough problem to each other helps more than studying it alone?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Absolutely. Explaining a difficult problem to each other makes us slow down and check our reasoning, and we often catch things we\u2019d miss studying alone. It sounds a lot like keeping watch for a shipmate. What kind of moments at sea taught you most about relying on one another?"
+    ],
+    [
+      "Sam Moore",
+      "Often it was the ordinary watches that taught me most. On a long, rough night, you learned to trust the person beside you to stay alert, speak up if something was wrong, and give you a hand when you were worn out. No grand speech required\u2014just doing your share, even when the coffee had gone cold. I imagine that\u2019s a little like checking one another\u2019s reasoning before an exam. What\u2019s the trickiest problem you and Maria have helped each other untangle?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "The trickiest was a buffer problem where we had to account for added acid before using Henderson\u2013Hasselbalch. Maria caught that I\u2019d forgotten to update the amounts first. It\u2019s just like your watchmate spotting something you might miss when you\u2019re tired. Did you ever have a moment at sea when a shipmate caught a problem in time?"
+    ],
+    [
+      "Sam Moore",
+      "I do remember a night watch when a shipmate noticed a reading that didn\u2019t look right and spoke up before it became a bigger concern. We checked it together and got it sorted\u2014no heroics, just someone paying attention and trusting the other to listen. That\u2019s the value of a good watchmate, and it sounds as though Maria was keeping a fine watch over your buffer calculation. Did you two get the problem straightened out after updating the amounts?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Yes, once we updated the acid and conjugate-base amounts, the calculation came out right. I\u2019m glad Maria caught it before I carried the mistake through. Did that night watch change how you and your shipmates handled later watches?"
+    ],
+    [
+      "Sam Moore",
+      "It did. We got more careful about calling out anything unusual and checking one another\u2019s readings\u2014no one took a second look as an insult. A calm word early can save a great deal of trouble later. Sounds like you and Maria have the same good habit with your calculations. What are you tackling next in your review?"
+    ],
+    [
+      "Wolfgang Schulz",
+      "Next I\u2019m reviewing equilibrium problems with ICE tables, then I\u2019ll switch to inclined planes with friction. I\u2019ll keep Maria\u2019s habit in mind and check each step rather than rushing past anything. What did you usually do on watch to make sure everyone stayed alert?"
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Ayesha Khan": 478,
+    "Isabella Rodriguez": 574,
+    "Mei Lin": 724,
+    "Wolfgang Schulz": 800
+  },
+  "chatting_end_time": "February 13, 2023, 12:42:00",
+  "act_path_set": true,
+  "planned_path": []
+}

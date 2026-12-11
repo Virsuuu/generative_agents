@@ -1,0 +1,523 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:00:00",
+  "curr_tile": [
+    93,
+    74
+  ],
+  "daily_plan_req": "Eddy Lin goes to Oak Hill College to take classes starting 10am. In the afternoon, he likes to go to Hobbs Cafe to eat and study.",
+  "name": "Eddy Lin",
+  "first_name": "Eddy",
+  "last_name": "Lin",
+  "age": 19,
+  "innate": "curious, analytical, musical",
+  "learned": "Eddy Lin is a student at Oak Hill College studying music theory and composition. He loves to explore different musical styles and is always looking for ways to expand his knowledge.",
+  "currently": "Eddy Lin is working on a composition project for his college class. He is also taking classes to learn more about music theory.",
+  "lifestyle": "Eddy Lin goes to bed around 11pm, awakes up around 7amam, eats dinner around 5pm.",
+  "living_area": "the Ville:Lin family's house:Eddy Lin's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 246,
+  "importance_ele_n": 4,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00 am",
+    "7:00 am\u20137:30 am: Wake up and get ready for the day",
+    "7:30 am\u20138:00 am: Eat breakfast",
+    "8:00 am\u20139:00 am: Work on his composition project",
+    "9:00 am\u20139:30 am: Review music theory notes and prepare for class",
+    "9:30 am\u201310:00 am: Travel to Oak Hill College",
+    "10:00 am\u201312:00 pm: Attend classes at Oak Hill College",
+    "12:00 pm\u20131:00 pm: Have lunch",
+    "1:00 pm\u20132:30 pm: Continue classes at Oak Hill College",
+    "2:30 pm\u20133:00 pm: Travel to Hobbs Cafe",
+    "3:00 pm\u20134:30 pm: Eat and study at Hobbs Cafe",
+    "4:30 pm\u20135:00 pm: Travel home",
+    "5:00 pm\u20135:45 pm: Eat dinner",
+    "5:45 pm\u20137:30 pm: Work on his composition project",
+    "7:30 pm\u20138:30 pm: Explore a different musical style and listen analytically",
+    "8:30 pm\u20139:30 pm: Study music theory",
+    "9:30 pm\u201310:30 pm: Relax and enjoy music",
+    "10:30 pm\u201311:00 pm: Get ready for bed",
+    "11:00 pm\u20137:00 am: Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "Reviewing music theory notes and preparing for class",
+      60
+    ],
+    [
+      "Attending classes at Oak Hill College (Travel to Oak Hill College)",
+      20
+    ],
+    [
+      "Attending classes at Oak Hill College (Attend music theory class)",
+      50
+    ],
+    [
+      "Attending classes at Oak Hill College (Take a short break)",
+      10
+    ],
+    [
+      "Attending classes at Oak Hill College (Attend composition class)",
+      40
+    ],
+    [
+      "Having lunch",
+      60
+    ],
+    [
+      "Continuing classes at Oak Hill College",
+      120
+    ],
+    [
+      "Eating and studying at Hobbs Cafe",
+      120
+    ],
+    [
+      "Eating dinner",
+      60
+    ],
+    [
+      "Working on his composition project",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "exploring a different musical style and listening analytically",
+      60
+    ],
+    [
+      "studying music theory",
+      60
+    ],
+    [
+      "relaxing and enjoying music",
+      60
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "Reviewing music theory notes and preparing for class",
+      60
+    ],
+    [
+      "Attending classes at Oak Hill College",
+      120
+    ],
+    [
+      "Having lunch",
+      60
+    ],
+    [
+      "Continuing classes at Oak Hill College",
+      120
+    ],
+    [
+      "Eating and studying at Hobbs Cafe",
+      120
+    ],
+    [
+      "Eating dinner",
+      60
+    ],
+    [
+      "Working on his composition project",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "exploring a different musical style and listening analytically",
+      60
+    ],
+    [
+      "studying music theory",
+      60
+    ],
+    [
+      "relaxing and enjoying music",
+      60
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Oak Hill College:classroom:classroom student seating",
+  "act_start_time": "February 13, 2023, 10:00:00",
+  "act_duration": 20,
+  "act_description": "Attending classes at Oak Hill College (Travel to Oak Hill College)",
+  "act_pronunciatio": "\ud83e\uddf3\ud83c\udfeb",
+  "act_event": [
+    "Eddy Lin",
+    "Eddy Lin",
+    "is"
+  ],
+  "act_obj_description": "in use",
+  "act_obj_pronunciatio": "\ud83d\udfe2",
+  "act_obj_event": [
+    "classroom student seating",
+    "classroom student seating",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {},
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      94,
+      73
+    ],
+    [
+      95,
+      73
+    ],
+    [
+      95,
+      72
+    ],
+    [
+      95,
+      71
+    ],
+    [
+      95,
+      70
+    ],
+    [
+      94,
+      70
+    ],
+    [
+      93,
+      70
+    ],
+    [
+      92,
+      70
+    ],
+    [
+      92,
+      69
+    ],
+    [
+      92,
+      68
+    ],
+    [
+      92,
+      67
+    ],
+    [
+      92,
+      66
+    ],
+    [
+      92,
+      65
+    ],
+    [
+      92,
+      64
+    ],
+    [
+      92,
+      63
+    ],
+    [
+      92,
+      62
+    ],
+    [
+      92,
+      61
+    ],
+    [
+      92,
+      60
+    ],
+    [
+      92,
+      59
+    ],
+    [
+      92,
+      58
+    ],
+    [
+      92,
+      57
+    ],
+    [
+      92,
+      56
+    ],
+    [
+      93,
+      56
+    ],
+    [
+      94,
+      56
+    ],
+    [
+      95,
+      56
+    ],
+    [
+      95,
+      55
+    ],
+    [
+      96,
+      55
+    ],
+    [
+      97,
+      55
+    ],
+    [
+      98,
+      55
+    ],
+    [
+      98,
+      54
+    ],
+    [
+      98,
+      53
+    ],
+    [
+      98,
+      52
+    ],
+    [
+      98,
+      51
+    ],
+    [
+      98,
+      50
+    ],
+    [
+      98,
+      49
+    ],
+    [
+      98,
+      48
+    ],
+    [
+      98,
+      47
+    ],
+    [
+      98,
+      46
+    ],
+    [
+      98,
+      45
+    ],
+    [
+      98,
+      44
+    ],
+    [
+      98,
+      43
+    ],
+    [
+      98,
+      42
+    ],
+    [
+      98,
+      41
+    ],
+    [
+      98,
+      40
+    ],
+    [
+      98,
+      39
+    ],
+    [
+      98,
+      38
+    ],
+    [
+      98,
+      37
+    ],
+    [
+      98,
+      36
+    ],
+    [
+      98,
+      35
+    ],
+    [
+      98,
+      34
+    ],
+    [
+      98,
+      33
+    ],
+    [
+      98,
+      32
+    ],
+    [
+      99,
+      32
+    ],
+    [
+      100,
+      32
+    ],
+    [
+      101,
+      32
+    ],
+    [
+      102,
+      32
+    ],
+    [
+      103,
+      32
+    ],
+    [
+      104,
+      32
+    ],
+    [
+      105,
+      32
+    ],
+    [
+      106,
+      32
+    ],
+    [
+      107,
+      32
+    ],
+    [
+      108,
+      32
+    ],
+    [
+      109,
+      32
+    ],
+    [
+      109,
+      31
+    ],
+    [
+      109,
+      30
+    ],
+    [
+      110,
+      30
+    ],
+    [
+      111,
+      30
+    ],
+    [
+      112,
+      30
+    ],
+    [
+      113,
+      30
+    ],
+    [
+      113,
+      29
+    ],
+    [
+      113,
+      28
+    ],
+    [
+      113,
+      27
+    ],
+    [
+      113,
+      26
+    ],
+    [
+      114,
+      26
+    ],
+    [
+      115,
+      26
+    ],
+    [
+      115,
+      25
+    ]
+  ]
+}

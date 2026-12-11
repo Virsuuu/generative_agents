@@ -1,0 +1,163 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\u2615\ud83e\udd50",
+      "description": "Serving customers and welcoming them at Hobbs Cafe (conversing about Ayesha Khan taking a study break and asking Isabella Rodriguez for a latte and a croissant) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\ud83c\udf05\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        114,
+        51
+      ],
+      "pronunciatio": "\u2615",
+      "description": "Taking a short break @ the Ville:Dorm for Oak Hill College:common room:common room sofa",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        109,
+        30
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83d\udd0d",
+      "description": "Eating lunch (Find a place to eat) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Tom Moreno chatting about her study of Shakespeare\u2019s language in Hamlet and his busy day at The Willow Market. @ <persona> Tom Moreno",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Tom! Nice to see you here. I\u2019m taking a quick break from studying Shakespeare\u2014what are you working on today?"
+        ],
+        [
+          "Tom Moreno",
+          "Hey, Ayesha! I\u2019m taking a quick break from a busy day at the market. Shakespeare, huh? What are you studying?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m researching how Shakespeare uses language in his plays\u2014things like wordplay, imagery, and how the characters\u2019 speech reveals who they are. What\u2019s keeping you busy at the market today?"
+        ],
+        [
+          "Tom Moreno",
+          "The usual rush at The Willow Market\u2014keeping the counter moving and making sure everyone gets their orders. A strong coffee\u2019s helping me recharge. That\u2019s fascinating about Shakespeare; which play are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at a few plays, but Hamlet has been especially interesting for its wordplay and imagery. I\u2019m also comparing how different characters speak. Do you get many chances to take a break during the rush at the market?"
+        ],
+        [
+          "Tom Moreno",
+          "Not often\u2014I managed to slip away for a quick coffee, but I\u2019ll be heading back to the market soon. Hamlet sounds like a good one for studying wordplay. Which character\u2019s way of speaking has stood out to you most?"
+        ],
+        [
+          "Ayesha Khan",
+          "Hamlet\u2019s speech stands out to me\u2014his wordplay often lets him hide what he\u2019s really thinking, while his soliloquies reveal much more. I\u2019m also comparing him with Ophelia, whose way of speaking changes so dramatically. Hope you enjoy the coffee before heading back to the market!"
+        ],
+        [
+          "Tom Moreno",
+          "That\u2019s a sharp observation\u2014Hamlet\u2019s hiding behind wordplay while Ophelia\u2019s voice changes sounds fascinating. I\u2019d better get back to the market before the rush picks up again. Good luck with your studying, Ayesha!"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        23
+      ],
+      "pronunciatio": "\ud83e\udde0\ud83c\udf93",
+      "description": "teaching philosophy at Oak Hill College (Lecture on key philosophical ideas) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        35,
+        36
+      ],
+      "pronunciatio": "\ud83e\ude91\ud83e\uddd8",
+      "description": "Sitting at Hobbs Cafe and reading (Choose a seat and get settled) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        21
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83d\udcdd",
+      "description": "Attending classes and studying between sessions (Attend scheduled class and take notes) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a",
+      "description": "Opening the pharmacy counter and helping customers (Assist customers with refills and pharmacy services) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Tom Moreno chatting about her study of Shakespeare\u2019s language in Hamlet and his busy day at The Willow Market. @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Tom! Nice to see you here. I\u2019m taking a quick break from studying Shakespeare\u2014what are you working on today?"
+        ],
+        [
+          "Tom Moreno",
+          "Hey, Ayesha! I\u2019m taking a quick break from a busy day at the market. Shakespeare, huh? What are you studying?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m researching how Shakespeare uses language in his plays\u2014things like wordplay, imagery, and how the characters\u2019 speech reveals who they are. What\u2019s keeping you busy at the market today?"
+        ],
+        [
+          "Tom Moreno",
+          "The usual rush at The Willow Market\u2014keeping the counter moving and making sure everyone gets their orders. A strong coffee\u2019s helping me recharge. That\u2019s fascinating about Shakespeare; which play are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at a few plays, but Hamlet has been especially interesting for its wordplay and imagery. I\u2019m also comparing how different characters speak. Do you get many chances to take a break during the rush at the market?"
+        ],
+        [
+          "Tom Moreno",
+          "Not often\u2014I managed to slip away for a quick coffee, but I\u2019ll be heading back to the market soon. Hamlet sounds like a good one for studying wordplay. Which character\u2019s way of speaking has stood out to you most?"
+        ],
+        [
+          "Ayesha Khan",
+          "Hamlet\u2019s speech stands out to me\u2014his wordplay often lets him hide what he\u2019s really thinking, while his soliloquies reveal much more. I\u2019m also comparing him with Ophelia, whose way of speaking changes so dramatically. Hope you enjoy the coffee before heading back to the market!"
+        ],
+        [
+          "Tom Moreno",
+          "That\u2019s a sharp observation\u2014Hamlet\u2019s hiding behind wordplay while Ophelia\u2019s voice changes sounds fascinating. I\u2019d better get back to the market before the rush picks up again. Good luck with your studying, Ayesha!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:03:00"
+  }
+}

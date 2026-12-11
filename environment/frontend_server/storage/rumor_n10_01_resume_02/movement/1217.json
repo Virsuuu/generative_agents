@@ -1,0 +1,487 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciatio": "\ud83d\ude4f\ud83d\ude0a",
+      "description": "Serving customers and making them feel welcome at the counter (Thank customers and keep the counter welcoming) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        27
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Ayesha Khan comparing how audience, setting, and performance shape interpretations of Hamlet\u2019s language while discussing momentum conservation, system boundaries, and the limits of collision models @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey, Ayesha! I noticed you\u2019re studying Shakespeare. Which play are you reading, and what language has stood out to you?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m reading Hamlet right now, especially how its wordplay changes depending on who\u2019s listening and where the scene takes place. I\u2019m comparing it with Mercutio\u2019s pun in Romeo and Juliet, too. What physics topic are you studying?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m working through physics problems on conservation laws. I\u2019m trying to get better at defining the system and checking what\u2019s conserved before choosing an approach. It\u2019s interesting how context changes the meaning of language in Hamlet\u2014does that affect how you interpret Mercutio\u2019s pun, too?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014Mercutio\u2019s pun feels different because it\u2019s delivered publicly as he\u2019s dying: \u201cAsk for me tomorrow, and you shall find me a grave man.\u201d The audience can hear both \u201cserious\u201d and \u201cdead,\u201d so the joke lands alongside the tragedy, while Hamlet\u2019s wordplay often depends more on who\u2019s listening and what they know. Your point about defining the system before deciding what\u2019s conserved makes me think about how we need to identify the audience and setting before interpreting a line. What conservation law are you working with right now?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m working on momentum conservation in a collision problem. I\u2019m defining the system and the time interval first, then checking whether external forces or impulses are negligible before deciding what\u2019s conserved. I like your comparison\u2014the audience and setting really do change how we interpret a line. What part of Hamlet are you looking at now?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at Hamlet\u2019s first exchange with Claudius, especially \u201ca little more than kin, and less than kind.\u201d In the court setting, Hamlet can voice resentment through a line that sounds like a polished reply but carries a sharper meaning for the audience. I\u2019m comparing that with his more private reflections, where the audience gets a different kind of access to his thoughts. For your collision problem, what objects are you treating as the system?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m treating both objects in the collision as the system, over the short interval from just before impact to just after. If the external impulse is negligible, their total momentum is conserved. Your comparison between Hamlet\u2019s public reply and private reflections is interesting\u2014what passage are you using for his private thoughts?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m using Hamlet\u2019s first soliloquy\u2014\u201cO, that this too too solid flesh would melt.\u201d Unlike his guarded reply to Claudius, it gives the theater audience direct access to his despair, though he\u2019s still speaking aloud onstage rather than thinking silently. That contrast helps me ask how the listener and setting shape what a line can mean. In your collision problem, how do you check whether the external impulse is actually negligible?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d identify the external forces on the two-object system and estimate their impulse over the brief impact interval. If that impulse is tiny compared with the objects\u2019 momentum change\u2014or the internal collision impulse\u2014I can treat total momentum as conserved. For example, friction or a support force is often negligible during a very short collision. Your soliloquy sounds like a striking contrast to Hamlet\u2019s courtly wordplay; what does that passage help you notice about the audience\u2019s role?"
+        ],
+        [
+          "Ayesha Khan",
+          "It shows that the audience\u2019s access depends on the scene: in the soliloquy, we hear Hamlet\u2019s despair without the court hearing it, while his reply to Claudius has to work on two levels in public. I should be careful to call it privileged access rather than a silent thought, since he is still speaking aloud. In your collision problem, how would you decide whether an external impulse is small enough to ignore?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d estimate the net external force on the two-object system during the impact and multiply it by the collision time to get the external impulse. If its magnitude is much smaller than the objects\u2019 momentum changes\u2014or the internal collision impulse, and small enough for the accuracy I need\u2014I\u2019d neglect it. If not, I\u2019d account for it. Your point about privileged access is helpful; does that distinction change how you read Hamlet\u2019s soliloquy?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014it makes me read the soliloquy as privileged access rather than a transparent record of Hamlet\u2019s private thoughts. He speaks aloud onstage, so the audience hears his despair, but the theatrical setting still shapes how we interpret it. That contrasts with the court exchange, where his wordplay has to function in front of Claudius. Does defining the system also affect how you interpret the collision results?"
+        ],
+        [
+          "Maria Lopez",
+          "Definitely. Defining both colliding objects as the system means the collision forces are internal and cancel in the total momentum balance; if the external impulse is negligible, the system\u2019s total momentum stays constant. If I chose just one object, the force from the other would be external, so I\u2019d need to account for its impulse. The system boundary changes what I can conclude from the results. Does your distinction between public and private scenes change what you look for in Hamlet\u2019s language?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes. I look for shifts in how direct Hamlet is, who can hear him, and whether a line carries a second meaning for the audience. The \u201cWhat a piece of work is a man\u201d speech is an interesting middle case: he addresses Rosencrantz and Guildenstern, but the speech turns toward a more personal reflection, so I\u2019m asking whether he\u2019s also performing for them. It\u2019s a bit like how your system boundary affects what counts as internal or external\u2014here, the audience boundary affects what a line can communicate. In that speech, do you think Hamlet is being candid with them, or putting on a show?"
+        ],
+        [
+          "Maria Lopez",
+          "I think it\u2019s both: Hamlet may genuinely feel the despair he describes, but speaking to Rosencrantz and Guildenstern gives him a chance to shape how they see him\u2014or test what they\u2019ll report back. The shift from addressing them to reflecting on humanity makes the speech feel personal, while the audience can still wonder how much is performance. What clues in the scene help you decide?"
+        ],
+        [
+          "Ayesha Khan",
+          "The scene\u2019s context makes me hesitate to call it wholly candid: Rosencrantz and Guildenstern have been sent by the king and queen, and Hamlet eventually presses them until they admit it. His \u201cWhat a piece of work is a man\u201d reflection may express real despair, but its turn toward \u201cMan delights not me\u201d also lets him show them\u2014and perhaps test them\u2014what he wants them to see. I\u2019ll treat that tension as evidence rather than claim to know his private intent. In your collision problem, do you also have to be cautious about what your model lets you conclude?"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Klaus Mueller discussing how practical wisdom requires interpreting evidence in context, as Klaus researches redevelopment\u2019s effects on longtime residents using rent and displacement data alongside residents\u2019 accounts while protecting their privacy and inviting them to explain their experiences. @ <persona> Mei Lin",
+      "chat": [
+        [
+          "Mei Lin",
+          "Hi, Klaus! How\u2019s your research on redevelopment and its effects on longtime residents coming along? Are you getting a chance to review your notes over coffee?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi, Mei! It\u2019s coming along\u2014I\u2019m reviewing the rent and displacement data alongside residents\u2019 accounts so I can represent their experiences fairly. A coffee break is a nice change of pace. How\u2019s your philosophy class preparation going?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks. I\u2019ve been preparing a lesson on practical wisdom and how context shapes our choices. I like that you\u2019re bringing residents\u2019 accounts together with the data\u2014how are you making sure the accounts are represented in the context they were shared?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m keeping the circumstances around each account attached to it\u2014when and where it was shared, what redevelopment changes the person experienced, and what they wanted me to understand. I\u2019m also being careful about consent and checking that I haven\u2019t taken their words out of context. Your lesson on practical wisdom sounds relevant; context really can change how we interpret people\u2019s choices."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a thoughtful approach. Practical wisdom often means weighing evidence while staying attentive to the people and circumstances behind it. How do you decide which details are essential to include without compromising anyone\u2019s privacy?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll include only details that help explain the person\u2019s experience\u2014such as the kind of redevelopment change they faced\u2014while removing names and other identifying information. I\u2019ll also check consent and, where a detail could make someone recognizable, either leave it out or describe it more generally. It\u2019s a balance between preserving context and protecting the people who shared their stories."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a careful balance\u2014keeping enough context to do justice to someone\u2019s experience while protecting their privacy. When you\u2019re unsure whether a detail could identify someone, do you have a way to check your judgment with them?"
+        ],
+        [
+          "Klaus Mueller",
+          "If it\u2019s safe and appropriate, I\u2019ll explain the detail to the person and ask whether they\u2019re comfortable with it being included. If I can\u2019t check with them, I\u2019ll leave it out or make it more general rather than risk identifying them. I want to protect their privacy without losing the meaning of what they shared."
+        ],
+        [
+          "Mei Lin",
+          "That seems like a sensible safeguard\u2014when you can\u2019t confirm, choosing privacy over a potentially identifying detail respects the trust behind the account. Do you find that this approach ever changes how you interpret the broader rent and displacement data?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, sometimes. The accounts remind me that an overall rent increase can hide very different experiences\u2014some longtime residents may stay, while others face sudden displacement or lose access to familiar places. They help me interpret the numbers without treating them as the whole story, though I\u2019m careful not to generalize from one person\u2019s experience. Does that balance between evidence and individual circumstances come up in your lesson?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, that balance comes up in my lesson too. A general principle can guide us, but practical wisdom means noticing the particular circumstances and not assuming one case represents everyone. Your approach seems like a good example of that. Have the residents\u2019 accounts changed which questions you\u2019re asking of the data?"
+        ],
+        [
+          "Klaus Mueller",
+          "They have. The accounts have made me look more closely at whether rent increases coincide with evictions or other signs of displacement, and at who is able to remain as a neighborhood changes. I\u2019m trying to distinguish those broader patterns from individual experiences, since the data can\u2019t explain every person\u2019s circumstances. What example are you using in your lesson to show how context changes a judgment?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m using a classroom example: if a student stays quiet during a discussion, it would be hasty to assume they\u2019re disengaged. They might be unsure, need more time, or feel their perspective isn\u2019t welcome. Practical wisdom means looking at the circumstances and asking rather than jumping to a conclusion\u2014much like your care in interpreting the data alongside residents\u2019 accounts. Does that connect with how you\u2019re thinking about the patterns in your research?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, that connects well. Just as a quiet student\u2019s behavior can have several explanations, a rise in neighborhood rents doesn\u2019t tell me by itself who was displaced or why. I need to look at the circumstances behind the numbers and avoid treating one account as representative of everyone. How do you encourage students to ask about those circumstances without making assumptions?"
+        ],
+        [
+          "Mei Lin",
+          "I encourage them to separate what they\u2019ve observed from what they\u2019re assuming, then ask open, respectful questions\u2014like, \u201cWould you like to share what\u2019s on your mind?\u201d\u2014while making it clear there\u2019s no pressure to answer. That gives people room to explain their own circumstances. In your research, how do you invite residents to clarify their experiences without steering their answers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I try to use open-ended questions, such as, \u201cWould you be comfortable telling me more about what changed for you?\u201d I make clear they can skip anything, avoid suggesting an explanation, and check that I\u2019ve understood their account accurately. That way, they can frame their experience in their own words. Your classroom example seems to make that same point about giving people room to explain\u2014do you also invite students to correct your understanding?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        111,
+        20
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83c\udfa8",
+      "description": "Continuing classes at Oak Hill College (Take notes on composition techniques) @ the Ville:Oak Hill College:classroom:blackboard",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Ayesha Khan comparing how audience, setting, and performance shape interpretations of Hamlet\u2019s language while discussing momentum conservation, system boundaries, and the limits of collision models @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey, Ayesha! I noticed you\u2019re studying Shakespeare. Which play are you reading, and what language has stood out to you?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m reading Hamlet right now, especially how its wordplay changes depending on who\u2019s listening and where the scene takes place. I\u2019m comparing it with Mercutio\u2019s pun in Romeo and Juliet, too. What physics topic are you studying?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m working through physics problems on conservation laws. I\u2019m trying to get better at defining the system and checking what\u2019s conserved before choosing an approach. It\u2019s interesting how context changes the meaning of language in Hamlet\u2014does that affect how you interpret Mercutio\u2019s pun, too?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014Mercutio\u2019s pun feels different because it\u2019s delivered publicly as he\u2019s dying: \u201cAsk for me tomorrow, and you shall find me a grave man.\u201d The audience can hear both \u201cserious\u201d and \u201cdead,\u201d so the joke lands alongside the tragedy, while Hamlet\u2019s wordplay often depends more on who\u2019s listening and what they know. Your point about defining the system before deciding what\u2019s conserved makes me think about how we need to identify the audience and setting before interpreting a line. What conservation law are you working with right now?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m working on momentum conservation in a collision problem. I\u2019m defining the system and the time interval first, then checking whether external forces or impulses are negligible before deciding what\u2019s conserved. I like your comparison\u2014the audience and setting really do change how we interpret a line. What part of Hamlet are you looking at now?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at Hamlet\u2019s first exchange with Claudius, especially \u201ca little more than kin, and less than kind.\u201d In the court setting, Hamlet can voice resentment through a line that sounds like a polished reply but carries a sharper meaning for the audience. I\u2019m comparing that with his more private reflections, where the audience gets a different kind of access to his thoughts. For your collision problem, what objects are you treating as the system?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m treating both objects in the collision as the system, over the short interval from just before impact to just after. If the external impulse is negligible, their total momentum is conserved. Your comparison between Hamlet\u2019s public reply and private reflections is interesting\u2014what passage are you using for his private thoughts?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m using Hamlet\u2019s first soliloquy\u2014\u201cO, that this too too solid flesh would melt.\u201d Unlike his guarded reply to Claudius, it gives the theater audience direct access to his despair, though he\u2019s still speaking aloud onstage rather than thinking silently. That contrast helps me ask how the listener and setting shape what a line can mean. In your collision problem, how do you check whether the external impulse is actually negligible?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d identify the external forces on the two-object system and estimate their impulse over the brief impact interval. If that impulse is tiny compared with the objects\u2019 momentum change\u2014or the internal collision impulse\u2014I can treat total momentum as conserved. For example, friction or a support force is often negligible during a very short collision. Your soliloquy sounds like a striking contrast to Hamlet\u2019s courtly wordplay; what does that passage help you notice about the audience\u2019s role?"
+        ],
+        [
+          "Ayesha Khan",
+          "It shows that the audience\u2019s access depends on the scene: in the soliloquy, we hear Hamlet\u2019s despair without the court hearing it, while his reply to Claudius has to work on two levels in public. I should be careful to call it privileged access rather than a silent thought, since he is still speaking aloud. In your collision problem, how would you decide whether an external impulse is small enough to ignore?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d estimate the net external force on the two-object system during the impact and multiply it by the collision time to get the external impulse. If its magnitude is much smaller than the objects\u2019 momentum changes\u2014or the internal collision impulse, and small enough for the accuracy I need\u2014I\u2019d neglect it. If not, I\u2019d account for it. Your point about privileged access is helpful; does that distinction change how you read Hamlet\u2019s soliloquy?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014it makes me read the soliloquy as privileged access rather than a transparent record of Hamlet\u2019s private thoughts. He speaks aloud onstage, so the audience hears his despair, but the theatrical setting still shapes how we interpret it. That contrasts with the court exchange, where his wordplay has to function in front of Claudius. Does defining the system also affect how you interpret the collision results?"
+        ],
+        [
+          "Maria Lopez",
+          "Definitely. Defining both colliding objects as the system means the collision forces are internal and cancel in the total momentum balance; if the external impulse is negligible, the system\u2019s total momentum stays constant. If I chose just one object, the force from the other would be external, so I\u2019d need to account for its impulse. The system boundary changes what I can conclude from the results. Does your distinction between public and private scenes change what you look for in Hamlet\u2019s language?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes. I look for shifts in how direct Hamlet is, who can hear him, and whether a line carries a second meaning for the audience. The \u201cWhat a piece of work is a man\u201d speech is an interesting middle case: he addresses Rosencrantz and Guildenstern, but the speech turns toward a more personal reflection, so I\u2019m asking whether he\u2019s also performing for them. It\u2019s a bit like how your system boundary affects what counts as internal or external\u2014here, the audience boundary affects what a line can communicate. In that speech, do you think Hamlet is being candid with them, or putting on a show?"
+        ],
+        [
+          "Maria Lopez",
+          "I think it\u2019s both: Hamlet may genuinely feel the despair he describes, but speaking to Rosencrantz and Guildenstern gives him a chance to shape how they see him\u2014or test what they\u2019ll report back. The shift from addressing them to reflecting on humanity makes the speech feel personal, while the audience can still wonder how much is performance. What clues in the scene help you decide?"
+        ],
+        [
+          "Ayesha Khan",
+          "The scene\u2019s context makes me hesitate to call it wholly candid: Rosencrantz and Guildenstern have been sent by the king and queen, and Hamlet eventually presses them until they admit it. His \u201cWhat a piece of work is a man\u201d reflection may express real despair, but its turn toward \u201cMan delights not me\u201d also lets him show them\u2014and perhaps test them\u2014what he wants them to see. I\u2019ll treat that tension as evidence rather than claim to know his private intent. In your collision problem, do you also have to be cautious about what your model lets you conclude?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Klaus Mueller discussing how practical wisdom requires interpreting evidence in context, as Klaus researches redevelopment\u2019s effects on longtime residents using rent and displacement data alongside residents\u2019 accounts while protecting their privacy and inviting them to explain their experiences. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Mei Lin",
+          "Hi, Klaus! How\u2019s your research on redevelopment and its effects on longtime residents coming along? Are you getting a chance to review your notes over coffee?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi, Mei! It\u2019s coming along\u2014I\u2019m reviewing the rent and displacement data alongside residents\u2019 accounts so I can represent their experiences fairly. A coffee break is a nice change of pace. How\u2019s your philosophy class preparation going?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks. I\u2019ve been preparing a lesson on practical wisdom and how context shapes our choices. I like that you\u2019re bringing residents\u2019 accounts together with the data\u2014how are you making sure the accounts are represented in the context they were shared?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m keeping the circumstances around each account attached to it\u2014when and where it was shared, what redevelopment changes the person experienced, and what they wanted me to understand. I\u2019m also being careful about consent and checking that I haven\u2019t taken their words out of context. Your lesson on practical wisdom sounds relevant; context really can change how we interpret people\u2019s choices."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a thoughtful approach. Practical wisdom often means weighing evidence while staying attentive to the people and circumstances behind it. How do you decide which details are essential to include without compromising anyone\u2019s privacy?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll include only details that help explain the person\u2019s experience\u2014such as the kind of redevelopment change they faced\u2014while removing names and other identifying information. I\u2019ll also check consent and, where a detail could make someone recognizable, either leave it out or describe it more generally. It\u2019s a balance between preserving context and protecting the people who shared their stories."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a careful balance\u2014keeping enough context to do justice to someone\u2019s experience while protecting their privacy. When you\u2019re unsure whether a detail could identify someone, do you have a way to check your judgment with them?"
+        ],
+        [
+          "Klaus Mueller",
+          "If it\u2019s safe and appropriate, I\u2019ll explain the detail to the person and ask whether they\u2019re comfortable with it being included. If I can\u2019t check with them, I\u2019ll leave it out or make it more general rather than risk identifying them. I want to protect their privacy without losing the meaning of what they shared."
+        ],
+        [
+          "Mei Lin",
+          "That seems like a sensible safeguard\u2014when you can\u2019t confirm, choosing privacy over a potentially identifying detail respects the trust behind the account. Do you find that this approach ever changes how you interpret the broader rent and displacement data?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, sometimes. The accounts remind me that an overall rent increase can hide very different experiences\u2014some longtime residents may stay, while others face sudden displacement or lose access to familiar places. They help me interpret the numbers without treating them as the whole story, though I\u2019m careful not to generalize from one person\u2019s experience. Does that balance between evidence and individual circumstances come up in your lesson?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, that balance comes up in my lesson too. A general principle can guide us, but practical wisdom means noticing the particular circumstances and not assuming one case represents everyone. Your approach seems like a good example of that. Have the residents\u2019 accounts changed which questions you\u2019re asking of the data?"
+        ],
+        [
+          "Klaus Mueller",
+          "They have. The accounts have made me look more closely at whether rent increases coincide with evictions or other signs of displacement, and at who is able to remain as a neighborhood changes. I\u2019m trying to distinguish those broader patterns from individual experiences, since the data can\u2019t explain every person\u2019s circumstances. What example are you using in your lesson to show how context changes a judgment?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m using a classroom example: if a student stays quiet during a discussion, it would be hasty to assume they\u2019re disengaged. They might be unsure, need more time, or feel their perspective isn\u2019t welcome. Practical wisdom means looking at the circumstances and asking rather than jumping to a conclusion\u2014much like your care in interpreting the data alongside residents\u2019 accounts. Does that connect with how you\u2019re thinking about the patterns in your research?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, that connects well. Just as a quiet student\u2019s behavior can have several explanations, a rise in neighborhood rents doesn\u2019t tell me by itself who was displaced or why. I need to look at the circumstances behind the numbers and avoid treating one account as representative of everyone. How do you encourage students to ask about those circumstances without making assumptions?"
+        ],
+        [
+          "Mei Lin",
+          "I encourage them to separate what they\u2019ve observed from what they\u2019re assuming, then ask open, respectful questions\u2014like, \u201cWould you like to share what\u2019s on your mind?\u201d\u2014while making it clear there\u2019s no pressure to answer. That gives people room to explain their own circumstances. In your research, how do you invite residents to clarify their experiences without steering their answers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I try to use open-ended questions, such as, \u201cWould you be comfortable telling me more about what changed for you?\u201d I make clear they can skip anything, avoid suggesting an explanation, and check that I\u2019ve understood their account accurately. That way, they can frame their experience in their own words. Your classroom example seems to make that same point about giving people room to explain\u2014do you also invite students to correct your understanding?"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Wolfgang Schulz sharing lunch and discussing Atlantic convoy communication habits alongside Wolfgang\u2019s chemistry practice on SN2 and E2 reactions @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Sam Moore",
+          "Afternoon, Wolfgang. Mind if I join you for a moment while you eat? How\u2019s your lunch?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Of course, Sam\u2014join me. Lunch is good, thanks. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "A bit of naval history\u2014old habits die hard! I\u2019m always drawn to a good sea story. What have you got for lunch?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Just a simple lunch\u2014something to keep me going before I get back to studying. What kind of naval history are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading about the Atlantic convoys\u2014how crews kept communication clear and looked out for one another. What are you studying today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m reviewing chemistry for my exams, especially reaction mechanisms. I\u2019ve been trying to work through them step by step and check how the different conditions affect the outcome. Clear communication and looking out for one another must have mattered a lot on those convoys\u2014what have you found most interesting about them?"
+        ],
+        [
+          "Sam Moore",
+          "What struck me most was how much depended on steady, trusted signals\u2014one misunderstood message could put a whole convoy at risk. It reminds me of working through a reaction mechanism: follow each step carefully and pay attention to how the conditions change the outcome. Any particular mechanism giving you trouble?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I sometimes mix up SN2 and E2 when the substrate and conditions point in different directions. I\u2019m trying to compare the substrate, reagent, solvent, and temperature before deciding which pathway fits. What helps you make sure a message is understood when the stakes are high?"
+        ],
+        [
+          "Sam Moore",
+          "We used a simple habit: whoever received an important signal repeated it back, and the sender confirmed it. If anything sounded unclear, we asked rather than guessed. It\u2019s a bit like checking each condition in your mechanism before settling on SN2 or E2. Do you have a practice problem where the two pathways seem especially close?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes\u20142-bromobutane is a good example. With sodium ethoxide, I have to weigh the competing SN2 and E2 pathways, while bulky potassium tert-butoxide, especially with heat, tends to favor E2. I\u2019m learning to check each condition before deciding, rather than jumping to a conclusion. Your repeat-back habit sounds useful\u2014did you have a standard way of phrasing the confirmation?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019d keep it plain: \u201cI have the message as [repeat the key detail]\u2014is that correct?\u201d The sender would confirm or clarify before we acted. No point letting pride steer the ship! For your 2-bromobutane problem, it sounds like you\u2019re doing the same thing by checking each condition. What pathway are you leaning toward with sodium ethoxide?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "With sodium ethoxide, I\u2019m leaning toward a mixture of competing pathways: 2-bromobutane is secondary, so SN2 is possible, but ethoxide is also a strong base and can promote E2, especially with heat. I\u2019d check the solvent and temperature before making a firmer call. Your repeat-back phrase is a good reminder to state the key conditions clearly\u2014how did you handle it when a signal still seemed ambiguous?"
+        ],
+        [
+          "Sam Moore",
+          "When a signal still seemed ambiguous, we held off on acting and asked the sender to repeat or clarify it\u2014better a brief delay than a wrong turn. In your example, checking solvent and temperature before settling on the pathway sounds like the same good discipline. What solvent and temperature does the problem specify?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "The problem doesn\u2019t specify the solvent or temperature, so I can\u2019t make a firmer call. I\u2019ll note that both pathways are possible and explain how those conditions could shift the balance. That \u201cpause and clarify\u201d habit really does apply to chemistry too!"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a careful answer, Wolfgang\u2014when the conditions aren\u2019t given, it\u2019s wiser to say what you know and be clear about what could change the balance. Sounds like you\u2019ve got a good method for these problems. Are you working through a particular set of practice questions today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I\u2019m working through practice questions on substitution and elimination. I\u2019m trying to justify each answer by checking the substrate, reagent, solvent, and temperature rather than relying on a shortcut. Do you still use that repeat-back habit in everyday conversations?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Wolfgang Schulz sharing lunch and discussing Atlantic convoy communication habits alongside Wolfgang\u2019s chemistry practice on SN2 and E2 reactions @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Afternoon, Wolfgang. Mind if I join you for a moment while you eat? How\u2019s your lunch?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Of course, Sam\u2014join me. Lunch is good, thanks. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "A bit of naval history\u2014old habits die hard! I\u2019m always drawn to a good sea story. What have you got for lunch?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Just a simple lunch\u2014something to keep me going before I get back to studying. What kind of naval history are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading about the Atlantic convoys\u2014how crews kept communication clear and looked out for one another. What are you studying today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m reviewing chemistry for my exams, especially reaction mechanisms. I\u2019ve been trying to work through them step by step and check how the different conditions affect the outcome. Clear communication and looking out for one another must have mattered a lot on those convoys\u2014what have you found most interesting about them?"
+        ],
+        [
+          "Sam Moore",
+          "What struck me most was how much depended on steady, trusted signals\u2014one misunderstood message could put a whole convoy at risk. It reminds me of working through a reaction mechanism: follow each step carefully and pay attention to how the conditions change the outcome. Any particular mechanism giving you trouble?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I sometimes mix up SN2 and E2 when the substrate and conditions point in different directions. I\u2019m trying to compare the substrate, reagent, solvent, and temperature before deciding which pathway fits. What helps you make sure a message is understood when the stakes are high?"
+        ],
+        [
+          "Sam Moore",
+          "We used a simple habit: whoever received an important signal repeated it back, and the sender confirmed it. If anything sounded unclear, we asked rather than guessed. It\u2019s a bit like checking each condition in your mechanism before settling on SN2 or E2. Do you have a practice problem where the two pathways seem especially close?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes\u20142-bromobutane is a good example. With sodium ethoxide, I have to weigh the competing SN2 and E2 pathways, while bulky potassium tert-butoxide, especially with heat, tends to favor E2. I\u2019m learning to check each condition before deciding, rather than jumping to a conclusion. Your repeat-back habit sounds useful\u2014did you have a standard way of phrasing the confirmation?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019d keep it plain: \u201cI have the message as [repeat the key detail]\u2014is that correct?\u201d The sender would confirm or clarify before we acted. No point letting pride steer the ship! For your 2-bromobutane problem, it sounds like you\u2019re doing the same thing by checking each condition. What pathway are you leaning toward with sodium ethoxide?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "With sodium ethoxide, I\u2019m leaning toward a mixture of competing pathways: 2-bromobutane is secondary, so SN2 is possible, but ethoxide is also a strong base and can promote E2, especially with heat. I\u2019d check the solvent and temperature before making a firmer call. Your repeat-back phrase is a good reminder to state the key conditions clearly\u2014how did you handle it when a signal still seemed ambiguous?"
+        ],
+        [
+          "Sam Moore",
+          "When a signal still seemed ambiguous, we held off on acting and asked the sender to repeat or clarify it\u2014better a brief delay than a wrong turn. In your example, checking solvent and temperature before settling on the pathway sounds like the same good discipline. What solvent and temperature does the problem specify?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "The problem doesn\u2019t specify the solvent or temperature, so I can\u2019t make a firmer call. I\u2019ll note that both pathways are possible and explain how those conditions could shift the balance. That \u201cpause and clarify\u201d habit really does apply to chemistry too!"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a careful answer, Wolfgang\u2014when the conditions aren\u2019t given, it\u2019s wiser to say what you know and be clear about what could change the balance. Sounds like you\u2019ve got a good method for these problems. Are you working through a particular set of practice questions today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I\u2019m working through practice questions on substitution and elimination. I\u2019m trying to justify each answer by checking the substrate, reagent, solvent, and temperature rather than relying on a shortcut. Do you still use that repeat-back habit in everyday conversations?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\u2615\ud83d\udcac",
+      "description": "Taking a break and stopping by Hobbs Cafe (conversing about Sam Moore and John Lin chatting over coffee at Hobbs Cafe about Klaus\u2019s resident-centered redevelopment research, Sam\u2019s naval-history stories and the importance of confirming messages are understood, John\u2019s medication counseling approach, and hoping Mei joins them.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        76,
+        49
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\udd0d",
+      "description": "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Retrieve items and check stock) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:22:50"
+  }
+}

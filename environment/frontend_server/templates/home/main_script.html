@@ -48,6 +48,7 @@
 	  width: 1500,
 	  height: 800,
 	  parent: "game-container",
+	  scale: { mode: Phaser.Scale.RESIZE },
 	  pixelArt: true,
 	  physics: {
 	    default: "arcade",
@@ -96,7 +97,7 @@
 	var personas = {};
 	var pronunciatios = {};
 	let anims_direction;
-	let pre_anims_direction;
+	const facingFrames = { l: "left", r: "right", u: "up", d: "down" };
 	let pre_anims_direction_dict = {};
 
 	let curr_maze = "the_ville";
@@ -169,17 +170,13 @@
 	  // Joon: This is the export json file you get from Tiled. 
 	  this.load.tilemapTiledJSON("map", "{% static 'assets/the_ville/visuals/the_ville_jan7.json' %}");
 
-	  // An atlas is a way to pack multiple images together into one texture. I'm 
-	  // using it to load all the player animations (walking left, walking right, 
-	  // etc.) in one image. For more info see:
-	  // https://labs.phaser.io/view.html?src=src/animation/texture%20atlas%20animation.js
-	  // If you don't use an atlas, you can do the same thing with a spritesheet, 
-	  // see: https://labs.phaser.io/view.html?src=src/animation/single%20sprite%20sheet.js
-	  // Joon: Technically, I think this guy had the best tutorial for atlas: 
-	  //       https://www.youtube.com/watch?v=fdXcD9X4NrQ&ab_channel=MorganPage
-	  this.load.atlas("atlas", 
-	                  "https://mikewesthad.github.io/phaser-3-tilemap-blog-posts/post-1/assets/atlas/atlas.png", 
-	                  "https://mikewesthad.github.io/phaser-3-tilemap-blog-posts/post-1/assets/atlas/atlas.json");
+	  const atlasFrames = "{% static 'assets/characters/atlas.json' %}";
+	  this.load.atlas("atlas", "{% static 'assets/characters/Yuriko_Yamamoto.png' %}", atlasFrames);
+	  const characterPath = "{% static 'assets/characters/' %}";
+	  for (const name of Object.keys(persona_names)) {
+	    const filename = encodeURIComponent(name.replace(/ /g, "_")) + ".png";
+	    this.load.atlas("persona:" + name, characterPath + filename, atlasFrames);
+	  }
 	}
 
 	function create() {  
@@ -266,7 +263,7 @@
 	  // The image  used for the sprite has a bit of whitespace, so I'm using 
 	  // setSize & setOffset to control the size of the player's body.
 	  player = this.physics.add.
-	                sprite(800, 288, "atlas", "misa-front").
+	                sprite(800, 288, "atlas", "down").
 	                setSize(30, 40).
 	                setOffset(0, 0);
 	  player.setDepth(-1);
@@ -274,6 +271,7 @@
 	  const camera = this.cameras.main;
 	  camera.startFollow(player);
 	  camera.setBounds(0, 0, map.widthInPixels, map.heightInPixels);
+	  configureMapViewport(this, player, map);
 	  cursors = this.input.keyboard.createCursorKeys();
 
 	  // *** SET UP PERSONAS *** 
@@ -282,8 +280,23 @@
 	    let persona_name = Object.keys(spawn_tile_loc)[i];
 	    let start_pos = [spawn_tile_loc[persona_name][0] * tile_width + tile_width / 2, 
 	                     spawn_tile_loc[persona_name][1] * tile_width + tile_width];
+	    const personaTexture = "persona:" + persona_name;
+	    const texture = this.textures.exists(personaTexture) ? personaTexture : "atlas";
+	    for (const direction of Object.values(facingFrames)) {
+	      const key = texture + ":" + direction;
+	      if (!this.anims.exists(key)) {
+	        this.anims.create({
+	          key,
+	          frames: this.anims.generateFrameNames(texture, {
+	            prefix: direction + "-walk.", start: 0, end: 3, zeroPad: 3
+	          }),
+	          frameRate: 4,
+	          repeat: -1
+	        });
+	      }
+	    }
 	    let new_sprite = this.physics.add
-	                         .sprite(start_pos[0], start_pos[1], "atlas", "misa-front")
+	                         .sprite(start_pos[0], start_pos[1], texture, "down")
 	                         .setSize(30, 40)
 	                         .setOffset(0, 32); // DEBUG 1 --- I added 32 offset on Dec 29. 
 	    // Here, we are creating the persona and its pronunciatio sprites.
@@ -300,32 +313,6 @@
 	                                   borderRadius:"10px"}).setDepth(3);
 	  }
 
-	  // Create the player's walking animations from the texture atlas. These are
-	  // stored in the global animation manager so any sprite can access them.
-	  const anims = this.anims;
-	  anims.create({
-	    key: "misa-left-walk",
-	    frames: anims.generateFrameNames("atlas", { prefix: "misa-left-walk.", start: 0, end: 3, zeroPad: 3 }),
-	    frameRate: 4,
-	    repeat: -1 });
-
-	  anims.create({
-	    key: "misa-right-walk",
-	    frames: anims.generateFrameNames("atlas", { prefix: "misa-right-walk.", start: 0, end: 3, zeroPad: 3 }),
-	    frameRate: 4,
-	    repeat: -1 });
-
-	  anims.create({
-	    key: "misa-front-walk",
-	    frames: anims.generateFrameNames("atlas", { prefix: "misa-front-walk.", start: 0, end: 3, zeroPad: 3 }),
-	    frameRate: 4,
-	    repeat: -1 });
-
-	  anims.create({
-	    key: "misa-back-walk",
-	    frames: anims.generateFrameNames("atlas", { prefix: "misa-back-walk.", start: 0, end: 3, zeroPad: 3 }),
-	    frameRate: 4,
-	    repeat: -1 });
 	}
 
 
@@ -459,22 +446,18 @@
 	        if (curr_persona.body.x < movement_target[curr_persona_name][0]) {
 	          curr_persona.body.x += movement_speed; 
 	          anims_direction = "r";
-	          pre_anims_direction = "r"
 	          pre_anims_direction_dict[curr_persona_name] = "r"
 	        } else if (curr_persona.body.x > movement_target[curr_persona_name][0]) {
 	          curr_persona.body.x -= movement_speed; 
 	          anims_direction = "l";
-	          pre_anims_direction = "l"
 	          pre_anims_direction_dict[curr_persona_name] = "l"
 	        } else if (curr_persona.body.y < movement_target[curr_persona_name][1]) {
 	          curr_persona.body.y += movement_speed;
 	          anims_direction = "d";
-	          pre_anims_direction = "d"
 	          pre_anims_direction_dict[curr_persona_name] = "d"
 	        } else if (curr_persona.body.y > movement_target[curr_persona_name][1]) {
 	          curr_persona.body.y -= movement_speed;
 	          anims_direction = "u";
-	          pre_anims_direction = "u"
 	          pre_anims_direction_dict[curr_persona_name] = "u"
 	        } else {
 	        	anims_direction = "";
@@ -483,23 +466,14 @@
 	        curr_pronunciatio.x = curr_persona.body.x - 6; 
           curr_pronunciatio.y = curr_persona.body.y - 42 - 32; // DEBUG 1 --- I added 32 offset on Dec 29. 
 
-          if (anims_direction == "l") {
-			      curr_persona.anims.play("misa-left-walk", true);
-			    } else if (anims_direction == "r") {
-			      curr_persona.anims.play("misa-right-walk", true);
-			    } else if (anims_direction == "u") {
-			      curr_persona.anims.play("misa-back-walk", true);
-			    } else if (anims_direction == "d") {
-			      curr_persona.anims.play("misa-front-walk", true);
-			    } else {
-			      curr_persona.anims.stop();
-
-			      // If we were moving, pick an idle frame to use
-			      if (pre_anims_direction_dict[curr_persona_name] == "l") curr_persona.setTexture("atlas", "misa-left");else
-			      if (pre_anims_direction_dict[curr_persona_name] == "r") curr_persona.setTexture("atlas", "misa-right");else
-			      if (pre_anims_direction_dict[curr_persona_name] == "u") curr_persona.setTexture("atlas", "misa-back");else
-			      if (pre_anims_direction_dict[curr_persona_name] == "d") curr_persona.setTexture("atlas", "misa-front");
-			    };
+          const texture = curr_persona.texture.key;
+          if (anims_direction) {
+            curr_persona.anims.play(texture + ":" + facingFrames[anims_direction], true);
+          } else {
+            curr_persona.anims.stop();
+            const facing = pre_anims_direction_dict[curr_persona_name] || "d";
+            curr_persona.setFrame(facingFrames[facing]);
+          }
 
 	      } 
 	      else {

@@ -1,0 +1,219 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\ud83d\uddfa\ufe0f\ud83d\udcac",
+      "description": "Serving customers and helping them feel at home (Share local recommendations and conversation) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        120,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s gentrification paper and search for varied sources, Maria\u2019s inclined-plane physics problem involving friction, and plans to compare notes after dinner @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hi Klaus! Good to see you again. How\u2019s your paper on gentrification coming along? Have you had a chance to talk with your professor about consent for interviews?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi Maria! It\u2019s coming along\u2014I\u2019m organizing my sources and trying to include a range of perspectives. I haven\u2019t had a chance to talk with my professor about the interview consent process yet, but I\u2019ll check with them before reaching out to anyone. How are your physics problems going?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well\u2014I'm working through some of the problems now. Your plan to check with your professor first sounds thoughtful. Are you finding it difficult to balance published sources with the different perspectives you want to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "A little, but I\u2019m trying to use published research as a foundation and then bring in firsthand accounts to show how experiences can differ. I\u2019ll be careful not to treat longtime residents or newcomers as if they all share one view. How are you finding the physics problems you\u2019re working through?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well\u2014some take a few passes, but working through them step by step helps. I like your approach of letting published research provide the foundation while being careful not to generalize people\u2019s experiences. Have you found any sources that capture especially different perspectives?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing sources, but I\u2019m looking for accounts from longtime residents, newcomers, and local businesses so the paper can show how experiences vary. I\u2019m also planning to ask Oak Hill\u2019s community engagement office for suggestions on local sources. Which physics problem has been giving you the most trouble?"
+        ],
+        [
+          "Maria Lopez",
+          "The inclined-plane problem with friction has been the trickiest\u2014especially keeping the force components and normal force straight. I\u2019m taking it step by step, which helps. Asking the community engagement office sounds like a good way to find varied sources; have you found any promising published accounts yet?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing sources, but I\u2019m hoping the community engagement office can point me toward useful local accounts and reports. For the inclined-plane problem, drawing a free-body diagram and resolving the weight into components parallel and perpendicular to the slope might help keep the normal force clear. What part is tripping you up most?"
+        ],
+        [
+          "Maria Lopez",
+          "That\u2019s a good reminder\u2014I\u2019ll draw the free-body diagram and resolve the weight along and perpendicular to the slope. I think I\u2019m getting tripped up on how friction affects the direction of the net force, but working it through step by step should help. I hope the community engagement office points you toward some useful sources!"
+        ],
+        [
+          "Klaus Mueller",
+          "Exactly\u2014friction acts opposite the block\u2019s motion or its tendency to move. Once you decide which way it would slide without friction, you can set friction in the opposite direction and keep the signs consistent. Does the problem say whether the block is moving, or are you figuring out whether it will slide?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019ll check the exact wording\u2014whether the block is already moving or just on the verge of sliding\u2014so I can use kinetic or static friction appropriately. Thanks, that helps me keep the force directions straight. I hope the community engagement office turns up some useful sources for your paper!"
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Maria! I\u2019m still comparing published accounts, but I\u2019ll ask the community engagement office for recommendations too. Hope the problem wording makes the friction direction clearer\u2014let me know if you want to compare notes after dinner."
+        ],
+        [
+          "Maria Lopez",
+          "Thanks! I\u2019ll check the wording and sort out whether to use static or kinetic friction. I\u2019d be happy to compare notes after dinner if you\u2019re free\u2014good luck with the source search!"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m free after dinner\u2014let\u2019s compare notes then. I\u2019d be glad to help you work through the friction problem, and I\u2019ll tell you if I find any promising sources for my paper!"
+        ],
+        [
+          "Maria Lopez",
+          "That sounds great! I\u2019ll check the problem wording and work through the friction directions, then we can compare notes after dinner. Enjoy your meal, and good luck with your source search!"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s gentrification paper and search for varied sources, Maria\u2019s inclined-plane physics problem involving friction, and plans to compare notes after dinner @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hi Klaus! Good to see you again. How\u2019s your paper on gentrification coming along? Have you had a chance to talk with your professor about consent for interviews?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi Maria! It\u2019s coming along\u2014I\u2019m organizing my sources and trying to include a range of perspectives. I haven\u2019t had a chance to talk with my professor about the interview consent process yet, but I\u2019ll check with them before reaching out to anyone. How are your physics problems going?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well\u2014I'm working through some of the problems now. Your plan to check with your professor first sounds thoughtful. Are you finding it difficult to balance published sources with the different perspectives you want to include?"
+        ],
+        [
+          "Klaus Mueller",
+          "A little, but I\u2019m trying to use published research as a foundation and then bring in firsthand accounts to show how experiences can differ. I\u2019ll be careful not to treat longtime residents or newcomers as if they all share one view. How are you finding the physics problems you\u2019re working through?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well\u2014some take a few passes, but working through them step by step helps. I like your approach of letting published research provide the foundation while being careful not to generalize people\u2019s experiences. Have you found any sources that capture especially different perspectives?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing sources, but I\u2019m looking for accounts from longtime residents, newcomers, and local businesses so the paper can show how experiences vary. I\u2019m also planning to ask Oak Hill\u2019s community engagement office for suggestions on local sources. Which physics problem has been giving you the most trouble?"
+        ],
+        [
+          "Maria Lopez",
+          "The inclined-plane problem with friction has been the trickiest\u2014especially keeping the force components and normal force straight. I\u2019m taking it step by step, which helps. Asking the community engagement office sounds like a good way to find varied sources; have you found any promising published accounts yet?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing sources, but I\u2019m hoping the community engagement office can point me toward useful local accounts and reports. For the inclined-plane problem, drawing a free-body diagram and resolving the weight into components parallel and perpendicular to the slope might help keep the normal force clear. What part is tripping you up most?"
+        ],
+        [
+          "Maria Lopez",
+          "That\u2019s a good reminder\u2014I\u2019ll draw the free-body diagram and resolve the weight along and perpendicular to the slope. I think I\u2019m getting tripped up on how friction affects the direction of the net force, but working it through step by step should help. I hope the community engagement office points you toward some useful sources!"
+        ],
+        [
+          "Klaus Mueller",
+          "Exactly\u2014friction acts opposite the block\u2019s motion or its tendency to move. Once you decide which way it would slide without friction, you can set friction in the opposite direction and keep the signs consistent. Does the problem say whether the block is moving, or are you figuring out whether it will slide?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019ll check the exact wording\u2014whether the block is already moving or just on the verge of sliding\u2014so I can use kinetic or static friction appropriately. Thanks, that helps me keep the force directions straight. I hope the community engagement office turns up some useful sources for your paper!"
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Maria! I\u2019m still comparing published accounts, but I\u2019ll ask the community engagement office for recommendations too. Hope the problem wording makes the friction direction clearer\u2014let me know if you want to compare notes after dinner."
+        ],
+        [
+          "Maria Lopez",
+          "Thanks! I\u2019ll check the wording and sort out whether to use static or kinetic friction. I\u2019d be happy to compare notes after dinner if you\u2019re free\u2014good luck with the source search!"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m free after dinner\u2014let\u2019s compare notes then. I\u2019d be glad to help you work through the friction problem, and I\u2019ll tell you if I find any promising sources for my paper!"
+        ],
+        [
+          "Maria Lopez",
+          "That sounds great! I\u2019ll check the problem wording and work through the friction directions, then we can compare notes after dinner. Enjoy your meal, and good luck with your source search!"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        57,
+        23
+      ],
+      "pronunciatio": "\u2693\ud83d\udcac",
+      "description": "Eating dinner (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy experiences with steady shipmates, pump maintenance, and watch logs alongside Eddy and Wolfgang\u2019s buffer calculations, with Jennifer also present) @ the Ville:The Rose and Crown Pub:pub:bar customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcd6",
+      "description": "Studying at the library and working on thesis notes (Record thesis notes with quotations and page references) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\u270d\ufe0f\u2728",
+      "description": "continuing work on her research paper at home (Refine the paper\u2019s argument) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        80,
+        21
+      ],
+      "pronunciatio": "\ud83d\udea2\ud83e\uddee",
+      "description": "Relaxing and spending time with Jennifer (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy experiences with steady shipmates, pump maintenance, and watch logs alongside Eddy and Wolfgang\u2019s buffer calculations, with Jennifer also present) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        117,
+        46
+      ],
+      "pronunciatio": "\u270d\ufe0f\ud83d\udcda",
+      "description": "Reviewing notes and preparing for exams (Work through practice problems) @ the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room:desk",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        62
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83c\udfe0",
+      "description": "Heading home (Travel home from Willow Market and Pharmacy) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        70,
+        65
+      ],
+      "pronunciatio": "\ud83d\udecd\ufe0f\ud83c\udfe0",
+      "description": "spending the evening at home with Jane (Finish up at The Willow Market and Pharmacy and head home) @ the Ville:Moreno family's house:common room:shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:12:50"
+  }
+}

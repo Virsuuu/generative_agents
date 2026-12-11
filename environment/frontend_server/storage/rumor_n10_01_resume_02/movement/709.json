@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciatio": "\ud83e\uddf9\u2728",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Clear the counter and keep the service area tidy) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Wolfgang Schulz comparing their study approaches: Maria discusses choosing conservation laws and defining system boundaries in physics problems, while Wolfgang reviews how substrate, reagents, solvent, and temperature affect SN2 versus E2 reactions. @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey Wolfgang! How's your chemistry studying going? What reaction mechanisms are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "It\u2019s going well! I\u2019m reviewing reaction mechanisms and working through them in focused, timed sessions. How are your physics problems going?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well! I\u2019m working through my physics problem set and checking that I understand the key concepts. Which reaction mechanisms are you focusing on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on substitution and elimination mechanisms. I\u2019m breaking each one into steps and using the reaction conditions to figure out which pathway is favored. What key concepts are you checking in your physics set?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m checking how to choose the right conservation laws and set up the equations\u2014especially when to use energy versus momentum. Breaking the problems into steps helps a lot. Do you have a particular reaction that\u2019s been tricky?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yeah\u2014secondary substrates can be tricky when SN2 and E2 are both plausible. I\u2019m comparing the base or nucleophile, solvent, and temperature to see which pathway the conditions favor. Your energy-versus-momentum choice sounds similar: the setup really matters. Did you find a quick way to decide which conservation law to use?"
+        ],
+        [
+          "Maria Lopez",
+          "I first look at what\u2019s happening during the interval: if external forces or impulses are negligible, momentum is usually the useful tool, especially for collisions. If the forces are conservative, or I can account for energy changes like friction, I use energy. Sometimes I use both in stages. For your secondary-substrate cases, is there a condition you find especially helpful for distinguishing SN2 from E2?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "A strong, bulky base\u2014especially with higher temperature\u2014usually pushes a secondary substrate toward E2, while a strong, unhindered nucleophile in a polar aprotic solvent makes SN2 more favorable. I still check the substrate and the full set of conditions rather than relying on one clue. Do you ever find yourself using both energy and momentum in the same problem?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, sometimes. For a collision, I\u2019ll use momentum during the brief impact if external impulses are negligible, then use energy afterward to figure out how the objects move or where they end up. It\u2019s helpful to split the problem into stages. Do you use a similar step-by-step approach for comparing SN2 and E2?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes\u2014I start with the substrate, then compare the nucleophile or base, solvent, and temperature. I check how those conditions affect each pathway and weigh the evidence rather than relying on one clue. For a secondary substrate, I\u2019d especially compare whether the reagent is bulky and strongly basic or unhindered and strongly nucleophilic. Do you also find it useful to write down what\u2019s conserved at each stage of a physics problem?"
+        ],
+        [
+          "Maria Lopez",
+          "Definitely. Writing down what\u2019s conserved in each stage keeps me from applying a rule where it doesn\u2019t fit\u2014for example, momentum during the collision and energy during the motion afterward. Do you make a quick comparison table for the conditions that favor SN2 versus E2?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, a quick table helps me compare them: SN2 is favored by a strong, unhindered nucleophile and a polar aprotic solvent, while E2 is favored by a strong base\u2014especially a bulky one\u2014and often higher temperature. I still check the substrate and all the conditions together. Do you use a checklist when deciding which conservation law fits?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014I use a quick checklist: define the system and interval, check whether external forces or impulses are negligible, and note whether energy is conserved or needs adjustments for things like friction. If the problem has stages, I write down what\u2019s conserved in each one. Does your comparison table also include common solvent and temperature effects?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes. I include solvent and temperature: polar aprotic solvents generally favor SN2, while higher temperatures often favor elimination relative to substitution. I treat those as clues alongside the substrate and reagent, since the full set of conditions matters. Your checklist sounds useful for keeping each stage straight\u2014do you make a note of the system boundaries too?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014I define the system boundaries first, noting which objects are included and what external forces might act on them. That helps me decide whether momentum or energy is conserved for each stage. Your table sounds like a good way to keep the reaction conditions organized too\u2014do you have a particular example you\u2019re using to test it?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m testing the comparison with 2-bromobutane: sodium ethoxide gives a strong, relatively unhindered nucleophile that can favor SN2, while bulky potassium tert-butoxide, especially with heat, tends to favor E2. I still check the solvent and the full conditions before deciding. How are you applying your system-boundary checklist to the problem you\u2019re working on?"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83e\uddea",
+      "description": "Working on his gentrification research paper at the library (conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s research and writing process for a paper on gentrification and its effects on low-income communities, alongside Wolfgang\u2019s focused study strategies for understanding difficult chemistry reaction mechanisms.) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        115,
+        21
+      ],
+      "pronunciatio": "\u270d\ufe0f\ud83c\udfeb",
+      "description": "Attending classes at Oak Hill College (Attend composition class) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Taking a break for lunch at Hobbs Cafe (conversing about Ayesha Khan discussing her thesis with caf\u00e9 worker Isabella Rodriguez, focusing on how audience, setting, and trust shape the interpretation and acknowledgment of wordplay in Hamlet and Romeo and Juliet, and how to use the Magellan comparison briefly while clarifying its limits.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        98,
+        36
+      ],
+      "pronunciatio": "\ud83e\uddd1\u200d\ud83c\udfeb",
+      "description": "Teaching philosophy at Oak Hill College (Lead an applied exercise or close reading) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Sharing a Navy story with a neighbor over coffee or tea (conversing about Ayesha Khan and Sam Moore discussing Ayesha\u2019s thesis on how audience and setting shape the meanings of Hamlet\u2019s wordplay and Mercutio\u2019s pun, alongside parallels with how Magellan\u2019s crew might interpret a commander\u2019s words or silence based on trust and past experience.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Wolfgang Schulz comparing their study approaches: Maria discusses choosing conservation laws and defining system boundaries in physics problems, while Wolfgang reviews how substrate, reagents, solvent, and temperature affect SN2 versus E2 reactions. @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey Wolfgang! How's your chemistry studying going? What reaction mechanisms are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "It\u2019s going well! I\u2019m reviewing reaction mechanisms and working through them in focused, timed sessions. How are your physics problems going?"
+        ],
+        [
+          "Maria Lopez",
+          "They\u2019re going pretty well! I\u2019m working through my physics problem set and checking that I understand the key concepts. Which reaction mechanisms are you focusing on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on substitution and elimination mechanisms. I\u2019m breaking each one into steps and using the reaction conditions to figure out which pathway is favored. What key concepts are you checking in your physics set?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m checking how to choose the right conservation laws and set up the equations\u2014especially when to use energy versus momentum. Breaking the problems into steps helps a lot. Do you have a particular reaction that\u2019s been tricky?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yeah\u2014secondary substrates can be tricky when SN2 and E2 are both plausible. I\u2019m comparing the base or nucleophile, solvent, and temperature to see which pathway the conditions favor. Your energy-versus-momentum choice sounds similar: the setup really matters. Did you find a quick way to decide which conservation law to use?"
+        ],
+        [
+          "Maria Lopez",
+          "I first look at what\u2019s happening during the interval: if external forces or impulses are negligible, momentum is usually the useful tool, especially for collisions. If the forces are conservative, or I can account for energy changes like friction, I use energy. Sometimes I use both in stages. For your secondary-substrate cases, is there a condition you find especially helpful for distinguishing SN2 from E2?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "A strong, bulky base\u2014especially with higher temperature\u2014usually pushes a secondary substrate toward E2, while a strong, unhindered nucleophile in a polar aprotic solvent makes SN2 more favorable. I still check the substrate and the full set of conditions rather than relying on one clue. Do you ever find yourself using both energy and momentum in the same problem?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, sometimes. For a collision, I\u2019ll use momentum during the brief impact if external impulses are negligible, then use energy afterward to figure out how the objects move or where they end up. It\u2019s helpful to split the problem into stages. Do you use a similar step-by-step approach for comparing SN2 and E2?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes\u2014I start with the substrate, then compare the nucleophile or base, solvent, and temperature. I check how those conditions affect each pathway and weigh the evidence rather than relying on one clue. For a secondary substrate, I\u2019d especially compare whether the reagent is bulky and strongly basic or unhindered and strongly nucleophilic. Do you also find it useful to write down what\u2019s conserved at each stage of a physics problem?"
+        ],
+        [
+          "Maria Lopez",
+          "Definitely. Writing down what\u2019s conserved in each stage keeps me from applying a rule where it doesn\u2019t fit\u2014for example, momentum during the collision and energy during the motion afterward. Do you make a quick comparison table for the conditions that favor SN2 versus E2?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, a quick table helps me compare them: SN2 is favored by a strong, unhindered nucleophile and a polar aprotic solvent, while E2 is favored by a strong base\u2014especially a bulky one\u2014and often higher temperature. I still check the substrate and all the conditions together. Do you use a checklist when deciding which conservation law fits?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014I use a quick checklist: define the system and interval, check whether external forces or impulses are negligible, and note whether energy is conserved or needs adjustments for things like friction. If the problem has stages, I write down what\u2019s conserved in each one. Does your comparison table also include common solvent and temperature effects?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes. I include solvent and temperature: polar aprotic solvents generally favor SN2, while higher temperatures often favor elimination relative to substitution. I treat those as clues alongside the substrate and reagent, since the full set of conditions matters. Your checklist sounds useful for keeping each stage straight\u2014do you make a note of the system boundaries too?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes\u2014I define the system boundaries first, noting which objects are included and what external forces might act on them. That helps me decide whether momentum or energy is conserved for each stage. Your table sounds like a good way to keep the reaction conditions organized too\u2014do you have a particular example you\u2019re using to test it?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m testing the comparison with 2-bromobutane: sodium ethoxide gives a strong, relatively unhindered nucleophile that can favor SN2, while bulky potassium tert-butoxide, especially with heat, tends to favor E2. I still check the solvent and the full conditions before deciding. How are you applying your system-boundary checklist to the problem you\u2019re working on?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        79,
+        37
+      ],
+      "pronunciatio": "\ud83d\udeb6\u2615",
+      "description": "Taking a break and stopping by Hobbs Cafe (Walk to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83e\udd1d",
+      "description": "Helping customers at the grocery counter and managing store operations (Restock shelves and check inventory) (Assist customers at the grocery counter) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:58:10"
+  }
+}

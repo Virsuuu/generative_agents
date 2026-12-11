@@ -1,0 +1,492 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:00:00",
+  "curr_tile": [
+    107,
+    62
+  ],
+  "daily_plan_req": "Wolfgang Schulz goes for a run at the part in the morning, studies during the day, and exercises at his room at night Wolfgang Schulz would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "Wolfgang Schulz",
+  "first_name": "Wolfgang",
+  "last_name": "Schulz",
+  "age": 21,
+  "innate": "Hardworking, passionate, dedicated",
+  "learned": "Wolfgang Schulz is a student at Oak Hill College studying chemistry and a student athlete. He is very dedicated to both his academics and his sport.",
+  "currently": "Wolfgang Schulz is training for his next competition and studying for his exams. He is also looking for ways to make his studies more efficient.",
+  "lifestyle": "Wolfgang Schulz goes to bed around 9pm, awakes up around 5am, eats dinner around 6pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 244,
+  "importance_ele_n": 6,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 5:00 am",
+    "5:00 am\u20135:15 am: Wake up and get ready for the day",
+    "5:15 am\u20136:00 am: Go for a morning run",
+    "6:00 am\u20136:30 am: Cool down, shower, and get dressed",
+    "6:30 am\u20137:00 am: Eat breakfast",
+    "7:00 am\u20139:00 am: Study chemistry and review for exams",
+    "9:00 am\u20139:15 am: Take a short break",
+    "9:15 am\u201310:30 am: Attend chemistry classes or work on coursework",
+    "10:30 am\u201311:00 am: Stop by Hobbs Cafe for a coffee and a study break",
+    "11:00 am\u201312:30 pm: Study chemistry using focused, timed sessions",
+    "12:30 pm\u20131:15 pm: Eat lunch and take a break",
+    "1:15 pm\u20133:00 pm: Attend classes or complete academic assignments",
+    "3:00 pm\u20133:15 pm: Take a short break",
+    "3:15 pm\u20135:15 pm: Study and review exam material",
+    "5:15 pm\u20136:00 pm: Relax and get ready for dinner",
+    "6:00 pm\u20136:30 pm: Eat dinner",
+    "6:30 pm\u20137:15 pm: Review notes and plan study priorities for tomorrow",
+    "7:15 pm\u20138:00 pm: Exercise in his room",
+    "8:00 pm\u20138:30 pm: Cool down, shower, and prepare for bed",
+    "8:30 pm\u20139:00 pm: Wind down and go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Cooling down, showering, and getting dressed",
+      60
+    ],
+    [
+      "Eating breakfast",
+      60
+    ],
+    [
+      "Studying chemistry and reviewing for exams",
+      60
+    ],
+    [
+      "Taking a short break",
+      60
+    ],
+    [
+      "Attending chemistry classes or working on coursework",
+      60
+    ],
+    [
+      "Studying chemistry using focused, timed sessions (Review topics and set a study goal)",
+      5
+    ],
+    [
+      "Studying chemistry using focused, timed sessions (Study chemistry with focused work intervals)",
+      40
+    ],
+    [
+      "Studying chemistry using focused, timed sessions (Take brief breaks between intervals)",
+      5
+    ],
+    [
+      "Studying chemistry using focused, timed sessions (Test recall and solve practice problems)",
+      8
+    ],
+    [
+      "Studying chemistry using focused, timed sessions (Note questions and plan the next session)",
+      2
+    ],
+    [
+      "studying chemistry using focused, timed sessions",
+      60
+    ],
+    [
+      "Eating lunch and taking a break",
+      60
+    ],
+    [
+      "Attending classes or completing academic assignments",
+      60
+    ],
+    [
+      "Taking a short break",
+      60
+    ],
+    [
+      "Studying and reviewing exam material",
+      120
+    ],
+    [
+      "Eating dinner",
+      60
+    ],
+    [
+      "reviewing notes and planning study priorities for tomorrow",
+      60
+    ],
+    [
+      "Cooling down and showering, then preparing for bed",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "Sleeping",
+      120
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      300
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Cooling down, showering, and getting dressed",
+      60
+    ],
+    [
+      "Eating breakfast",
+      60
+    ],
+    [
+      "Studying chemistry and reviewing for exams",
+      60
+    ],
+    [
+      "Taking a short break",
+      60
+    ],
+    [
+      "Attending chemistry classes or working on coursework",
+      60
+    ],
+    [
+      "Studying chemistry using focused, timed sessions",
+      60
+    ],
+    [
+      "studying chemistry using focused, timed sessions",
+      60
+    ],
+    [
+      "Eating lunch and taking a break",
+      60
+    ],
+    [
+      "Attending classes or completing academic assignments",
+      60
+    ],
+    [
+      "Taking a short break",
+      60
+    ],
+    [
+      "Studying and reviewing exam material",
+      120
+    ],
+    [
+      "Eating dinner",
+      60
+    ],
+    [
+      "reviewing notes and planning study priorities for tomorrow",
+      60
+    ],
+    [
+      "Cooling down and showering, then preparing for bed",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "Sleeping",
+      120
+    ]
+  ],
+  "act_address": "the Ville:Oak Hill College:classroom:classroom student seating",
+  "act_start_time": "February 13, 2023, 10:00:00",
+  "act_duration": 60,
+  "act_description": "Attending chemistry classes or working on coursework",
+  "act_pronunciatio": "\ud83e\uddea\ud83d\udcda",
+  "act_event": [
+    "Wolfgang Schulz",
+    "Wolfgang Schulz",
+    "is"
+  ],
+  "act_obj_description": "occupied",
+  "act_obj_pronunciatio": "\ud83d\udeab",
+  "act_obj_event": [
+    "classroom student seating",
+    "classroom student seating",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {},
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      107,
+      60
+    ],
+    [
+      107,
+      59
+    ],
+    [
+      107,
+      58
+    ],
+    [
+      107,
+      57
+    ],
+    [
+      108,
+      57
+    ],
+    [
+      108,
+      56
+    ],
+    [
+      108,
+      55
+    ],
+    [
+      108,
+      54
+    ],
+    [
+      109,
+      54
+    ],
+    [
+      110,
+      54
+    ],
+    [
+      111,
+      54
+    ],
+    [
+      112,
+      54
+    ],
+    [
+      113,
+      54
+    ],
+    [
+      113,
+      53
+    ],
+    [
+      114,
+      53
+    ],
+    [
+      114,
+      52
+    ],
+    [
+      114,
+      51
+    ],
+    [
+      115,
+      51
+    ],
+    [
+      116,
+      51
+    ],
+    [
+      117,
+      51
+    ],
+    [
+      117,
+      50
+    ],
+    [
+      117,
+      49
+    ],
+    [
+      117,
+      48
+    ],
+    [
+      117,
+      47
+    ],
+    [
+      116,
+      47
+    ],
+    [
+      115,
+      47
+    ],
+    [
+      114,
+      47
+    ],
+    [
+      113,
+      47
+    ],
+    [
+      112,
+      47
+    ],
+    [
+      111,
+      47
+    ],
+    [
+      110,
+      47
+    ],
+    [
+      109,
+      47
+    ],
+    [
+      108,
+      47
+    ],
+    [
+      108,
+      46
+    ],
+    [
+      108,
+      45
+    ],
+    [
+      108,
+      44
+    ],
+    [
+      108,
+      43
+    ],
+    [
+      108,
+      42
+    ],
+    [
+      108,
+      41
+    ],
+    [
+      108,
+      40
+    ],
+    [
+      108,
+      39
+    ],
+    [
+      108,
+      38
+    ],
+    [
+      108,
+      37
+    ],
+    [
+      108,
+      36
+    ],
+    [
+      108,
+      35
+    ],
+    [
+      108,
+      34
+    ],
+    [
+      108,
+      33
+    ],
+    [
+      108,
+      32
+    ],
+    [
+      109,
+      32
+    ],
+    [
+      109,
+      31
+    ],
+    [
+      109,
+      30
+    ],
+    [
+      110,
+      30
+    ],
+    [
+      111,
+      30
+    ],
+    [
+      112,
+      30
+    ],
+    [
+      113,
+      30
+    ],
+    [
+      113,
+      29
+    ],
+    [
+      113,
+      28
+    ],
+    [
+      113,
+      27
+    ],
+    [
+      112,
+      27
+    ],
+    [
+      112,
+      26
+    ],
+    [
+      112,
+      25
+    ]
+  ]
+}

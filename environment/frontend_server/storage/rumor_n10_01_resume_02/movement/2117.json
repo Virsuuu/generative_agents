@@ -1,0 +1,245 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfb6",
+      "description": "Serving customers and making them feel welcome at the counter (conversing about Maria Lopez and Isabella Rodriguez discussing Maria\u2019s study of momentum in a two-cart collision and Isabella\u2019s thoughts on gathering open-ended listener feedback about Eddy\u2019s musical transitions) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Maria Lopez discussing Maria\u2019s two-cart momentum study, including external impulse and measurement uncertainty, while Sam mentions plans to walk with Jennifer @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Maria, good to see you! How\u2019s your two-cart momentum study coming along? I hope you\u2019re getting a proper lunch break, too."
+        ],
+        [
+          "Maria Lopez",
+          "Good to see you too! The study\u2019s going well\u2014I\u2019m checking how the system boundary and any external impulse affect the momentum analysis. Lunch is a nice break. How are you and Jennifer doing?"
+        ],
+        [
+          "Sam Moore",
+          "Jennifer and I are doing well, thanks\u2014we were enjoying some time together before I spotted you. You\u2019re right to keep an eye on the system boundary and external impulse; those can change the whole momentum picture. What are you using to measure the impulse?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m checking the net external force over the collision interval and estimating its impulse from the force\u2013time data. If it\u2019s small compared with the carts\u2019 momentum change, I can justify treating the system\u2019s momentum as conserved. Hope I\u2019m not interrupting your time with Jennifer\u2014what have you two been up to?"
+        ],
+        [
+          "Sam Moore",
+          "You\u2019re not interrupting at all, Maria\u2014we were just enjoying some time together. Your force\u2013time approach sounds sensible; comparing the external impulse with the carts\u2019 momentum change is a good check. Have you found the impulse small so far?"
+        ],
+        [
+          "Maria Lopez",
+          "So far, my estimate suggests the external impulse is small compared with the carts\u2019 momentum change, but I\u2019m still checking the force\u2013time data and the uncertainty. I\u2019m treating both carts as the system over the collision interval; if the impulse isn\u2019t negligible at the accuracy I need, I\u2019ll revise the analysis. What have you and Jennifer been up to?"
+        ],
+        [
+          "Sam Moore",
+          "That sounds like a careful way to handle it, Maria\u2014better to let the uncertainty have its say before declaring momentum conserved. Jennifer and I were just enjoying each other\u2019s company; we may take a walk later. How are you estimating the uncertainty in that force\u2013time data?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m accounting for the force sensor\u2019s calibration and noise, the sampling and integration uncertainty, and how precisely I can identify the collision interval. Then I\u2019ll propagate those uncertainties through the force\u2013time integral and compare the impulse estimate with the momentum change, rather than relying only on the central values. Are you and Jennifer still thinking of taking that walk?"
+        ],
+        [
+          "Sam Moore",
+          "Yes, Jennifer and I are still thinking of taking that walk later. Your uncertainty checks sound thorough\u2014accounting for the sensor, integration, and collision timing should make the comparison much more convincing. I\u2019d be interested to hear what you find once you\u2019ve finished checking the data."
+        ],
+        [
+          "Maria Lopez",
+          "Thanks, Sam! I\u2019ll let you know what I find after I finish checking the data. I hope you and Jennifer enjoy your walk\u2014are you two heading out soon?"
+        ],
+        [
+          "Sam Moore",
+          "Not quite\u2014we\u2019ll finish our coffee, then Jennifer and I are planning to take a walk around Johnson Park. Enjoy the rest of your lunch, Maria, and I look forward to hearing what you find!"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        47
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83d\udd2c",
+      "description": "Writing and researching his gentrification paper at the library (conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s research comparing rent records with residents\u2019 accounts while protecting privacy and documenting uncertainty, alongside Maria\u2019s physics work on system boundaries and external impulse.) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin updating Wolfgang Schulz on how changing the harmony of a returning motif made it feel warmer and more open, planning to gather listeners\u2019 feedback, and arranging to share the latest version with Wolfgang for his first impressions. @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hey Eddy, hope I\u2019m not interrupting your lunch or studying. How did you and Sam\u2019s idea of changing the harmony on that returning motif turn out?"
+        ],
+        [
+          "Eddy Lin",
+          "You\u2019re not interrupting\u2014I\u2019m taking a study break too. It worked nicely: changing just the harmony made the motif feel warmer and more open without losing its familiar shape. I\u2019m going to keep testing it with a few listeners. How\u2019s your break going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "My break\u2019s going well\u2014nice to sit for a bit between study sessions. That warmer, more open feel sounds great. What kind of questions are you planning to ask the listeners?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ll first ask what they think of the transition and the motif\u2019s return overall, without suggesting what they should hear. Then I can follow up with whether it feels like a continuation and which moments stand out. I\u2019m curious whether the harmony change reads as warmer to them too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds like a thoughtful way to keep the feedback open-ended. Asking what stands out first should give you a good sense of whether the harmony change comes across naturally. I\u2019d be happy to listen and share my first impressions sometime."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, I\u2019d love to hear your first impressions. I\u2019ll bring the latest version next time we\u2019re both free."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Sounds good\u2014I\u2019d be glad to listen. Let me know when you\u2019ve got a time. I should get back to studying now, but good luck with the next round of feedback!"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        108,
+        34
+      ],
+      "pronunciatio": "\ud83c\udf73",
+      "description": "Eating dinner (Prepare dinner) @ the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83d\udd0d\ud83d\udcda",
+      "description": "Working on her research paper (Analyze sources and evidence) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Maria Lopez discussing Maria\u2019s two-cart momentum study, including external impulse and measurement uncertainty, while Sam mentions plans to walk with Jennifer @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Sam Moore",
+          "Maria, good to see you! How\u2019s your two-cart momentum study coming along? I hope you\u2019re getting a proper lunch break, too."
+        ],
+        [
+          "Maria Lopez",
+          "Good to see you too! The study\u2019s going well\u2014I\u2019m checking how the system boundary and any external impulse affect the momentum analysis. Lunch is a nice break. How are you and Jennifer doing?"
+        ],
+        [
+          "Sam Moore",
+          "Jennifer and I are doing well, thanks\u2014we were enjoying some time together before I spotted you. You\u2019re right to keep an eye on the system boundary and external impulse; those can change the whole momentum picture. What are you using to measure the impulse?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m checking the net external force over the collision interval and estimating its impulse from the force\u2013time data. If it\u2019s small compared with the carts\u2019 momentum change, I can justify treating the system\u2019s momentum as conserved. Hope I\u2019m not interrupting your time with Jennifer\u2014what have you two been up to?"
+        ],
+        [
+          "Sam Moore",
+          "You\u2019re not interrupting at all, Maria\u2014we were just enjoying some time together. Your force\u2013time approach sounds sensible; comparing the external impulse with the carts\u2019 momentum change is a good check. Have you found the impulse small so far?"
+        ],
+        [
+          "Maria Lopez",
+          "So far, my estimate suggests the external impulse is small compared with the carts\u2019 momentum change, but I\u2019m still checking the force\u2013time data and the uncertainty. I\u2019m treating both carts as the system over the collision interval; if the impulse isn\u2019t negligible at the accuracy I need, I\u2019ll revise the analysis. What have you and Jennifer been up to?"
+        ],
+        [
+          "Sam Moore",
+          "That sounds like a careful way to handle it, Maria\u2014better to let the uncertainty have its say before declaring momentum conserved. Jennifer and I were just enjoying each other\u2019s company; we may take a walk later. How are you estimating the uncertainty in that force\u2013time data?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m accounting for the force sensor\u2019s calibration and noise, the sampling and integration uncertainty, and how precisely I can identify the collision interval. Then I\u2019ll propagate those uncertainties through the force\u2013time integral and compare the impulse estimate with the momentum change, rather than relying only on the central values. Are you and Jennifer still thinking of taking that walk?"
+        ],
+        [
+          "Sam Moore",
+          "Yes, Jennifer and I are still thinking of taking that walk later. Your uncertainty checks sound thorough\u2014accounting for the sensor, integration, and collision timing should make the comparison much more convincing. I\u2019d be interested to hear what you find once you\u2019ve finished checking the data."
+        ],
+        [
+          "Maria Lopez",
+          "Thanks, Sam! I\u2019ll let you know what I find after I finish checking the data. I hope you and Jennifer enjoy your walk\u2014are you two heading out soon?"
+        ],
+        [
+          "Sam Moore",
+          "Not quite\u2014we\u2019ll finish our coffee, then Jennifer and I are planning to take a walk around Johnson Park. Enjoy the rest of your lunch, Maria, and I look forward to hearing what you find!"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin updating Wolfgang Schulz on how changing the harmony of a returning motif made it feel warmer and more open, planning to gather listeners\u2019 feedback, and arranging to share the latest version with Wolfgang for his first impressions. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Wolfgang Schulz",
+          "Hey Eddy, hope I\u2019m not interrupting your lunch or studying. How did you and Sam\u2019s idea of changing the harmony on that returning motif turn out?"
+        ],
+        [
+          "Eddy Lin",
+          "You\u2019re not interrupting\u2014I\u2019m taking a study break too. It worked nicely: changing just the harmony made the motif feel warmer and more open without losing its familiar shape. I\u2019m going to keep testing it with a few listeners. How\u2019s your break going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "My break\u2019s going well\u2014nice to sit for a bit between study sessions. That warmer, more open feel sounds great. What kind of questions are you planning to ask the listeners?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ll first ask what they think of the transition and the motif\u2019s return overall, without suggesting what they should hear. Then I can follow up with whether it feels like a continuation and which moments stand out. I\u2019m curious whether the harmony change reads as warmer to them too."
+        ],
+        [
+          "Wolfgang Schulz",
+          "That sounds like a thoughtful way to keep the feedback open-ended. Asking what stands out first should give you a good sense of whether the harmony change comes across naturally. I\u2019d be happy to listen and share my first impressions sometime."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, I\u2019d love to hear your first impressions. I\u2019ll bring the latest version next time we\u2019re both free."
+        ],
+        [
+          "Wolfgang Schulz",
+          "Sounds good\u2014I\u2019d be glad to listen. Let me know when you\u2019ve got a time. I should get back to studying now, but good luck with the next round of feedback!"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        53
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83d\udcac",
+      "description": "Helping customers at the pharmacy counter (Explain medication use and answer questions) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+      "description": "Spending the evening at home with Jane and winding down for bed @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:52:50"
+  }
+}

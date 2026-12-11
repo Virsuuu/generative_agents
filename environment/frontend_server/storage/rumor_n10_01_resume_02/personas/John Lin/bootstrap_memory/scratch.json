@@ -1,0 +1,377 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    88,
+    69
+  ],
+  "daily_plan_req": "John Lin goes to the Willow Market and Pharmacy around 9am to open the pharmacy counter. He stands behind the counter until 5pm and returns home. John Lin would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "John Lin",
+  "first_name": "John",
+  "last_name": "Lin",
+  "age": 45,
+  "innate": "patient, kind, organized",
+  "learned": "John Lin is a pharmacy shop keeper at the Willow Market and Pharmacy who loves to help people. He is always looking for ways to make the process of getting medication easier for his customers.",
+  "currently": "John Lin is living with his wife, Mei Lin, and son, Eddy Lin, and is shop keeping a pharmacy at the Willow Market and Pharmacy. He is also taking online classes to stay up to date on new medications and treatments.",
+  "lifestyle": "John Lin goes to bed around 10pm, awakes up around 6am, eats dinner around 5pm.",
+  "living_area": "the Ville:Lin family's house:Mei and John Lin's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 139,
+  "importance_ele_n": 63,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 6:00 am",
+    "6:00 am\u20136:30 am \u2014 Wake up and get ready for the day",
+    "6:30 am\u20137:00 am \u2014 Have breakfast with Mei and Eddy",
+    "7:00 am\u20138:00 am \u2014 Spend time with family and get ready for work",
+    "8:00 am\u20139:00 am \u2014 Travel to Willow Market and Pharmacy",
+    "9:00 am\u201312:00 pm \u2014 Open the pharmacy counter and help customers",
+    "12:00 pm\u201312:30 pm \u2014 Take a break and stop by Hobbs Cafe",
+    "12:30 pm\u20135:00 pm \u2014 Return to the pharmacy counter and help customers",
+    "5:00 pm\u20135:30 pm \u2014 Travel home",
+    "5:30 pm\u20136:00 pm \u2014 Have dinner with Mei and Eddy",
+    "6:00 pm\u20137:00 pm \u2014 Spend time with family",
+    "7:00 pm\u20138:00 pm \u2014 Take online classes on medications and treatments",
+    "8:00 pm\u20139:30 pm \u2014 Relax and prepare for bed",
+    "9:30 pm\u201310:00 pm \u2014 Get ready for bed",
+    "10:00 pm\u20136:00 am \u2014 Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast with Mei and Eddy",
+      60
+    ],
+    [
+      "Spending time with family and getting ready for work",
+      60
+    ],
+    [
+      "Traveling to Willow Market and Pharmacy",
+      60
+    ],
+    [
+      "Opening the pharmacy counter and helping customers",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter (on the way to Ask customers what they need and listen to their questions)",
+      0
+    ],
+    [
+      "Helping customers at the pharmacy counter (conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon)",
+      5
+    ],
+    [
+      "Helping customers at the pharmacy counter (Review prescriptions and check medication details)",
+      15
+    ],
+    [
+      "Helping customers at the pharmacy counter (Prepare and dispense medications)",
+      20
+    ],
+    [
+      "Helping customers at the pharmacy counter (Explain dosage, side effects, and safe use)",
+      10
+    ],
+    [
+      "Helping customers at the pharmacy counter (on the way to Answer follow-up questions and complete customer records)",
+      0
+    ],
+    [
+      "Helping customers at the pharmacy counter (conversing about John Lin and Tom Moreno discussing their busy shifts at the pharmacy and grocery counters, and John\u2019s plan to meet Mei at Hobbs Cafe at noon)",
+      5
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (Walk to Hobbs Cafe)",
+      10
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (on the way to Order a drink or snack)",
+      0
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (conversing about Ayesha Khan and John Lin discussing her research on how audience and context shape the interpretation of wordplay in Hamlet and Romeo and Juliet, and comparing her careful reading of what the text supports with John\u2019s efforts to clarify medication instructions for pharmacy customers.)",
+      18
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (Enjoy a break at the cafe)",
+      35
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (on the way to on the way to Walk back to Willow Market and Pharmacy)",
+      0
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (conversing about John Lin and Mei Lin taking a brief coffee-and-muffin break, discussing his busy morning at the pharmacy, her philosophy class preparation, and his return to work by 12:30)",
+      9
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (on the way to conversing about John Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience relationships shape interpretations of wordplay in Hamlet and Romeo and Juliet, alongside parallels with helping customers understand medication instructions)",
+      0
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe (conversing about Sam Moore and John Lin chatting over coffee at Hobbs Cafe about Klaus\u2019s resident-centered redevelopment research, Sam\u2019s naval-history stories and the importance of confirming messages are understood, John\u2019s medication counseling approach, and hoping Mei joins them.)",
+      19
+    ],
+    [
+      "Helping customers at the pharmacy counter (on the way to Greet customers and ask how he can help)",
+      0
+    ],
+    [
+      "Helping customers at the pharmacy counter (conversing about Klaus Mueller and John Lin discussing Klaus\u2019s research on rent, displacement, and residents\u2019 experiences, alongside John\u2019s work helping pharmacy customers understand medication, and how careful listening, inviting questions, checking understanding, and making time for follow-up support people.)",
+      25
+    ],
+    [
+      "Helping customers at the pharmacy counter (Listen to medication questions and concerns)",
+      35
+    ],
+    [
+      "Helping customers at the pharmacy counter (on the way to Review prescriptions and customer information)",
+      0
+    ],
+    [
+      "Helping customers at the pharmacy counter (conversing about Tom Moreno and John Lin discussing their busy shifts at the grocery and pharmacy counters, Tom\u2019s pear order and a drink removed over safety concerns, and John\u2019s hope to meet Mei at Hobbs Cafe during a break)",
+      6
+    ],
+    [
+      "Helping customers at the pharmacy counter (Prepare and dispense medications)",
+      55
+    ],
+    [
+      "Helping customers at the pharmacy counter (Explain medication use and answer questions)",
+      40
+    ],
+    [
+      "Helping customers at the pharmacy counter (Process purchases and insurance details)",
+      20
+    ],
+    [
+      "Helping customers at the pharmacy counter (Organize the counter and restock supplies)",
+      4
+    ],
+    [
+      "Traveling home (on the way to Traveling hom)",
+      47
+    ],
+    [
+      "Traveling home (conversing about Mei Lin and John Lin catching up after his trip home and discussing how she is revising her research paper to ensure her claims accurately reflect the evidence in her sources)",
+      15
+    ],
+    [
+      "having dinner with his family (Set the table and get dinner ready)",
+      10
+    ],
+    [
+      "having dinner with his family (Eat dinner with Mei and Eddy)",
+      40
+    ],
+    [
+      "having dinner with his family (Clear the table and tidy up)",
+      10
+    ],
+    [
+      "Taking online classes on medications and treatments (Review current medications and treatments)",
+      20
+    ],
+    [
+      "Taking online classes on medications and treatments (Study new medication information)",
+      25
+    ],
+    [
+      "Taking online classes on medications and treatments (Take notes and summarize key points)",
+      10
+    ],
+    [
+      "Taking online classes on medications and treatments (Review notes and plan follow-up study)",
+      5
+    ],
+    [
+      "Relaxing and preparing for bed",
+      120
+    ],
+    [
+      "Sleeping",
+      120
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      5
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      3
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      34
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      -15
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast with Mei and Eddy",
+      60
+    ],
+    [
+      "Spending time with family and getting ready for work",
+      60
+    ],
+    [
+      "Traveling to Willow Market and Pharmacy",
+      60
+    ],
+    [
+      "Opening the pharmacy counter and helping customers",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter",
+      60
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter",
+      240
+    ],
+    [
+      "Traveling home",
+      60
+    ],
+    [
+      "having dinner with his family",
+      60
+    ],
+    [
+      "Taking online classes on medications and treatments",
+      60
+    ],
+    [
+      "Relaxing and preparing for bed",
+      120
+    ],
+    [
+      "Sleeping",
+      120
+    ]
+  ],
+  "act_address": "the Ville:Lin family's house:common room:common room table",
+  "act_start_time": "February 13, 2023, 17:49:00",
+  "act_duration": 40,
+  "act_description": "having dinner with his family (Eat dinner with Mei and Eddy)",
+  "act_pronunciatio": "\ud83c\udf7d\ufe0f\ud83d\udc65",
+  "act_event": [
+    "John Lin",
+    "John Lin",
+    "is"
+  ],
+  "act_obj_description": "being used",
+  "act_obj_pronunciatio": "\ud83d\udee0\ufe0f",
+  "act_obj_event": [
+    "common room table",
+    "common room table",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Mei Lin": 452,
+    "Tom Moreno": -568,
+    "Ayesha Khan": -1246,
+    "Isabella Rodriguez": -1090,
+    "Sam Moore": -886,
+    "Klaus Mueller": -706
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

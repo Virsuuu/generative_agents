@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi, Sam! Enjoying your reading? Can I get you anything while you\u2019re here?"
+        ],
+        [
+          "Sam Moore",
+          "I am, thanks, Isabella. A fresh coffee would be lovely when you have a moment\u2014no rush, I can see you\u2019re busy."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Of course, Sam\u2014I\u2019ll bring you a fresh coffee right over. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading Hamlet. The wordplay still gets me, but I\u2019ve been thinking about how his wit might be a shield for his grief and fear. It\u2019s a fine book to revisit over coffee."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a thoughtful way to read him, Sam. His wit does seem to cover a lot of pain. I\u2019ll bring your coffee right over\u2014what part of Hamlet has you thinking about that today?"
+        ],
+        [
+          "Sam Moore",
+          "The \u201cTo be, or not to be\u201d soliloquy, mostly. Beneath all that clever wordplay, he sounds frightened and uncertain\u2014like he\u2019s trying to joke his way around what hurts. A young friend of mine made me see it that way. What do you think: does Hamlet ever let Horatio see the real weight of it?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think he does, especially near the end, when he trusts Horatio with the story and asks him to live on and tell it. Maybe that\u2019s when the wit finally gives way to something more honest. Your young friend sounds like they offered you a thoughtful perspective\u2014what did they notice in Hamlet that stayed with you?"
+        ],
+        [
+          "Sam Moore",
+          "She noticed that his jokes and wordplay seem to hide his grief and his fear of acting. And she thought Horatio might have helped him open up sooner, since he was the one Hamlet trusted at the end. It gave me a new way to look at the play\u2014thank you for asking, Isabella."
+        ],
+        [
+          "Isabella Rodriguez",
+          "I can see why that stayed with you. It\u2019s wonderful when someone helps you notice a new side of a play. Would you and your friend talk about Hamlet often?"
+        ],
+        [
+          "Sam Moore",
+          "We do, when we get the chance. Her way of reading Hamlet has given me plenty to think about\u2014good company and a good book can both surprise you. Do you enjoy Shakespeare yourself, Isabella?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I do, though I\u2019m more of an occasional reader. I love hearing how a play can reveal something new through conversation. Is there another passage you and your friend especially enjoy discussing?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve always liked \u201cThe readiness is all.\u201d It sounds like Hamlet has finally made peace with uncertainty, though I wonder whether he truly believes it. My friend and I come back to that line often. Is there a Shakespeare passage you especially enjoy?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ve always liked \u201cIf music be the food of love, play on\u201d\u2014it\u2019s such a lovely way to begin a thought about longing. But \u201cThe readiness is all\u201d is a powerful line, too. Do you think Hamlet has truly found peace by then?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m not sure he\u2019s found peace so much as learned to accept what he can\u2019t control. At sea, you learn readiness doesn\u2019t mean you aren\u2019t afraid\u2014it means you face what comes with your shipmates beside you. Perhaps Hamlet reaches something like that at last. What do you think?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That makes sense, Sam. Readiness doesn\u2019t have to mean the fear disappears\u2014having someone you trust beside you can make facing it possible. Maybe Horatio gives Hamlet that kind of company, even if he can\u2019t take away the uncertainty. Would you say your time at sea changed how you read their friendship?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, you learn that trust is built in the small moments\u2014someone keeping watch, lending a hand, or simply staying beside you when the weather turns. That\u2019s why Horatio\u2019s loyalty feels so important to me; he may not quiet Hamlet\u2019s fears, but he gives him someone to face them with. Have you ever had a friendship that changed how you understood a story?"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        79,
+        26
+      ],
+      "pronunciatio": "\u2615",
+      "description": "Studying physics at Hobbs Cafe (Take a short break) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        131,
+        46
+      ],
+      "pronunciatio": "\ud83d\udcdd",
+      "description": "Writing and organizing notes for the research paper (Write paper notes and key arguments) @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Ayesha Khan discussing how language in Hamlet reveals inner conflict, especially how Ophelia\u2019s songs and flowers express grief and agency while the court interprets her, and how Gertrude\u2019s compassionate description both humanizes and idealizes her. @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hi, Ayesha! I remember your thoughts about how Hamlet\u2019s layered language reveals his inner conflict really intrigued me. Would you tell me a little more about that while you\u2019re taking a break?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m especially interested in how Hamlet uses wordplay to keep people guessing\u2014his public speeches can disguise what he really thinks, while his soliloquies let us hear more of his doubts and grief. Ophelia\u2019s language shifts in a striking way, too, which makes me wonder how much her changing speech reflects what she\u2019s going through. What do you find most interesting about it?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m fascinated by that contrast between Hamlet\u2019s public wordplay and the more direct doubts in his soliloquies\u2014it feels almost like two different voices, each revealing something the other hides. And Ophelia\u2019s changing speech makes me wonder whether the shifts show her losing control or expressing things she couldn\u2019t say before. Which moment in the play brings that change through most clearly for you?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the change is clearest in the mad scene, especially when Ophelia hands out flowers and sings. Earlier, she\u2019s careful and restrained around Hamlet and the court; now her fragmented songs and symbolic remarks let grief and anger surface in ways she couldn\u2019t express directly before. It\u2019s hard to tell whether she\u2019s losing control or finding a voice\u2014or both. What do you think?"
+        ],
+        [
+          "Eddy Lin",
+          "I can see why you read it as both\u2014her songs seem to let feelings emerge that she had to keep hidden before, even as their fragments suggest how overwhelmed she is. The flowers make that voice feel especially vivid, since each one seems to carry meaning she can\u2019t quite say outright. Do you think the scene invites us to understand her, or does it leave her deliberately difficult to interpret?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it invites us to understand her emotionally, even if we can\u2019t pin down every meaning. The flowers and songs give us glimpses of her grief and anger, but the court\u2019s reactions\u2014and the fact that others interpret her for us\u2014keep her partly out of reach. That tension makes the scene feel both intimate and unsettling. Do you think the play gives Ophelia enough space to speak for herself?"
+        ],
+        [
+          "Eddy Lin",
+          "That\u2019s a good question. The mad scene gives Ophelia a vivid, distinctive voice, but it\u2019s brief, and the court often treats her words as clues to interpret rather than listening to her on her own terms. I wonder if the play lets us hear her feelings while still limiting how fully we can know her. Do you think her songs give her more agency than her earlier, more restrained scenes?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think they do give her more agency, though it\u2019s complicated. In the mad scene, she chooses what to sing and which flowers to offer, so she can express grief and anger in ways she couldn\u2019t earlier. But the court still turns her words into evidence to interpret, rather than simply listening to her. Maybe that tension is what makes the scene so powerful. Do you think Shakespeare wants us to hear her more clearly than the characters around her do?"
+        ],
+        [
+          "Eddy Lin",
+          "I think so, at least emotionally. The songs let us hear the grief and anger beneath the court\u2019s attempts to decode her, though they don\u2019t make her feelings completely transparent. That gap may be Shakespeare\u2019s way of asking us to listen more carefully than the characters do. Do you think the audience\u2019s sympathy for Ophelia changes how we interpret the court\u2019s reactions to her?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does. When we sympathize with Ophelia, the court\u2019s attempts to interpret her songs can feel less like concern and more like turning her pain into evidence for their own purposes. We may also notice how rarely anyone truly listens to her. Does that make you see the court\u2019s concern as sincere, or mostly self-serving?"
+        ],
+        [
+          "Eddy Lin",
+          "I think the court\u2019s concern may be mixed, but it often feels more self-serving than truly attentive. They notice Ophelia\u2019s distress, yet seem quick to use her words to explain Hamlet or the political situation instead of asking what she needs. That makes the audience\u2019s sympathy feel important\u2014we\u2019re invited to listen to her as a person, not just interpret her. Is there anyone in the court you think comes closest to genuinely hearing her?"
+        ],
+        [
+          "Ayesha Khan",
+          "Perhaps Laertes comes closest, since he reacts to Ophelia\u2019s suffering as his sister\u2019s pain rather than just a clue about Hamlet or the court. But even he can\u2019t fully hear her on her own terms; his grief quickly becomes tied to revenge. Gertrude shows real sorrow too, especially in her description of Ophelia\u2019s death, though she has little direct exchange with her. Maybe Shakespeare gives us flashes of genuine care without letting anyone truly reach her. Who do you think comes closest?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019d say Laertes comes closest in the moment, because he responds to Ophelia as someone he loves rather than as a puzzle to solve. But as you say, his grief is soon pulled into revenge, so he doesn\u2019t quite make space for her own voice. Gertrude\u2019s description of Ophelia\u2019s death feels deeply compassionate, though it comes too late for a real exchange. Maybe those brief moments of care make the absence of sustained listening even more striking. Do you think Gertrude\u2019s account gives Ophelia a kind of dignity the court denied her while she was alive?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does give her a kind of dignity: Gertrude describes Ophelia with tenderness and attention to the beauty of the scene, rather than treating her only as a political clue. But it\u2019s bittersweet, because Ophelia can\u2019t speak for herself in that account, and her death is turned into a poetic image. Do you think Gertrude\u2019s compassion changes how we remember Ophelia, or does it still leave her voice at a distance?"
+        ],
+        [
+          "Eddy Lin",
+          "I think Gertrude\u2019s compassion changes how we remember Ophelia by making us see her tenderness and humanity, not just her suffering or what she represents to the court. But because we hear about her through Gertrude, her voice remains at a distance. That bittersweetness feels important: we\u2019re asked to mourn Ophelia while noticing how little space she was given to speak for herself. Do you think the beauty of Gertrude\u2019s description helps us remember Ophelia as a person, or risks turning her into an idealized image?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does both. Gertrude\u2019s vivid details make Ophelia feel tender and particular, but the beauty of the description can also turn her death into an idealized image, leaving her own thoughts out of reach. Maybe that tension is why it feels so moving: we\u2019re invited to remember her as a person while noticing how often others shape her story for her. How do you read that balance?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Ayesha Khan discussing how language in Hamlet reveals inner conflict, especially how Ophelia\u2019s songs and flowers express grief and agency while the court interprets her, and how Gertrude\u2019s compassionate description both humanizes and idealizes her. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hi, Ayesha! I remember your thoughts about how Hamlet\u2019s layered language reveals his inner conflict really intrigued me. Would you tell me a little more about that while you\u2019re taking a break?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m especially interested in how Hamlet uses wordplay to keep people guessing\u2014his public speeches can disguise what he really thinks, while his soliloquies let us hear more of his doubts and grief. Ophelia\u2019s language shifts in a striking way, too, which makes me wonder how much her changing speech reflects what she\u2019s going through. What do you find most interesting about it?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m fascinated by that contrast between Hamlet\u2019s public wordplay and the more direct doubts in his soliloquies\u2014it feels almost like two different voices, each revealing something the other hides. And Ophelia\u2019s changing speech makes me wonder whether the shifts show her losing control or expressing things she couldn\u2019t say before. Which moment in the play brings that change through most clearly for you?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the change is clearest in the mad scene, especially when Ophelia hands out flowers and sings. Earlier, she\u2019s careful and restrained around Hamlet and the court; now her fragmented songs and symbolic remarks let grief and anger surface in ways she couldn\u2019t express directly before. It\u2019s hard to tell whether she\u2019s losing control or finding a voice\u2014or both. What do you think?"
+        ],
+        [
+          "Eddy Lin",
+          "I can see why you read it as both\u2014her songs seem to let feelings emerge that she had to keep hidden before, even as their fragments suggest how overwhelmed she is. The flowers make that voice feel especially vivid, since each one seems to carry meaning she can\u2019t quite say outright. Do you think the scene invites us to understand her, or does it leave her deliberately difficult to interpret?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it invites us to understand her emotionally, even if we can\u2019t pin down every meaning. The flowers and songs give us glimpses of her grief and anger, but the court\u2019s reactions\u2014and the fact that others interpret her for us\u2014keep her partly out of reach. That tension makes the scene feel both intimate and unsettling. Do you think the play gives Ophelia enough space to speak for herself?"
+        ],
+        [
+          "Eddy Lin",
+          "That\u2019s a good question. The mad scene gives Ophelia a vivid, distinctive voice, but it\u2019s brief, and the court often treats her words as clues to interpret rather than listening to her on her own terms. I wonder if the play lets us hear her feelings while still limiting how fully we can know her. Do you think her songs give her more agency than her earlier, more restrained scenes?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think they do give her more agency, though it\u2019s complicated. In the mad scene, she chooses what to sing and which flowers to offer, so she can express grief and anger in ways she couldn\u2019t earlier. But the court still turns her words into evidence to interpret, rather than simply listening to her. Maybe that tension is what makes the scene so powerful. Do you think Shakespeare wants us to hear her more clearly than the characters around her do?"
+        ],
+        [
+          "Eddy Lin",
+          "I think so, at least emotionally. The songs let us hear the grief and anger beneath the court\u2019s attempts to decode her, though they don\u2019t make her feelings completely transparent. That gap may be Shakespeare\u2019s way of asking us to listen more carefully than the characters do. Do you think the audience\u2019s sympathy for Ophelia changes how we interpret the court\u2019s reactions to her?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does. When we sympathize with Ophelia, the court\u2019s attempts to interpret her songs can feel less like concern and more like turning her pain into evidence for their own purposes. We may also notice how rarely anyone truly listens to her. Does that make you see the court\u2019s concern as sincere, or mostly self-serving?"
+        ],
+        [
+          "Eddy Lin",
+          "I think the court\u2019s concern may be mixed, but it often feels more self-serving than truly attentive. They notice Ophelia\u2019s distress, yet seem quick to use her words to explain Hamlet or the political situation instead of asking what she needs. That makes the audience\u2019s sympathy feel important\u2014we\u2019re invited to listen to her as a person, not just interpret her. Is there anyone in the court you think comes closest to genuinely hearing her?"
+        ],
+        [
+          "Ayesha Khan",
+          "Perhaps Laertes comes closest, since he reacts to Ophelia\u2019s suffering as his sister\u2019s pain rather than just a clue about Hamlet or the court. But even he can\u2019t fully hear her on her own terms; his grief quickly becomes tied to revenge. Gertrude shows real sorrow too, especially in her description of Ophelia\u2019s death, though she has little direct exchange with her. Maybe Shakespeare gives us flashes of genuine care without letting anyone truly reach her. Who do you think comes closest?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019d say Laertes comes closest in the moment, because he responds to Ophelia as someone he loves rather than as a puzzle to solve. But as you say, his grief is soon pulled into revenge, so he doesn\u2019t quite make space for her own voice. Gertrude\u2019s description of Ophelia\u2019s death feels deeply compassionate, though it comes too late for a real exchange. Maybe those brief moments of care make the absence of sustained listening even more striking. Do you think Gertrude\u2019s account gives Ophelia a kind of dignity the court denied her while she was alive?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does give her a kind of dignity: Gertrude describes Ophelia with tenderness and attention to the beauty of the scene, rather than treating her only as a political clue. But it\u2019s bittersweet, because Ophelia can\u2019t speak for herself in that account, and her death is turned into a poetic image. Do you think Gertrude\u2019s compassion changes how we remember Ophelia, or does it still leave her voice at a distance?"
+        ],
+        [
+          "Eddy Lin",
+          "I think Gertrude\u2019s compassion changes how we remember Ophelia by making us see her tenderness and humanity, not just her suffering or what she represents to the court. But because we hear about her through Gertrude, her voice remains at a distance. That bittersweetness feels important: we\u2019re asked to mourn Ophelia while noticing how little space she was given to speak for herself. Do you think the beauty of Gertrude\u2019s description helps us remember Ophelia as a person, or risks turning her into an idealized image?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does both. Gertrude\u2019s vivid details make Ophelia feel tender and particular, but the beauty of the description can also turn her death into an idealized image, leaving her own thoughts out of reach. Maybe that tension is why it feels so moving: we\u2019re invited to remember her as a person while noticing how often others shape her story for her. How do you read that balance?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        88,
+        32
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f",
+      "description": "Taking a break and having lunch (Eat lunch) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi, Sam! Enjoying your reading? Can I get you anything while you\u2019re here?"
+        ],
+        [
+          "Sam Moore",
+          "I am, thanks, Isabella. A fresh coffee would be lovely when you have a moment\u2014no rush, I can see you\u2019re busy."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Of course, Sam\u2014I\u2019ll bring you a fresh coffee right over. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading Hamlet. The wordplay still gets me, but I\u2019ve been thinking about how his wit might be a shield for his grief and fear. It\u2019s a fine book to revisit over coffee."
+        ],
+        [
+          "Isabella Rodriguez",
+          "That\u2019s a thoughtful way to read him, Sam. His wit does seem to cover a lot of pain. I\u2019ll bring your coffee right over\u2014what part of Hamlet has you thinking about that today?"
+        ],
+        [
+          "Sam Moore",
+          "The \u201cTo be, or not to be\u201d soliloquy, mostly. Beneath all that clever wordplay, he sounds frightened and uncertain\u2014like he\u2019s trying to joke his way around what hurts. A young friend of mine made me see it that way. What do you think: does Hamlet ever let Horatio see the real weight of it?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think he does, especially near the end, when he trusts Horatio with the story and asks him to live on and tell it. Maybe that\u2019s when the wit finally gives way to something more honest. Your young friend sounds like they offered you a thoughtful perspective\u2014what did they notice in Hamlet that stayed with you?"
+        ],
+        [
+          "Sam Moore",
+          "She noticed that his jokes and wordplay seem to hide his grief and his fear of acting. And she thought Horatio might have helped him open up sooner, since he was the one Hamlet trusted at the end. It gave me a new way to look at the play\u2014thank you for asking, Isabella."
+        ],
+        [
+          "Isabella Rodriguez",
+          "I can see why that stayed with you. It\u2019s wonderful when someone helps you notice a new side of a play. Would you and your friend talk about Hamlet often?"
+        ],
+        [
+          "Sam Moore",
+          "We do, when we get the chance. Her way of reading Hamlet has given me plenty to think about\u2014good company and a good book can both surprise you. Do you enjoy Shakespeare yourself, Isabella?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I do, though I\u2019m more of an occasional reader. I love hearing how a play can reveal something new through conversation. Is there another passage you and your friend especially enjoy discussing?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve always liked \u201cThe readiness is all.\u201d It sounds like Hamlet has finally made peace with uncertainty, though I wonder whether he truly believes it. My friend and I come back to that line often. Is there a Shakespeare passage you especially enjoy?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ve always liked \u201cIf music be the food of love, play on\u201d\u2014it\u2019s such a lovely way to begin a thought about longing. But \u201cThe readiness is all\u201d is a powerful line, too. Do you think Hamlet has truly found peace by then?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m not sure he\u2019s found peace so much as learned to accept what he can\u2019t control. At sea, you learn readiness doesn\u2019t mean you aren\u2019t afraid\u2014it means you face what comes with your shipmates beside you. Perhaps Hamlet reaches something like that at last. What do you think?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "That makes sense, Sam. Readiness doesn\u2019t have to mean the fear disappears\u2014having someone you trust beside you can make facing it possible. Maybe Horatio gives Hamlet that kind of company, even if he can\u2019t take away the uncertainty. Would you say your time at sea changed how you read their friendship?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, you learn that trust is built in the small moments\u2014someone keeping watch, lending a hand, or simply staying beside you when the weather turns. That\u2019s why Horatio\u2019s loyalty feels so important to me; he may not quiet Hamlet\u2019s fears, but he gives him someone to face them with. Have you ever had a friendship that changed how you understood a story?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        113,
+        29
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f",
+      "description": "Having lunch (Eat lunch) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        51
+      ],
+      "pronunciatio": "\ud83d\udc42\ud83d\udc8a",
+      "description": "Helping customers at the pharmacy counter (Listen to medication questions and review customer needs) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        88,
+        46
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83d\udcb3",
+      "description": "Helping customers at the grocery counter and managing store operations (Handle checkout and payment transactions) (Scan groceries and assist with checkout) @ the Ville:The Willows Market and Pharmacy:store:grocery store counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:48:20"
+  }
+}

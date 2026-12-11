@@ -1,0 +1,355 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    119,
+    24
+  ],
+  "daily_plan_req": "Maria Lopez spends at least 6 hours a day Twitch streaming or gaming. Maria Lopez would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "Maria Lopez",
+  "first_name": "Maria",
+  "last_name": "Lopez",
+  "age": 21,
+  "innate": "energetic, enthusiastic, inquisitive",
+  "learned": "Maria Lopez is a student at Oak Hill College studying physics and a part time Twitch game streamer who loves to connect with people and explore new ideas.",
+  "currently": "Maria Lopez is working on her physics degree and streaming games on Twitch to make some extra money. She visits Hobbs Cafe for studying and eating just about everyday.",
+  "lifestyle": "Maria Lopez goes to bed around midnight, awakes up around 10am, eats dinner around 7pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maria Lopez's room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 53,
+  "importance_ele_n": 96,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 10:00 am",
+    "10:00 am\u201310:30 am: Wake up, get ready, and have breakfast",
+    "10:30 am\u201312:30 pm: Study physics at Hobbs Cafe",
+    "12:30 pm\u20131:00 pm: Lunch break",
+    "1:00 pm\u20134:00 pm: Twitch stream and gaming",
+    "4:00 pm\u20136:00 pm: Work on physics coursework",
+    "6:00 pm\u20137:00 pm: Twitch stream and gaming",
+    "7:00 pm\u20138:00 pm: Dinner",
+    "8:00 pm\u201311:00 pm: Twitch stream and gaming",
+    "11:00 pm\u201312:00 am: Wind down and get ready for bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      600
+    ],
+    [
+      "Waking up, getting ready, and having breakfast",
+      60
+    ],
+    [
+      "Studying physics at Hobbs Cafe (on the way to Travel to Hobbs Cafe and settle in)",
+      0
+    ],
+    [
+      "Studying physics at Hobbs Cafe (conversing about Maria Lopez and Ayesha Khan sharing their plans for classes, studying at Hobbs Cafe and the library, streaming games, and Ayesha\u2019s thesis on language in Shakespeare\u2019s plays)",
+      6
+    ],
+    [
+      "Studying physics at Hobbs Cafe (Review physics notes and concepts)",
+      25
+    ],
+    [
+      "Studying physics at Hobbs Cafe (on the way to Work through physics problems)",
+      0
+    ],
+    [
+      "Studying physics at Hobbs Cafe (conversing about Maria Lopez and Klaus Mueller discussing her physics studies and his paper on gentrification\u2019s effects on low-income communities, including how he can respectfully seek voluntary perspectives from longtime residents and newcomers.)",
+      15
+    ],
+    [
+      "Studying physics at Hobbs Cafe (Take a short break)",
+      5
+    ],
+    [
+      "Studying physics at Hobbs Cafe (on the way to Continue problem solving and check answers)",
+      0
+    ],
+    [
+      "Studying physics at Hobbs Cafe (conversing about Maria Lopez and Isabella Rodriguez discussing Hamlet\u2019s wit as a way to conceal and reveal his grief while catching up during Isabella\u2019s busy shift and Maria\u2019s physics-study break)",
+      6
+    ],
+    [
+      "Studying physics at Hobbs Cafe (Pack up and return)",
+      5
+    ],
+    [
+      "Twitch streaming and gaming (Set up stream and choose a game)",
+      15
+    ],
+    [
+      "Twitch streaming and gaming (on the way to Set up stream and check game and audio)",
+      0
+    ],
+    [
+      "Twitch streaming and gaming (conversing about Wolfgang Schulz and Maria Lopez discussing their chemistry and physics exam preparation, sharing step-by-step problem-solving tips for equilibrium and buffer calculations and inclined-plane problems with friction, and planning to compare notes after lunch.)",
+      18
+    ],
+    [
+      "Twitch streaming and gaming (on the way to Stream gameplay and greet chat)",
+      27
+    ],
+    [
+      "Twitch streaming and gaming (conversing about Maria Lopez and Eddy Lin chatting about meeting for a walk to Hobbs Cafe, Maria\u2019s Minecraft stream and builds, and Eddy\u2019s composition blending classical counterpoint, jazz harmony, and ambient textures.)",
+      15
+    ],
+    [
+      "Twitch streaming and gaming (Stream gameplay and interact with chat) (Take a short break and check chat)",
+      5
+    ],
+    [
+      "Twitch streaming and gaming (Stream gameplay and interact with chat) (Stream gameplay and interact with viewers)",
+      40
+    ],
+    [
+      "Twitch streaming and gaming (Stream gameplay and interact with chat) (Take a short break and stretch)",
+      5
+    ],
+    [
+      "Twitch streaming and gaming (Stream gameplay and interact with chat) (Stream gameplay and wrap up with chat)",
+      25
+    ],
+    [
+      "Twitch streaming and gaming (Take a brief break and check messages)",
+      10
+    ],
+    [
+      "Twitch streaming and gaming (Continue streaming and engage with viewers)",
+      30
+    ],
+    [
+      "Twitch streaming and gaming (Wrap up stream and save highlights)",
+      5
+    ],
+    [
+      "working on physics coursework (Review lecture notes and identify key concepts)",
+      20
+    ],
+    [
+      "working on physics coursework (on the way to Work through assigned physics problems)",
+      50
+    ],
+    [
+      "working on physics coursework (on the way to conversing about Maria Lopez and Ayesha Khan discussing Ayesha\u2019s thesis on Ophelia\u2019s songs, flowers, grief, agency, and Gertrude\u2019s account, while working through Maria\u2019s inclined-plane friction problem.)",
+      0
+    ],
+    [
+      "working on physics coursework (conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s gentrification paper and search for varied sources, Maria\u2019s inclined-plane physics problem involving friction, and plans to compare notes after dinner)",
+      18
+    ],
+    [
+      "working on physics coursework (conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s gentrification paper and search for varied sources, Maria\u2019s inclined-plane physics problem involving friction, and plans to compare notes after dinner)  ",
+      0
+    ],
+    [
+      "working on physics coursework (conversing about Maria Lopez and Ayesha Khan discussing Ayesha\u2019s thesis on Ophelia\u2019s songs, flowers, grief, agency, and Gertrude\u2019s account, while working through Maria\u2019s inclined-plane friction problem.)  ",
+      24
+    ],
+    [
+      "working on physics coursework (Check calculations and revisit difficult problems)  ",
+      25
+    ],
+    [
+      "working on physics coursework (Complete coursework write-up)  ",
+      20
+    ],
+    [
+      "working on physics coursework (Organize notes and record next steps)  ",
+      5
+    ],
+    [
+      "Twitch streaming and gaming",
+      28
+    ],
+    [
+      "Having dinner (Choose or prepare dinner)",
+      10
+    ],
+    [
+      "Having dinner (Eat dinner)",
+      40
+    ],
+    [
+      "Having dinner (Clear dishes and tidy up)",
+      10
+    ],
+    [
+      "Twitch streaming and gaming",
+      180
+    ],
+    [
+      "Winding down and getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      4
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      35
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      19
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      -15
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      -24
+    ],
+    [
+      "sleeping",
+      14
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      600
+    ],
+    [
+      "Waking up, getting ready, and having breakfast",
+      60
+    ],
+    [
+      "Studying physics at Hobbs Cafe",
+      120
+    ],
+    [
+      "Twitch streaming and gaming",
+      180
+    ],
+    [
+      "working on physics coursework",
+      120
+    ],
+    [
+      "Twitch streaming and gaming",
+      60
+    ],
+    [
+      "Having dinner",
+      60
+    ],
+    [
+      "Twitch streaming and gaming",
+      180
+    ],
+    [
+      "Winding down and getting ready for bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Oak Hill College:library:library table",
+  "act_start_time": "February 13, 2023, 17:56:00",
+  "act_duration": 5,
+  "act_description": "working on physics coursework (Organize notes and record next steps)  ",
+  "act_pronunciatio": "\ud83d\udcdd\u2705",
+  "act_event": [
+    "Maria Lopez",
+    "Maria Lopez",
+    "is"
+  ],
+  "act_obj_description": "being used",
+  "act_obj_pronunciatio": "\ud83d\udee0\ufe0f",
+  "act_obj_event": [
+    "library table",
+    "library table",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Ayesha Khan": 97,
+    "Klaus Mueller": 206,
+    "Isabella Rodriguez": -1385,
+    "Wolfgang Schulz": -1241,
+    "Eddy Lin": -1031
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Isabella Rodriguez discussing Ophelia\u2019s flowers and grief, how the court misreads her signals, and the importance of listening without judgment and offering steady companionship. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Morning, Isabella. Looks like you\u2019re keeping the caf\u00e9 afloat! I was just talking with Ayesha about Ophelia\u2019s flowers and how careful listening matters when a signal is unclear\u2014rather like at sea. When you get a quiet moment, I\u2019d love to hear what you make of it. No rush."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Morning, Sam! I\u2019m glad you and Ayesha are thinking about that. Ophelia\u2019s flowers feel like signals people are tempted to decode too quickly; maybe the kindest thing is to listen closely without deciding we know everything she means. What did you and Ayesha make of them?"
+        ],
+        [
+          "Sam Moore",
+          "Ayesha and I thought the rue might carry grief, blame, or both\u2014but the play doesn\u2019t give us a clear chart to its meaning. At sea, you learn to check an uncertain signal before acting on it. Perhaps we can honor Ophelia\u2019s grief without pretending we know exactly what she intended. What do you think the court hears in her flowers?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think the court hears what it can fit into its own story\u2014perhaps a sign of madness or a puzzle to solve\u2014rather than pausing to hear Ophelia\u2019s grief on its own terms. It\u2019s a little like treating a signal as noise because you haven\u2019t learned how to listen for it. Do you think anyone in the court truly hears her?"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a hard question. Gertrude seems to notice Ophelia\u2019s suffering, but even she may not grasp what Ophelia is trying to express. The others are too busy fitting her into their own explanations. At sea, you learn that noticing a signal isn\u2019t the same as understanding it\u2014you have to stay and listen. Do you think Gertrude comes closest?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think Gertrude comes closest\u2014she seems to recognize Ophelia\u2019s suffering, even if she can\u2019t fully understand what Ophelia is trying to say. Perhaps noticing is a beginning, but she would need to stay with Ophelia\u2019s words instead of fitting them into the court\u2019s story. What do you think listening more closely would have looked like?"
+        ],
+        [
+          "Sam Moore",
+          "Maybe it would have meant giving her room to speak\u2014or even to be silent\u2014without turning every flower into evidence for the court\u2019s story. A good watchmate checks the signal, then listens for the reply; you don\u2019t steer by your guess alone. Gertrude might have asked what Ophelia wanted to share and stayed with her answer. Do you think Ophelia would have trusted anyone enough to answer?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Maybe, if someone had shown her they could listen without judging or rushing to explain her. But we can\u2019t know for sure\u2014and perhaps making room for her answer, or her silence, would have mattered most. Do you think the court could have offered her that kind of safety?"
+        ],
+        [
+          "Sam Moore",
+          "I doubt the court could have offered much safety\u2014not while everyone was watching her as a problem to explain. Someone might have made a little room by setting aside their own theories and staying beside her, without demanding an answer. At sea, trust is built that way too: you show up, listen, and don\u2019t pretend you know what the other person needs. Who do you think might have been able to do that for Ophelia?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Perhaps Gertrude, if she could have stepped away from the court\u2019s suspicions and simply stayed with Ophelia. Horatio might have offered that kind of steady presence too, though we don\u2019t see them share much. It\u2019s hard to know who she would have trusted\u2014but showing up without demanding an explanation might have been a start. Who do you think could have made that room for her?"
+        ],
+        [
+          "Sam Moore",
+          "Gertrude seems the likeliest, though Horatio\u2019s steady nature might have helped if he\u2019d been given the chance. I once had a shipmate who knew when to sit beside a man in silence instead of pressing him for answers. Sometimes that\u2019s the room someone needs. Do you think the play leaves us wondering because Ophelia never gets that kind of companion?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think so. The play leaves us wondering because Ophelia\u2019s inner life is so often interpreted by others, rather than met with the steady companionship she might have needed. We can\u2019t know what she would have shared, but that absence makes us feel how much listening and simply staying beside someone can matter. Your shipmate sounds like he understood that well."
+        ],
+        [
+          "Sam Moore",
+          "He did. He knew silence wasn\u2019t an empty space to fill; sometimes it was a way of standing watch beside someone. Ophelia\u2019s story makes me wonder how differently things might have gone if someone had simply stayed with her. Do you think Shakespeare wants us to feel that absence?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think Shakespeare does want us to feel that absence. We\u2019re left with Ophelia\u2019s songs and flowers, but so little space where someone simply listens to her. Maybe that leaves us asking what care might have looked like\u2014not to claim we know what she needed, but to notice how much it matters to stay beside someone. Your shipmate\u2019s way of standing watch feels like a powerful kind of care."
+        ],
+        [
+          "Sam Moore",
+          "Well said, Isabella. Standing watch doesn\u2019t mean you can solve another person\u2019s troubles; it means they don\u2019t have to face the dark alone. Perhaps Shakespeare leaves us with that question because the audience, unlike the court, can choose to listen. What do you think we should carry away from Ophelia\u2019s story?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think we should carry away the importance of listening without turning someone\u2019s pain into a puzzle to solve. We may not be able to fix what they\u2019re facing, but we can make sure they don\u2019t have to face it alone. Your stories from the sea seem to hold that lesson too\u2014what do you think helps someone feel truly heard?"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        127,
+        54
+      ],
+      "pronunciatio": "\u2615\ud83d\udcf1",
+      "description": "Twitch streaming and gaming (Take a brief break and check messages) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        131,
+        46
+      ],
+      "pronunciatio": "\ud83d\udc65\ud83c\udfea",
+      "description": "Writing a draft section of the paper, considering different perspectives (Consider perspectives of newcomers and local businesses) @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Eddy Lin discussing how to listen carefully to Ophelia\u2019s songs and flowers without claiming certainty about their meanings, while considering the court\u2019s interpretations, Gertrude\u2019s compassionate yet idealizing account of her death, and the limits and traces of Ophelia\u2019s agency. @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Eddy! Mind if I join you? I\u2019ve been thinking about our discussion of Ophelia\u2019s songs and flowers\u2014how do you think we can listen to them without assuming we know exactly what she means?"
+        ],
+        [
+          "Eddy Lin",
+          "Of course, join me! I think we can listen by paying close attention to what Ophelia actually says and does, while admitting that her songs and flowers may hold more than one meaning. We can notice how the court interprets her without treating those interpretations as the whole story. What part of her songs or flowers has stayed with you most?"
+        ],
+        [
+          "Ayesha Khan",
+          "The rue has stayed with me. It can suggest sorrow or repentance, but Ophelia never gives us a neat explanation of what it means to her. I like the idea of noticing those possibilities without turning them into certainty. Do you think the songs work the same way?"
+        ],
+        [
+          "Eddy Lin",
+          "I think they do. The songs\u2019 fragments and shifting meanings let us hear grief and anger, but they don\u2019t give us a single, certain explanation of what Ophelia feels. We can pay attention to the words and the way others react while leaving room for what we can\u2019t know. Is there a particular song that feels especially open to different readings to you?"
+        ],
+        [
+          "Ayesha Khan",
+          "The Valentine\u2019s Day song stands out to me. Its playful, almost familiar rhythm contrasts with its unsettling story of betrayal, which makes it hard to pin down whether Ophelia is joking, grieving, or exposing something painful. Maybe that tension is part of why we shouldn\u2019t settle on one reading."
+        ],
+        [
+          "Eddy Lin",
+          "That contrast really does keep the song unsettled: its familiar, almost teasing sound can make the betrayal feel even sharper. And because Ophelia doesn\u2019t explain it for us, we can notice those possibilities without deciding which one is definitive. Do you think the court hears the pain in the song, or mostly treats it as another sign of her madness?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the court mostly treats the song as evidence of her madness, though Gertrude\u2019s attention to Ophelia suggests some compassion. Still, they interpret her words for their own purposes rather than asking what pain she might be expressing. Do you think Gertrude comes closest to hearing her, even if her account idealizes Ophelia?"
+        ],
+        [
+          "Eddy Lin",
+          "I think Gertrude may come closest in that moment: she notices Ophelia\u2019s suffering and speaks with real tenderness. But she also turns Ophelia into a tragic, almost idealized figure, so even her compassion can\u2019t fully tell us what Ophelia herself meant. Maybe the scene asks us to hold both things in mind. What do you make of Gertrude\u2019s description of Ophelia\u2019s death?"
+        ],
+        [
+          "Ayesha Khan",
+          "Gertrude\u2019s description feels compassionate and beautiful, but that beauty also makes Ophelia seem almost passive\u2014carried along by the water, as if she belongs to the scene more than she acts within it. It honors her suffering while still filtering it through someone else\u2019s account. Maybe that tension is another reason to be careful about treating the description as the whole truth. Do you think Gertrude is trying to preserve Ophelia\u2019s dignity, or does the poetic language unintentionally soften what happened to her?"
+        ],
+        [
+          "Eddy Lin",
+          "I think she\u2019s trying to preserve Ophelia\u2019s dignity\u2014her tenderness makes Ophelia more than a court\u2019s diagnosis of madness. But the beautiful, flowing imagery can also soften the violence and leave Ophelia seeming acted upon rather than acting. Gertrude may mean to honor her, even if her account can\u2019t give us Ophelia\u2019s own perspective. What details in the description feel most like an act of care to you?"
+        ],
+        [
+          "Ayesha Khan",
+          "The care comes through in the attention to the flowers and the way Gertrude describes Ophelia\u2019s clothes spreading around her before she\u2019s submerged. It gives her a kind of tenderness and dignity, though, as you say, it also makes her seem carried along rather than able to act. Do you think that contrast makes Gertrude\u2019s account more moving, or more troubling?"
+        ],
+        [
+          "Eddy Lin",
+          "I think it\u2019s both. The tenderness of those details makes Gertrude\u2019s account moving, but the beauty can also make Ophelia\u2019s death feel like a scene to admire rather than a loss shaped by real suffering. That tension seems to ask us to appreciate Gertrude\u2019s care while remembering that her account is still not Ophelia\u2019s own. Do you think the poetic beauty helps us attend to Ophelia, or risks making her harder to see?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it can do both. The flowers and the care in Gertrude\u2019s words draw our attention to Ophelia, but the beauty also risks turning her suffering into something picturesque. Maybe we can let the description move us while still asking what it leaves out\u2014and remembering that we never hear Ophelia\u2019s own account of her death. Do you think the play gives us any way to recover her perspective?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m not sure the play lets us recover her perspective fully. We can listen closely to the fragments of her songs, the flowers she gives, and the moments when others react to her, while remembering that these are still filtered through the people around her. Maybe attending to what remains unresolved is a way of taking her seriously without claiming to speak for her. Do you think the play\u2019s silences around Ophelia make us more attentive to her, or leave her too far out of reach?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the silences do both. They make me listen more carefully to the fragments she does give us, but they also remind me how much of her experience stays beyond our reach. Maybe taking her seriously means neither filling in those gaps for her nor letting the court\u2019s interpretations be the last word. Do you think that kind of careful listening changes how we understand her agency?"
+        ],
+        [
+          "Eddy Lin",
+          "I think it does. Careful listening lets us notice the choices Ophelia still makes\u2014how she uses songs and flowers, and how she speaks in fragments\u2014even when grief and the court\u2019s power constrain her. But it also means not mistaking those gestures for a complete explanation of her intentions. Her agency may be present without being fully recoverable to us. What do you think her giving out the flowers lets her do in that moment?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        75,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Eddy Lin discussing how to listen carefully to Ophelia\u2019s songs and flowers without claiming certainty about their meanings, while considering the court\u2019s interpretations, Gertrude\u2019s compassionate yet idealizing account of her death, and the limits and traces of Ophelia\u2019s agency. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Eddy! Mind if I join you? I\u2019ve been thinking about our discussion of Ophelia\u2019s songs and flowers\u2014how do you think we can listen to them without assuming we know exactly what she means?"
+        ],
+        [
+          "Eddy Lin",
+          "Of course, join me! I think we can listen by paying close attention to what Ophelia actually says and does, while admitting that her songs and flowers may hold more than one meaning. We can notice how the court interprets her without treating those interpretations as the whole story. What part of her songs or flowers has stayed with you most?"
+        ],
+        [
+          "Ayesha Khan",
+          "The rue has stayed with me. It can suggest sorrow or repentance, but Ophelia never gives us a neat explanation of what it means to her. I like the idea of noticing those possibilities without turning them into certainty. Do you think the songs work the same way?"
+        ],
+        [
+          "Eddy Lin",
+          "I think they do. The songs\u2019 fragments and shifting meanings let us hear grief and anger, but they don\u2019t give us a single, certain explanation of what Ophelia feels. We can pay attention to the words and the way others react while leaving room for what we can\u2019t know. Is there a particular song that feels especially open to different readings to you?"
+        ],
+        [
+          "Ayesha Khan",
+          "The Valentine\u2019s Day song stands out to me. Its playful, almost familiar rhythm contrasts with its unsettling story of betrayal, which makes it hard to pin down whether Ophelia is joking, grieving, or exposing something painful. Maybe that tension is part of why we shouldn\u2019t settle on one reading."
+        ],
+        [
+          "Eddy Lin",
+          "That contrast really does keep the song unsettled: its familiar, almost teasing sound can make the betrayal feel even sharper. And because Ophelia doesn\u2019t explain it for us, we can notice those possibilities without deciding which one is definitive. Do you think the court hears the pain in the song, or mostly treats it as another sign of her madness?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the court mostly treats the song as evidence of her madness, though Gertrude\u2019s attention to Ophelia suggests some compassion. Still, they interpret her words for their own purposes rather than asking what pain she might be expressing. Do you think Gertrude comes closest to hearing her, even if her account idealizes Ophelia?"
+        ],
+        [
+          "Eddy Lin",
+          "I think Gertrude may come closest in that moment: she notices Ophelia\u2019s suffering and speaks with real tenderness. But she also turns Ophelia into a tragic, almost idealized figure, so even her compassion can\u2019t fully tell us what Ophelia herself meant. Maybe the scene asks us to hold both things in mind. What do you make of Gertrude\u2019s description of Ophelia\u2019s death?"
+        ],
+        [
+          "Ayesha Khan",
+          "Gertrude\u2019s description feels compassionate and beautiful, but that beauty also makes Ophelia seem almost passive\u2014carried along by the water, as if she belongs to the scene more than she acts within it. It honors her suffering while still filtering it through someone else\u2019s account. Maybe that tension is another reason to be careful about treating the description as the whole truth. Do you think Gertrude is trying to preserve Ophelia\u2019s dignity, or does the poetic language unintentionally soften what happened to her?"
+        ],
+        [
+          "Eddy Lin",
+          "I think she\u2019s trying to preserve Ophelia\u2019s dignity\u2014her tenderness makes Ophelia more than a court\u2019s diagnosis of madness. But the beautiful, flowing imagery can also soften the violence and leave Ophelia seeming acted upon rather than acting. Gertrude may mean to honor her, even if her account can\u2019t give us Ophelia\u2019s own perspective. What details in the description feel most like an act of care to you?"
+        ],
+        [
+          "Ayesha Khan",
+          "The care comes through in the attention to the flowers and the way Gertrude describes Ophelia\u2019s clothes spreading around her before she\u2019s submerged. It gives her a kind of tenderness and dignity, though, as you say, it also makes her seem carried along rather than able to act. Do you think that contrast makes Gertrude\u2019s account more moving, or more troubling?"
+        ],
+        [
+          "Eddy Lin",
+          "I think it\u2019s both. The tenderness of those details makes Gertrude\u2019s account moving, but the beauty can also make Ophelia\u2019s death feel like a scene to admire rather than a loss shaped by real suffering. That tension seems to ask us to appreciate Gertrude\u2019s care while remembering that her account is still not Ophelia\u2019s own. Do you think the poetic beauty helps us attend to Ophelia, or risks making her harder to see?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it can do both. The flowers and the care in Gertrude\u2019s words draw our attention to Ophelia, but the beauty also risks turning her suffering into something picturesque. Maybe we can let the description move us while still asking what it leaves out\u2014and remembering that we never hear Ophelia\u2019s own account of her death. Do you think the play gives us any way to recover her perspective?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m not sure the play lets us recover her perspective fully. We can listen closely to the fragments of her songs, the flowers she gives, and the moments when others react to her, while remembering that these are still filtered through the people around her. Maybe attending to what remains unresolved is a way of taking her seriously without claiming to speak for her. Do you think the play\u2019s silences around Ophelia make us more attentive to her, or leave her too far out of reach?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the silences do both. They make me listen more carefully to the fragments she does give us, but they also remind me how much of her experience stays beyond our reach. Maybe taking her seriously means neither filling in those gaps for her nor letting the court\u2019s interpretations be the last word. Do you think that kind of careful listening changes how we understand her agency?"
+        ],
+        [
+          "Eddy Lin",
+          "I think it does. Careful listening lets us notice the choices Ophelia still makes\u2014how she uses songs and flowers, and how she speaks in fragments\u2014even when grief and the court\u2019s power constrain her. But it also means not mistaking those gestures for a complete explanation of her intentions. Her agency may be present without being fully recoverable to us. What do you think her giving out the flowers lets her do in that moment?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        98,
+        33
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83c\udfe0",
+      "description": "Traveling home from Oak Hill College @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Isabella Rodriguez discussing Ophelia\u2019s flowers and grief, how the court misreads her signals, and the importance of listening without judgment and offering steady companionship. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Sam Moore",
+          "Morning, Isabella. Looks like you\u2019re keeping the caf\u00e9 afloat! I was just talking with Ayesha about Ophelia\u2019s flowers and how careful listening matters when a signal is unclear\u2014rather like at sea. When you get a quiet moment, I\u2019d love to hear what you make of it. No rush."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Morning, Sam! I\u2019m glad you and Ayesha are thinking about that. Ophelia\u2019s flowers feel like signals people are tempted to decode too quickly; maybe the kindest thing is to listen closely without deciding we know everything she means. What did you and Ayesha make of them?"
+        ],
+        [
+          "Sam Moore",
+          "Ayesha and I thought the rue might carry grief, blame, or both\u2014but the play doesn\u2019t give us a clear chart to its meaning. At sea, you learn to check an uncertain signal before acting on it. Perhaps we can honor Ophelia\u2019s grief without pretending we know exactly what she intended. What do you think the court hears in her flowers?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think the court hears what it can fit into its own story\u2014perhaps a sign of madness or a puzzle to solve\u2014rather than pausing to hear Ophelia\u2019s grief on its own terms. It\u2019s a little like treating a signal as noise because you haven\u2019t learned how to listen for it. Do you think anyone in the court truly hears her?"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a hard question. Gertrude seems to notice Ophelia\u2019s suffering, but even she may not grasp what Ophelia is trying to express. The others are too busy fitting her into their own explanations. At sea, you learn that noticing a signal isn\u2019t the same as understanding it\u2014you have to stay and listen. Do you think Gertrude comes closest?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think Gertrude comes closest\u2014she seems to recognize Ophelia\u2019s suffering, even if she can\u2019t fully understand what Ophelia is trying to say. Perhaps noticing is a beginning, but she would need to stay with Ophelia\u2019s words instead of fitting them into the court\u2019s story. What do you think listening more closely would have looked like?"
+        ],
+        [
+          "Sam Moore",
+          "Maybe it would have meant giving her room to speak\u2014or even to be silent\u2014without turning every flower into evidence for the court\u2019s story. A good watchmate checks the signal, then listens for the reply; you don\u2019t steer by your guess alone. Gertrude might have asked what Ophelia wanted to share and stayed with her answer. Do you think Ophelia would have trusted anyone enough to answer?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Maybe, if someone had shown her they could listen without judging or rushing to explain her. But we can\u2019t know for sure\u2014and perhaps making room for her answer, or her silence, would have mattered most. Do you think the court could have offered her that kind of safety?"
+        ],
+        [
+          "Sam Moore",
+          "I doubt the court could have offered much safety\u2014not while everyone was watching her as a problem to explain. Someone might have made a little room by setting aside their own theories and staying beside her, without demanding an answer. At sea, trust is built that way too: you show up, listen, and don\u2019t pretend you know what the other person needs. Who do you think might have been able to do that for Ophelia?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Perhaps Gertrude, if she could have stepped away from the court\u2019s suspicions and simply stayed with Ophelia. Horatio might have offered that kind of steady presence too, though we don\u2019t see them share much. It\u2019s hard to know who she would have trusted\u2014but showing up without demanding an explanation might have been a start. Who do you think could have made that room for her?"
+        ],
+        [
+          "Sam Moore",
+          "Gertrude seems the likeliest, though Horatio\u2019s steady nature might have helped if he\u2019d been given the chance. I once had a shipmate who knew when to sit beside a man in silence instead of pressing him for answers. Sometimes that\u2019s the room someone needs. Do you think the play leaves us wondering because Ophelia never gets that kind of companion?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think so. The play leaves us wondering because Ophelia\u2019s inner life is so often interpreted by others, rather than met with the steady companionship she might have needed. We can\u2019t know what she would have shared, but that absence makes us feel how much listening and simply staying beside someone can matter. Your shipmate sounds like he understood that well."
+        ],
+        [
+          "Sam Moore",
+          "He did. He knew silence wasn\u2019t an empty space to fill; sometimes it was a way of standing watch beside someone. Ophelia\u2019s story makes me wonder how differently things might have gone if someone had simply stayed with her. Do you think Shakespeare wants us to feel that absence?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think Shakespeare does want us to feel that absence. We\u2019re left with Ophelia\u2019s songs and flowers, but so little space where someone simply listens to her. Maybe that leaves us asking what care might have looked like\u2014not to claim we know what she needed, but to notice how much it matters to stay beside someone. Your shipmate\u2019s way of standing watch feels like a powerful kind of care."
+        ],
+        [
+          "Sam Moore",
+          "Well said, Isabella. Standing watch doesn\u2019t mean you can solve another person\u2019s troubles; it means they don\u2019t have to face the dark alone. Perhaps Shakespeare leaves us with that question because the audience, unlike the court, can choose to listen. What do you think we should carry away from Ophelia\u2019s story?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I think we should carry away the importance of listening without turning someone\u2019s pain into a puzzle to solve. We may not be able to fix what they\u2019re facing, but we can make sure they don\u2019t have to face it alone. Your stories from the sea seem to hold that lesson too\u2014what do you think helps someone feel truly heard?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83d\udcda",
+      "description": "Working on chemistry assignments @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a\u2139\ufe0f",
+      "description": "assisting customers at the pharmacy counter (Explain dosage, usage, and safety information) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83e\udd42",
+      "description": "Going home to eat dinner with Jane (Have dinner with Jane) @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:35:50"
+  }
+}

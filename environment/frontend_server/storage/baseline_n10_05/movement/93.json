@@ -1,0 +1,423 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Isabella Rodriguez serving Tom Moreno a strong coffee during his break, while they chat about their busy workdays and the rest of Isabella\u2019s shift. @ <persona> Tom Moreno",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hey, Tom! How\u2019s your break going? Can I get you anything while you relax?"
+        ],
+        [
+          "Tom Moreno",
+          "Going great, thanks! I\u2019ll have a coffee, please\u2014make it strong. How\u2019s your shift going?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Coming right up\u2014one strong coffee! My shift\u2019s going well, thanks. It\u2019s always nice to see people enjoying a break here."
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! This should keep me going when I head back to the store. Has it been busy here today?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It\u2019s been a steady day, with plenty of people stopping by to relax. I\u2019m glad you could take a break\u2014how\u2019s things at the store?"
+        ],
+        [
+          "Tom Moreno",
+          "The store's been busy, as usual, but I keep things moving. This coffee should help me get back to it\u2014how's the rest of your shift looking?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ll be here serving the evening crowd until we close at eight. I\u2019m glad the coffee will help\u2014let me know if you need anything else before you head back to the store!"
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! I\u2019m all set. I\u2019d better head back to the store\u2014hope the rest of your shift goes well!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\ud83c\udf05\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        117,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s paper on gentrification and Wolfgang\u2019s chemistry exam preparation. @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hey Wolfgang, taking a quick break between study sessions? How are your classes going today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus! Classes are going well, and I\u2019ve been making good progress on my chemistry work between sessions. Just taking a quick breather\u2014how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Glad to hear your classes are going well! My day\u2019s been productive\u2014I\u2019ve been researching gentrification for my paper. What chemistry work are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m reviewing my chemistry notes and working through some exam assignments. Gentrification sounds interesting\u2014what angle are you taking for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how gentrification affects low-income residents\u2014especially displacement, changing local businesses, and the different perspectives of longtime residents and newcomers. It\u2019s a lot to untangle! Good luck with those exam assignments; what topics are you reviewing?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks! I\u2019m reviewing the main concepts from my chemistry notes and working through practice problems for the exam. Your paper sounds really thoughtful\u2014how are you gathering the perspectives of longtime residents and newcomers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing academic studies and local reporting, and looking for accounts from both longtime residents and newcomers. I want to understand how their experiences differ without assuming everyone sees the changes the same way. How are you finding the practice problems?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re helpful so far\u2014working through them is showing me which concepts I need to review more closely. I\u2019m finding a few tricky ones, but I think the practice is paying off. Your approach sounds thoughtful; have you found any accounts that especially surprised you?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing the accounts, but I\u2019ve been struck by how the same changes can feel very different: some newcomers value new amenities, while longtime residents worry about rising costs and losing familiar businesses. It\u2019s a good reminder not to treat either group as having a single perspective. Which chemistry concepts are giving you the most trouble?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That\u2019s a thoughtful point\u2014people can experience the same changes so differently. I\u2019m having the most trouble with equilibrium and acid\u2013base practice problems, so I\u2019m going to spend a little more time on those. Have you found enough firsthand accounts to balance the academic studies?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m finding a useful mix in local reporting and community accounts, though I\u2019m still looking for more firsthand perspectives so I don\u2019t over-rely on academic studies. Good luck with equilibrium and acid\u2013base problems\u2014are there particular types of questions you\u2019re focusing on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on equilibrium questions with ICE tables, and for acid\u2013base, mainly pH calculations and buffer problems. I\u2019ll keep working through the ones that trip me up. Hope you find more firsthand accounts for your paper\u2014are you planning to include interviews or stick with published community accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m planning to use published community accounts for now, since they\u2019ll let me compare a range of perspectives without making assumptions based on a small number of interviews. If I find a good opportunity to speak with residents, I might consider that too. Good luck with the ICE tables and buffer problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! I\u2019ll keep practicing those problems. Your approach to representing a range of perspectives sounds solid\u2014what\u2019s the next step for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "Next I\u2019m going to organize the accounts alongside the academic studies, then draft a section comparing how longtime residents and newcomers describe the changes. I\u2019ll keep looking for firsthand perspectives as I go. Good luck with the rest of your practice problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! Good luck organizing the accounts and drafting your comparison. I should get back to my chemistry practice, but I hope the paper comes together well."
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        112,
+        25
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udf93",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        121,
+        27
+      ],
+      "pronunciatio": "\ud83d\udeb6\ud83d\udcda",
+      "description": "Attending classes at Oak Hill College (Travel to Oak Hill College library) @ the Ville:Oak Hill College:library:bookshelf",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        89,
+        74
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin, a philosophy teacher, and John Lin, a pharmacist, discussing what makes life meaningful, including kindness, relationships, happiness, and caring contributions through small acts of practical help @ <persona> John Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, I see you\u2019re teaching philosophy at Oak Hill. How\u2019s your lesson going?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks! I\u2019m getting the classroom ready and reviewing my lesson materials. How\u2019s the pharmacy opening going?"
+        ],
+        [
+          "John Lin",
+          "The opening is going smoothly, thanks! I\u2019ve got the counter and supplies ready. What are you teaching today?"
+        ],
+        [
+          "Mei Lin",
+          "Today we\u2019re discussing how to live a good and meaningful life. I\u2019m looking forward to hearing what the students think. Are customers keeping you busy already?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s still fairly quiet, so I have a moment to chat. A good and meaningful life is a fascinating topic\u2014what ideas are you hoping the students will explore?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m hoping they\u2019ll consider how virtues like kindness and courage, meaningful relationships, and contributing to something beyond themselves might shape a good life. I also want them to question whether happiness alone is enough. What do you think makes life meaningful?"
+        ],
+        [
+          "John Lin",
+          "I think a meaningful life comes from caring for others and making a useful contribution, even in small ways\u2014like helping someone get the medicine they need. The relationships we build matter too, and happiness is wonderful, but it may not be enough on its own. What do you think your students will say?"
+        ],
+        [
+          "Mei Lin",
+          "I think they\u2019ll have a range of answers. I hope they\u2019ll see that kindness, relationships, and contributing to others can bring meaning, even when life isn\u2019t always happy. Your example of helping someone get medicine is a lovely one. What do you think makes a contribution meaningful?"
+        ],
+        [
+          "John Lin",
+          "I think a contribution is meaningful when it genuinely helps someone or meets a real need, especially when it\u2019s done with care rather than for recognition. Even small acts can matter a lot to the person receiving them. How might you encourage your students to think about that?"
+        ],
+        [
+          "Mei Lin",
+          "I might ask them to think of a time someone helped them in a small but meaningful way, then consider what made it matter: the need it met, the care behind it, or both. I\u2019d also invite them to share examples from their own lives. What\u2019s a small act of care you\u2019ve seen make a real difference at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "I\u2019ve seen a customer who was worried about managing several prescriptions relax once I took the time to explain how to organize them and check that they understood the schedule. It was a small conversation, but it helped them feel more confident. I think the care and attention mattered as much as the practical help. Have you heard any examples from your students yet?"
+        ],
+        [
+          "Mei Lin",
+          "Not yet\u2014the discussion is just getting started, so I\u2019m looking forward to hearing their examples. Your story is a lovely one to share with them; it shows how practical help and taking time to listen can make someone feel more confident. Do you find that customers often need that kind of reassurance?"
+        ],
+        [
+          "John Lin",
+          "Yes, especially when they\u2019re managing several medications or starting a new treatment. A little patience and a clear explanation can make the process feel much less overwhelming. I\u2019m glad your discussion is getting started\u2014what kinds of examples do your students share?"
+        ],
+        [
+          "Mei Lin",
+          "The discussion is just getting started, so I haven\u2019t heard their examples yet. I\u2019m curious whether they\u2019ll focus more on practical help, like your pharmacy story, or on the care and attention behind it. I\u2019ll let you know what they share!"
+        ],
+        [
+          "John Lin",
+          "That sounds like an interesting contrast. Practical help and the care behind it often go together, though I imagine your students may see them differently. I\u2019d love to hear what examples they share when you get a chance."
+        ],
+        [
+          "Mei Lin",
+          "I\u2019ll let you know what they say. I agree that practical help and care often go hand in hand\u2014it\u2019s interesting to think about which one people notice most. I hope the rest of your opening stays quiet!"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        28,
+        48
+      ],
+      "pronunciatio": "\ud83d\udeb6\u200d\u2642",
+      "description": "Walking around Johnson Park @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        118,
+        50
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s paper on gentrification and Wolfgang\u2019s chemistry exam preparation. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hey Wolfgang, taking a quick break between study sessions? How are your classes going today?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hey Klaus! Classes are going well, and I\u2019ve been making good progress on my chemistry work between sessions. Just taking a quick breather\u2014how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Glad to hear your classes are going well! My day\u2019s been productive\u2014I\u2019ve been researching gentrification for my paper. What chemistry work are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m reviewing my chemistry notes and working through some exam assignments. Gentrification sounds interesting\u2014what angle are you taking for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how gentrification affects low-income residents\u2014especially displacement, changing local businesses, and the different perspectives of longtime residents and newcomers. It\u2019s a lot to untangle! Good luck with those exam assignments; what topics are you reviewing?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks! I\u2019m reviewing the main concepts from my chemistry notes and working through practice problems for the exam. Your paper sounds really thoughtful\u2014how are you gathering the perspectives of longtime residents and newcomers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing academic studies and local reporting, and looking for accounts from both longtime residents and newcomers. I want to understand how their experiences differ without assuming everyone sees the changes the same way. How are you finding the practice problems?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re helpful so far\u2014working through them is showing me which concepts I need to review more closely. I\u2019m finding a few tricky ones, but I think the practice is paying off. Your approach sounds thoughtful; have you found any accounts that especially surprised you?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still comparing the accounts, but I\u2019ve been struck by how the same changes can feel very different: some newcomers value new amenities, while longtime residents worry about rising costs and losing familiar businesses. It\u2019s a good reminder not to treat either group as having a single perspective. Which chemistry concepts are giving you the most trouble?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That\u2019s a thoughtful point\u2014people can experience the same changes so differently. I\u2019m having the most trouble with equilibrium and acid\u2013base practice problems, so I\u2019m going to spend a little more time on those. Have you found enough firsthand accounts to balance the academic studies?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m finding a useful mix in local reporting and community accounts, though I\u2019m still looking for more firsthand perspectives so I don\u2019t over-rely on academic studies. Good luck with equilibrium and acid\u2013base problems\u2014are there particular types of questions you\u2019re focusing on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on equilibrium questions with ICE tables, and for acid\u2013base, mainly pH calculations and buffer problems. I\u2019ll keep working through the ones that trip me up. Hope you find more firsthand accounts for your paper\u2014are you planning to include interviews or stick with published community accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m planning to use published community accounts for now, since they\u2019ll let me compare a range of perspectives without making assumptions based on a small number of interviews. If I find a good opportunity to speak with residents, I might consider that too. Good luck with the ICE tables and buffer problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! I\u2019ll keep practicing those problems. Your approach to representing a range of perspectives sounds solid\u2014what\u2019s the next step for your paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "Next I\u2019m going to organize the accounts alongside the academic studies, then draft a section comparing how longtime residents and newcomers describe the changes. I\u2019ll keep looking for firsthand perspectives as I go. Good luck with the rest of your practice problems!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Klaus! Good luck organizing the accounts and drafting your comparison. I should get back to my chemistry practice, but I hope the paper comes together well."
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        75
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin, a philosophy teacher, and John Lin, a pharmacist, discussing what makes life meaningful, including kindness, relationships, happiness, and caring contributions through small acts of practical help @ <persona> Mei Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, I see you\u2019re teaching philosophy at Oak Hill. How\u2019s your lesson going?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks! I\u2019m getting the classroom ready and reviewing my lesson materials. How\u2019s the pharmacy opening going?"
+        ],
+        [
+          "John Lin",
+          "The opening is going smoothly, thanks! I\u2019ve got the counter and supplies ready. What are you teaching today?"
+        ],
+        [
+          "Mei Lin",
+          "Today we\u2019re discussing how to live a good and meaningful life. I\u2019m looking forward to hearing what the students think. Are customers keeping you busy already?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s still fairly quiet, so I have a moment to chat. A good and meaningful life is a fascinating topic\u2014what ideas are you hoping the students will explore?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m hoping they\u2019ll consider how virtues like kindness and courage, meaningful relationships, and contributing to something beyond themselves might shape a good life. I also want them to question whether happiness alone is enough. What do you think makes life meaningful?"
+        ],
+        [
+          "John Lin",
+          "I think a meaningful life comes from caring for others and making a useful contribution, even in small ways\u2014like helping someone get the medicine they need. The relationships we build matter too, and happiness is wonderful, but it may not be enough on its own. What do you think your students will say?"
+        ],
+        [
+          "Mei Lin",
+          "I think they\u2019ll have a range of answers. I hope they\u2019ll see that kindness, relationships, and contributing to others can bring meaning, even when life isn\u2019t always happy. Your example of helping someone get medicine is a lovely one. What do you think makes a contribution meaningful?"
+        ],
+        [
+          "John Lin",
+          "I think a contribution is meaningful when it genuinely helps someone or meets a real need, especially when it\u2019s done with care rather than for recognition. Even small acts can matter a lot to the person receiving them. How might you encourage your students to think about that?"
+        ],
+        [
+          "Mei Lin",
+          "I might ask them to think of a time someone helped them in a small but meaningful way, then consider what made it matter: the need it met, the care behind it, or both. I\u2019d also invite them to share examples from their own lives. What\u2019s a small act of care you\u2019ve seen make a real difference at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "I\u2019ve seen a customer who was worried about managing several prescriptions relax once I took the time to explain how to organize them and check that they understood the schedule. It was a small conversation, but it helped them feel more confident. I think the care and attention mattered as much as the practical help. Have you heard any examples from your students yet?"
+        ],
+        [
+          "Mei Lin",
+          "Not yet\u2014the discussion is just getting started, so I\u2019m looking forward to hearing their examples. Your story is a lovely one to share with them; it shows how practical help and taking time to listen can make someone feel more confident. Do you find that customers often need that kind of reassurance?"
+        ],
+        [
+          "John Lin",
+          "Yes, especially when they\u2019re managing several medications or starting a new treatment. A little patience and a clear explanation can make the process feel much less overwhelming. I\u2019m glad your discussion is getting started\u2014what kinds of examples do your students share?"
+        ],
+        [
+          "Mei Lin",
+          "The discussion is just getting started, so I haven\u2019t heard their examples yet. I\u2019m curious whether they\u2019ll focus more on practical help, like your pharmacy story, or on the care and attention behind it. I\u2019ll let you know what they share!"
+        ],
+        [
+          "John Lin",
+          "That sounds like an interesting contrast. Practical help and the care behind it often go together, though I imagine your students may see them differently. I\u2019d love to hear what examples they share when you get a chance."
+        ],
+        [
+          "Mei Lin",
+          "I\u2019ll let you know what they say. I agree that practical help and care often go hand in hand\u2014it\u2019s interesting to think about which one people notice most. I hope the rest of your opening stays quiet!"
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Isabella Rodriguez serving Tom Moreno a strong coffee during his break, while they chat about their busy workdays and the rest of Isabella\u2019s shift. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hey, Tom! How\u2019s your break going? Can I get you anything while you relax?"
+        ],
+        [
+          "Tom Moreno",
+          "Going great, thanks! I\u2019ll have a coffee, please\u2014make it strong. How\u2019s your shift going?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Coming right up\u2014one strong coffee! My shift\u2019s going well, thanks. It\u2019s always nice to see people enjoying a break here."
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! This should keep me going when I head back to the store. Has it been busy here today?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It\u2019s been a steady day, with plenty of people stopping by to relax. I\u2019m glad you could take a break\u2014how\u2019s things at the store?"
+        ],
+        [
+          "Tom Moreno",
+          "The store's been busy, as usual, but I keep things moving. This coffee should help me get back to it\u2014how's the rest of your shift looking?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019ll be here serving the evening crowd until we close at eight. I\u2019m glad the coffee will help\u2014let me know if you need anything else before you head back to the store!"
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Isabella! I\u2019m all set. I\u2019d better head back to the store\u2014hope the rest of your shift goes well!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:15:30"
+  }
+}

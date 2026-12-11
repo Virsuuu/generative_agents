@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83c\udf7d\ufe0f",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Take orders and answer questions about the menu) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        55
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udcdd",
+      "description": "Studying physics at Oak Hill College (Review lecture notes and key concepts) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:desk",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        22
+      ],
+      "pronunciatio": "\u270d\ufe0f\ud83c\udfd8",
+      "description": "Working on his gentrification research paper at the library (Write a draft on effects in low-income communities) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        115,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfad",
+      "description": "Attending classes at Oak Hill College (conversing about Ayesha Khan and Eddy Lin discussing Eddy\u2019s jazz-and-ambient project and feedback plans, alongside Ayesha\u2019s developing thesis about how Hamlet\u2019s wordplay, tone, audience, and setting compare with Mercutio\u2019s pun in Romeo and Juliet.) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Sam Moore discussing Ayesha\u2019s thesis on how audience and setting shape the meanings of Hamlet\u2019s wordplay and Mercutio\u2019s pun, alongside parallels with how Magellan\u2019s crew might interpret a commander\u2019s words or silence based on trust and past experience. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Sam! What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "A book about naval voyages\u2014old habits die hard! How\u2019s your thesis coming along? I\u2019d be curious to hear what you\u2019ve found comparing Hamlet\u2019s wordplay with Mercutio\u2019s pun."
+        ],
+        [
+          "Ayesha Khan",
+          "That sounds fascinating\u2014what voyage are you reading about? My thesis is coming along: I\u2019m finding that Hamlet\u2019s wordplay shifts with his audience and setting, often masking resentment or uncertainty, while Mercutio\u2019s pun feels more like a burst of public wit that also hints at what\u2019s to come. I\u2019m still comparing the passages before settling on my focus."
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a sharp distinction, Ayesha. A joke can reveal as much about its audience as its speaker\u2014much like a captain choosing what to say on deck versus in the wardroom. What passages are you comparing?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m comparing Hamlet\u2019s \u201ca little more than kin, and less than kind\u201d and \u201cI am too much i\u2019 the sun\u201d in the court, then looking at the \u201cnutshell\u201d and \u201cWhat a piece of work is a man\u201d speeches, where his audience shifts. Against those, I\u2019m reading Mercutio\u2019s \u201cAsk for me tomorrow, and you shall find me a grave man\u201d\u2014a public joke that also foreshadows his death. I\u2019m curious how the audience changes what each line can do. Which voyage are you reading about?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading about Magellan\u2019s voyage around the world\u2014though he didn\u2019t survive to see it completed. The accounts of how leaders spoke to their crews in danger always catch my eye; words can steady a ship or stir trouble, much like Hamlet\u2019s shifting audience. Of the passages you\u2019re comparing, which do you think most clearly shows a line changing its meaning for its audience?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think \u201ca little more than kin, and less than kind\u201d most clearly shows a line changing with its audience. Hamlet addresses Claudius in public, but the kin/kind wordplay lets him voice resentment under the cover of wit; the court hears the greeting, while we can hear the insult. The \u201cWhat a piece of work is a man\u201d speech is more ambiguous because Hamlet is speaking to Rosencrantz and Guildenstern but seems to turn inward. In the Magellan accounts, did you come across a moment when a leader\u2019s words meant one thing to the crew and another to everyone else?"
+        ],
+        [
+          "Sam Moore",
+          "I don\u2019t recall a single polished line from Magellan, but the accounts of the mutiny at San Juli\u00e1n show how his response could carry two meanings: to the expedition, it asserted that command still held; to the men who opposed him, it was a warning of the consequences. A captain\u2019s words\u2014and even his silence\u2014can sound different depending on which side of the deck you\u2019re standing on. That seems close to Hamlet\u2019s public greeting to Claudius. Do you think the court recognizes the insult, or is the audience meant to be the only one fully in on it?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the court may sense the edge in it, especially Claudius, but Hamlet\u2019s wordplay gives him room to pass it off as a clever greeting. The audience is more fully in on the insult because we know how bitter he feels. That difference in what each listener can safely acknowledge is part of what makes the line work. In the San Juli\u00e1n episode, did the accounts suggest the opposing men understood the warning even if the rest of the crew heard it as an assertion of command?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019d think so. The men who opposed Magellan would have understood the danger in his response, while others could take it as a public show that command still held. The accounts don\u2019t give us a neat line to quote, but the split in how people heard the moment is striking. It sounds much like your point about the court sensing Hamlet\u2019s barb without being able to call it out. Does that distinction help you sharpen your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014that helps me frame the contrast around not just what a line means, but who can recognize and acknowledge its meaning. Hamlet\u2019s greeting gives him plausible deniability at court, while Mercutio\u2019s pun seems to land more openly with its listeners even as it foreshadows his death. Your Magellan example makes me wonder: do the accounts suggest that silence could carry the same kind of double meaning?"
+        ],
+        [
+          "Sam Moore",
+          "It could, though I\u2019d be careful not to claim more than the accounts show. A commander\u2019s silence might reassure one part of a crew as a sign of control, while those facing punishment could hear it as a threat\u2014or as uncertainty. That fits your distinction nicely: meaning depends not only on what\u2019s said, but on who can safely read it. Are you thinking of making that difference in what listeners recognize the center of your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think so. I\u2019m leaning toward making that gap between recognizing a meaning and being able to acknowledge it the center of my thesis. Hamlet\u2019s courtly wordplay lets him disguise resentment, while Mercutio\u2019s pun is more openly shared with its listeners, even as it turns toward tragedy. I\u2019ll keep testing that contrast against the other passages before settling on it. What do you think makes a crew more likely to hear a commander\u2019s silence as reassurance rather than a warning?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019d say trust and what the crew has seen before make the difference. If a commander has been steady and the crew knows the plan, silence can feel like calm confidence; after a breakdown in trust, the same silence may sound like a warning\u2014or leave men fearing the worst. At sea, as in a play, the listeners bring their own hopes and fears to the pause. That might fit your thesis, too: not everyone can acknowledge what they hear. Do you see that gap in any of the other passages?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014the \u201cnutshell\u201d passage seems to show a similar gap. Hamlet turns his answer to Rosencrantz and Guildenstern into a clever paradox, but the joke also hints at how trapped he feels; they may hear the wit without fully recognizing the unease beneath it. \u201cWhat a piece of work is a man\u201d feels even more uncertain: he speaks to them, yet the speech seems to turn inward, so they may not know how personally to take it. That could make a useful contrast with Mercutio, whose pun is more openly shared. Do you think a crew\u2019s past experience would matter as much as trust in how they read a commander\u2019s silence?"
+        ],
+        [
+          "Sam Moore",
+          "Absolutely. Trust is the crew\u2019s confidence in the commander; past experience is what taught them to trust\u2014or doubt\u2014him. If his earlier silences have preceded a clear plan, they may read the next one as reassurance. If silence has meant danger or concealment before, they\u2019ll hear a warning in it. That seems close to Rosencrantz and Guildenstern: they know Hamlet\u2019s wit, but may not have enough insight into his state of mind to read the unease beneath it. What evidence in the play do you think best shows what they understand\u2014or fail to understand?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        111,
+        20
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\u2696",
+      "description": "Teaching philosophy at Oak Hill College (conversing about Mei Lin, a philosophy teacher, and Wolfgang Schulz, a chemistry student, discussing how practical wisdom guides context-sensitive choices and how experience, reflection, and weighing evidence help them judge between possible responses or reaction pathways.) @ the Ville:Oak Hill College:classroom:blackboard",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Sam Moore discussing Ayesha\u2019s thesis on how audience and setting shape the meanings of Hamlet\u2019s wordplay and Mercutio\u2019s pun, alongside parallels with how Magellan\u2019s crew might interpret a commander\u2019s words or silence based on trust and past experience. @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Sam! What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "A book about naval voyages\u2014old habits die hard! How\u2019s your thesis coming along? I\u2019d be curious to hear what you\u2019ve found comparing Hamlet\u2019s wordplay with Mercutio\u2019s pun."
+        ],
+        [
+          "Ayesha Khan",
+          "That sounds fascinating\u2014what voyage are you reading about? My thesis is coming along: I\u2019m finding that Hamlet\u2019s wordplay shifts with his audience and setting, often masking resentment or uncertainty, while Mercutio\u2019s pun feels more like a burst of public wit that also hints at what\u2019s to come. I\u2019m still comparing the passages before settling on my focus."
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a sharp distinction, Ayesha. A joke can reveal as much about its audience as its speaker\u2014much like a captain choosing what to say on deck versus in the wardroom. What passages are you comparing?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m comparing Hamlet\u2019s \u201ca little more than kin, and less than kind\u201d and \u201cI am too much i\u2019 the sun\u201d in the court, then looking at the \u201cnutshell\u201d and \u201cWhat a piece of work is a man\u201d speeches, where his audience shifts. Against those, I\u2019m reading Mercutio\u2019s \u201cAsk for me tomorrow, and you shall find me a grave man\u201d\u2014a public joke that also foreshadows his death. I\u2019m curious how the audience changes what each line can do. Which voyage are you reading about?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading about Magellan\u2019s voyage around the world\u2014though he didn\u2019t survive to see it completed. The accounts of how leaders spoke to their crews in danger always catch my eye; words can steady a ship or stir trouble, much like Hamlet\u2019s shifting audience. Of the passages you\u2019re comparing, which do you think most clearly shows a line changing its meaning for its audience?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think \u201ca little more than kin, and less than kind\u201d most clearly shows a line changing with its audience. Hamlet addresses Claudius in public, but the kin/kind wordplay lets him voice resentment under the cover of wit; the court hears the greeting, while we can hear the insult. The \u201cWhat a piece of work is a man\u201d speech is more ambiguous because Hamlet is speaking to Rosencrantz and Guildenstern but seems to turn inward. In the Magellan accounts, did you come across a moment when a leader\u2019s words meant one thing to the crew and another to everyone else?"
+        ],
+        [
+          "Sam Moore",
+          "I don\u2019t recall a single polished line from Magellan, but the accounts of the mutiny at San Juli\u00e1n show how his response could carry two meanings: to the expedition, it asserted that command still held; to the men who opposed him, it was a warning of the consequences. A captain\u2019s words\u2014and even his silence\u2014can sound different depending on which side of the deck you\u2019re standing on. That seems close to Hamlet\u2019s public greeting to Claudius. Do you think the court recognizes the insult, or is the audience meant to be the only one fully in on it?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think the court may sense the edge in it, especially Claudius, but Hamlet\u2019s wordplay gives him room to pass it off as a clever greeting. The audience is more fully in on the insult because we know how bitter he feels. That difference in what each listener can safely acknowledge is part of what makes the line work. In the San Juli\u00e1n episode, did the accounts suggest the opposing men understood the warning even if the rest of the crew heard it as an assertion of command?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019d think so. The men who opposed Magellan would have understood the danger in his response, while others could take it as a public show that command still held. The accounts don\u2019t give us a neat line to quote, but the split in how people heard the moment is striking. It sounds much like your point about the court sensing Hamlet\u2019s barb without being able to call it out. Does that distinction help you sharpen your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014that helps me frame the contrast around not just what a line means, but who can recognize and acknowledge its meaning. Hamlet\u2019s greeting gives him plausible deniability at court, while Mercutio\u2019s pun seems to land more openly with its listeners even as it foreshadows his death. Your Magellan example makes me wonder: do the accounts suggest that silence could carry the same kind of double meaning?"
+        ],
+        [
+          "Sam Moore",
+          "It could, though I\u2019d be careful not to claim more than the accounts show. A commander\u2019s silence might reassure one part of a crew as a sign of control, while those facing punishment could hear it as a threat\u2014or as uncertainty. That fits your distinction nicely: meaning depends not only on what\u2019s said, but on who can safely read it. Are you thinking of making that difference in what listeners recognize the center of your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think so. I\u2019m leaning toward making that gap between recognizing a meaning and being able to acknowledge it the center of my thesis. Hamlet\u2019s courtly wordplay lets him disguise resentment, while Mercutio\u2019s pun is more openly shared with its listeners, even as it turns toward tragedy. I\u2019ll keep testing that contrast against the other passages before settling on it. What do you think makes a crew more likely to hear a commander\u2019s silence as reassurance rather than a warning?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019d say trust and what the crew has seen before make the difference. If a commander has been steady and the crew knows the plan, silence can feel like calm confidence; after a breakdown in trust, the same silence may sound like a warning\u2014or leave men fearing the worst. At sea, as in a play, the listeners bring their own hopes and fears to the pause. That might fit your thesis, too: not everyone can acknowledge what they hear. Do you see that gap in any of the other passages?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes\u2014the \u201cnutshell\u201d passage seems to show a similar gap. Hamlet turns his answer to Rosencrantz and Guildenstern into a clever paradox, but the joke also hints at how trapped he feels; they may hear the wit without fully recognizing the unease beneath it. \u201cWhat a piece of work is a man\u201d feels even more uncertain: he speaks to them, yet the speech seems to turn inward, so they may not know how personally to take it. That could make a useful contrast with Mercutio, whose pun is more openly shared. Do you think a crew\u2019s past experience would matter as much as trust in how they read a commander\u2019s silence?"
+        ],
+        [
+          "Sam Moore",
+          "Absolutely. Trust is the crew\u2019s confidence in the commander; past experience is what taught them to trust\u2014or doubt\u2014him. If his earlier silences have preceded a clear plan, they may read the next one as reassurance. If silence has meant danger or concealment before, they\u2019ll hear a warning in it. That seems close to Rosencrantz and Guildenstern: they know Hamlet\u2019s wit, but may not have enough insight into his state of mind to read the unease beneath it. What evidence in the play do you think best shows what they understand\u2014or fail to understand?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        118,
+        33
+      ],
+      "pronunciatio": "\ud83e\udde0\u2697\ufe0f",
+      "description": "Studying chemistry using focused, timed sessions (conversing about Mei Lin, a philosophy teacher, and Wolfgang Schulz, a chemistry student, discussing how practical wisdom guides context-sensitive choices and how experience, reflection, and weighing evidence help them judge between possible responses or reaction pathways.)   @ the Ville:Oak Hill College:hallway:<random>",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        78,
+        51
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83d\udd0d",
+      "description": "Helping customers at the pharmacy counter (Review prescriptions and check medication details) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\u2615",
+      "description": "Taking a break at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:13:10"
+  }
+}

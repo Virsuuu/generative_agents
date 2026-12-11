@@ -138,7 +138,7 @@ def generate_hourly_schedule(persona, wake_up_hour):
   return n_m1_hourly_compressed
 
 
-def generate_task_decomp(persona, task, duration): 
+def generate_task_decomp(persona, task, duration, schedule_index):
   """
   A few shot decomposition of a task given the task description 
 
@@ -161,7 +161,8 @@ def generate_task_decomp(persona, task, duration):
 
   """
   if debug: print ("GNS FUNCTION: <generate_task_decomp>")
-  return run_gpt_prompt_task_decomp(persona, task, duration)[0]
+  return run_gpt_prompt_task_decomp(persona, task, duration,
+                                    schedule_index=schedule_index)[0]
 
 
 def generate_action_sector(act_desp, persona, maze): 
@@ -570,13 +571,13 @@ def _determine_action(persona, maze):
       # criteria described in determine_decomp.
       if determine_decomp(act_desp, act_dura): 
         persona.scratch.f_daily_schedule[curr_index:curr_index+1] = (
-                            generate_task_decomp(persona, act_desp, act_dura))
+                            generate_task_decomp(persona, act_desp, act_dura, curr_index))
     if curr_index_60 + 1 < len(persona.scratch.f_daily_schedule):
       act_desp, act_dura = persona.scratch.f_daily_schedule[curr_index_60+1]
       if act_dura >= 60: 
         if determine_decomp(act_desp, act_dura): 
           persona.scratch.f_daily_schedule[curr_index_60+1:curr_index_60+2] = (
-                            generate_task_decomp(persona, act_desp, act_dura))
+                            generate_task_decomp(persona, act_desp, act_dura, curr_index_60 + 1))
 
   if curr_index_60 < len(persona.scratch.f_daily_schedule):
     # If it is not the first hour of the day, this is always invoked (it is
@@ -589,19 +590,12 @@ def _determine_action(persona, maze):
       if act_dura >= 60: 
         if determine_decomp(act_desp, act_dura): 
           persona.scratch.f_daily_schedule[curr_index_60:curr_index_60+1] = (
-                              generate_task_decomp(persona, act_desp, act_dura))
+                              generate_task_decomp(persona, act_desp, act_dura, curr_index_60))
   # * End of Decompose * 
 
   # Generate an <Action> instance from the action description and duration. By
   # this point, we assume that all the relevant actions are decomposed and 
   # ready in f_daily_schedule. 
-  print ("DEBUG LJSDLFSKJF")
-  for i in persona.scratch.f_daily_schedule: print (i)
-  print (curr_index)
-  print (len(persona.scratch.f_daily_schedule))
-  print (persona.scratch.name)
-  print ("------")
-
   # 1440
   x_emergency = 0
   for i in persona.scratch.f_daily_schedule: 

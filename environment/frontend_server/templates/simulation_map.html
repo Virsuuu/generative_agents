@@ -1,0 +1,146 @@
+<style>
+  #simulation-map {
+    max-width: 1500px;
+    margin: 0 auto;
+    background: white;
+  }
+
+  #simulation-map:fullscreen {
+    max-width: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  #simulation-map:fullscreen #game-time {
+    max-width: none;
+    margin: 0;
+  }
+
+  #map-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+  }
+
+  #map-zoom-level {
+    min-width: 4ch;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+
+  #game-container {
+    width: 100%;
+    height: clamp(280px, 70vh, 800px);
+    overflow: hidden;
+    background: #18212b;
+  }
+
+  #simulation-map:fullscreen #game-container {
+    flex: 1;
+    height: auto;
+    min-height: 0;
+  }
+</style>
+
+<section id="simulation-map" aria-label="Simulation map">
+  {% include 'simulation_clock.html' %}
+  <div id="map-controls" role="group" aria-label="Map controls">
+    <button id="map-zoom-out" type="button" class="btn btn-default" disabled>Zoom out</button>
+    <output id="map-zoom-level" aria-label="Map zoom">100%</output>
+    <button id="map-zoom-in" type="button" class="btn btn-default" disabled>Zoom in</button>
+    <button id="map-fit" type="button" class="btn btn-default" aria-pressed="false" disabled>Fit map</button>
+    <button id="map-fullscreen" type="button" class="btn btn-default" disabled>Fullscreen</button>
+    <span id="map-fullscreen-status" role="status"></span>
+  </div>
+  <div id="game-container"></div>
+</section>
+
+<script>
+  function configureMapViewport(scene, player, map) {
+    const camera = scene.cameras.main;
+    const scale = scene.scale;
+    const width = map.widthInPixels;
+    const height = map.heightInPixels;
+    const viewport = document.getElementById("simulation-map");
+    const zoomOut = document.getElementById("map-zoom-out");
+    const zoomIn = document.getElementById("map-zoom-in");
+    const fit = document.getElementById("map-fit");
+    const fullscreen = document.getElementById("map-fullscreen");
+    const fullscreenStatus = document.getElementById("map-fullscreen-status");
+    const zoomLevel = document.getElementById("map-zoom-level");
+    const zoomFactor = 1.25;
+    const maxZoom = 3;
+    let fittingMap = false;
+
+    function fitZoom() {
+      return Math.min(scale.gameSize.width / width, scale.gameSize.height / height, 1);
+    }
+
+    function updateControls() {
+      zoomLevel.value = Math.round(camera.zoom * 100) + "%";
+      zoomOut.disabled = fittingMap;
+      zoomIn.disabled = camera.zoom >= maxZoom;
+      fit.setAttribute("aria-pressed", String(fittingMap));
+    }
+
+    function fitMap() {
+      fittingMap = true;
+      camera.stopFollow();
+      camera.removeBounds();
+      camera.setZoom(fitZoom());
+      camera.centerOn(width / 2, height / 2);
+      updateControls();
+    }
+
+    function changeZoom(factor) {
+      const zoom = Math.min(camera.zoom * factor, maxZoom);
+      if (zoom <= fitZoom()) {
+        fitMap();
+        return;
+      }
+
+      if (fittingMap) {
+        fittingMap = false;
+        camera.startFollow(player);
+        camera.setBounds(0, 0, width, height);
+      }
+      camera.setZoom(zoom);
+      updateControls();
+    }
+
+    zoomOut.onclick = () => changeZoom(1 / zoomFactor);
+    zoomIn.onclick = () => changeZoom(zoomFactor);
+    fit.onclick = fitMap;
+    fit.disabled = false;
+    fullscreen.disabled = !document.fullscreenEnabled || !viewport.requestFullscreen;
+    fullscreen.onclick = async () => {
+      fullscreenStatus.textContent = "";
+      try {
+        if (document.fullscreenElement === viewport) {
+          await document.exitFullscreen();
+        } else {
+          await viewport.requestFullscreen();
+        }
+      } catch {
+        fullscreenStatus.textContent = "The browser could not switch fullscreen mode.";
+      }
+    };
+    document.addEventListener("fullscreenchange", () => {
+      fullscreen.textContent = document.fullscreenElement === viewport
+        ? "Exit fullscreen" : "Fullscreen";
+    });
+
+    scale.on("resize", () => {
+      if (fittingMap) {
+        fitMap();
+      } else if (camera.zoom < fitZoom()) {
+        camera.setZoom(fitZoom());
+        updateControls();
+      }
+    });
+    updateControls();
+  }
+</script>

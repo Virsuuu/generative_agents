@@ -28,10 +28,9 @@ import os
 import shutil
 import traceback
 
-from selenium import webdriver
 
 from global_methods import *
-from utils import *
+from simulation_config import *
 from maze import *
 from persona.persona import *
 
@@ -145,6 +144,7 @@ class ReverieServer:
     # simulation. 
     curr_sim_code = dict()
     curr_sim_code["sim_code"] = self.sim_code
+    os.makedirs(fs_temp_storage, exist_ok=True)
     with open(f"{fs_temp_storage}/curr_sim_code.json", "w") as outfile: 
       outfile.write(json.dumps(curr_sim_code, indent=2))
     
@@ -276,6 +276,28 @@ class ReverieServer:
       time.sleep(self.server_sleep * 10)
 
 
+  def seed_initial_information(self, sim_folder):
+    seed_path = os.path.join(sim_folder, "reverie", "initial_information.json")
+    if self.step != 0 or not os.path.isfile(seed_path):
+      return
+
+    from persona.prompt_template.gpt_structure import get_embedding
+
+    with open(seed_path, encoding="utf-8") as seed_file:
+      seed = json.load(seed_file)
+    persona = self.personas[seed["persona"]]
+    description = seed["description"]
+    if any(node.predicate == "heard privately" and node.description == description
+           for node in persona.a_mem.seq_thought):
+      return
+
+    vector = get_embedding(description)
+    persona.a_mem.add_thought(
+      self.curr_time, None, persona.name, "heard privately", description,
+      description, seed["keywords"], 8, (description, vector), None,
+    )
+    print(f"Seeded private information for {persona.name}.", flush=True)
+
   def start_server(self, int_counter): 
     """
     The main backend server of Reverie. 
@@ -291,6 +313,10 @@ class ReverieServer:
     """
     # <sim_folder> points to the current simulation folder.
     sim_folder = f"{fs_storage}/{self.sim_code}"
+    movement_folder = f"{sim_folder}/movement"
+    os.makedirs(movement_folder, exist_ok=True)
+    if int_counter > 0:
+      self.seed_initial_information(sim_folder)
 
     # When a persona arrives at a game object, we give a unique event
     # to that object. 
@@ -376,6 +402,8 @@ class ReverieServer:
             # <description> is a string description of the movement. e.g., 
             #   writing her next novel (editing her novel) 
             #   @ double studio:double studio:common room:sofa
+            if persona.scratch.curr_time is None:
+              print(f"Preparing first-day plan for {persona_name}...", flush=True)
             next_tile, pronunciatio, description = persona.move(
               self.maze, self.personas, self.personas_tile[persona_name], 
               self.curr_time)
@@ -397,7 +425,7 @@ class ReverieServer:
           # {"persona": {"Maria Lopez": {"movement": [58, 9]}},
           #  "persona": {"Klaus Mueller": {"movement": [38, 12]}}, 
           #  "meta": {curr_time: <datetime>}}
-          curr_move_file = f"{sim_folder}/movement/{self.step}.json"
+          curr_move_file = f"{movement_folder}/{self.step}.json"
           with open(curr_move_file, "w") as outfile: 
             outfile.write(json.dumps(movements, indent=2))
 
@@ -465,7 +493,8 @@ class ReverieServer:
           # Runs the number of steps specified in the prompt.
           # Example: run 1000
           int_count = int(sim_command.split()[-1])
-          rs.start_server(int_count)
+          require_api_key()
+          self.start_server(int_count)
 
         elif ("print persona schedule" 
               in sim_command[:22].lower()): 

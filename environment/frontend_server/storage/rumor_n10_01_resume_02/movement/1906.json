@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Isabella Rodriguez catching up about Eddy\u2019s musical transition experiments and how open-ended, non-leading feedback can reveal listeners\u2019 interpretations, while comparing this with Isabella and John\u2019s efforts to make medication instructions clear and check understanding in context. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hi Isabella! Good to see you again. I\u2019ll let you finish helping customers\u2014when you get a quiet moment, I\u2019d love to catch up."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Hi Eddy! Good to see you too. Please get comfortable\u2014I\u2019ll come over as soon as things quiet down. I\u2019d love to hear how your musical transitions are coming along."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, Isabella! I\u2019ll get settled and keep studying. No rush\u2014I\u2019m looking forward to catching up when you have a moment."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Hey Eddy, things have finally quieted down a bit. How are your musical transitions coming along? I\u2019d love to hear what you and Klaus were discussing, too."
+        ],
+        [
+          "Eddy Lin",
+          "They\u2019re coming along! I\u2019m testing a transition that I want to feel natural and recognizable, and Klaus and I were talking about gathering feedback without losing its context\u2014he compares rent data with residents\u2019 accounts while protecting their privacy. I\u2019m trying a similar approach by asking listeners open-ended questions and paying attention to the order they hear things. How\u2019s your shift going now?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It\u2019s finally slowed down, thankfully! What you and Klaus said about keeping feedback in context really resonates with something John and I were discussing. Ayesha\u2019s thesis looks at how trust, context, and audience shape whether people catch wordplay in Shakespeare\u2014and it reminded us how important it is to make medication instructions clear and check that they make sense to the person hearing them. I\u2019d love to hear more about how you\u2019re testing the transitions."
+        ],
+        [
+          "Eddy Lin",
+          "That\u2019s a great connection\u2014whether it\u2019s a musical cue or an instruction, the listener\u2019s context really matters. I\u2019m playing the transition for a few people without explaining what I intended, then asking open-ended questions about what they noticed and where it felt like the music shifted. I\u2019m also varying what comes before it, since the order can change how it lands. What kinds of questions have you and John found useful for checking whether someone really understands an instruction?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "We\u2019ve found it helps to ask people to explain the instructions back in their own words, rather than just asking if they understand. That gives them room to mention what\u2019s unclear, and we can gently fill in the gaps. Your open-ended questions sound like they do something similar for listeners\u2014have you noticed any patterns in what people pick up on when you change what comes before the transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes\u2014people tend to recognize the transition more readily when a small motif from it has appeared earlier, even if they can\u2019t name it. When I change what comes before, some hear it as a fresh start, while others hear it as a continuation, so I\u2019m trying to separate what they notice from what I hoped they\u2019d notice. Your approach of asking people to explain instructions back in their own words seems like a helpful parallel. Do you find people are comfortable pointing out what\u2019s unclear?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Usually, yes\u2014especially when we make it clear that it\u2019s completely okay to ask questions or say something doesn\u2019t make sense. Some people are hesitant at first, so keeping the tone relaxed and inviting them to explain it in their own words helps. I like your point about separating what listeners notice from what you hoped they\u2019d notice, too. Have you found that people are more comfortable sharing their impressions when you ask about a particular moment, or when you let them describe the whole transition first?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ve found it\u2019s best to let them describe the transition as a whole first, so I don\u2019t steer them toward what I\u2019m listening for. Then I can ask about a particular moment they mentioned and what they heard there. It seems a lot like your approach of making room for people to explain in their own words. Do you find that asking follow-up questions helps people feel more comfortable pointing out what\u2019s unclear?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Definitely. Gentle follow-up questions can show that we\u2019re listening, as long as they feel curious rather than like a quiz. I might ask, \u201cWhich part would you like me to explain another way?\u201d It\u2019s much easier for people to speak up when they know there\u2019s no wrong answer. Do you find that asking about a moment they noticed leads to useful follow-up questions about your transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes, they do. If someone points to a moment, I can ask what they heard changing there or what made the transition feel like a continuation or a fresh start, without suggesting an answer. That usually gives me something useful to explore. I like your \u201cWhich part would you like me to explain another way?\u201d\u2014it feels inviting rather than like a quiz."
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019m glad those questions are giving you useful things to explore. It sounds like you\u2019re making space for people\u2019s impressions without leading them\u2014that\u2019s such a thoughtful way to listen. Have their reactions changed how you\u2019re shaping the transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes, their reactions have made me think the transition needs a clearer hint of what came before. I\u2019m trying a subtle return of the earlier motif, while keeping the shift understated, and I\u2019ll see whether listeners hear it as a continuation without me prompting them. Have you found that people\u2019s explanations sometimes reveal a misunderstanding you wouldn\u2019t have anticipated?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Yes, sometimes someone\u2019s explanation reveals they\u2019ve understood a phrase differently than we expected. Asking them to walk me through it in their own words helps me spot the gap without making them feel at fault, and then I can explain it another way. I like your idea of bringing back the earlier motif subtly\u2014what will you listen for to tell whether people hear it as a continuation?"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s research comparing rent records with residents\u2019 accounts while protecting privacy and documenting uncertainty, alongside Maria\u2019s physics work on system boundaries and external impulse. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey Klaus! How\u2019s your paper coming along? I remember you were thinking about how to compare rent data with residents\u2019 experiences while protecting their privacy."
+        ],
+        [
+          "Klaus Mueller",
+          "It\u2019s coming along! I\u2019m comparing rent and displacement trends with residents\u2019 accounts, and I\u2019m being careful to protect their privacy without losing the context of their experiences. I\u2019m taking a lunch break now\u2014how\u2019s your day going?"
+        ],
+        [
+          "Maria Lopez",
+          "That sounds like a thoughtful balance\u2014how are you keeping the residents\u2019 stories in context while protecting their privacy? My physics studying is going well, and I\u2019m taking a quick lunch break before getting back to it."
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m removing names and other identifying details, but keeping the timeline and neighborhood context that help explain what happened. I also try to let residents describe their experiences in their own words rather than forcing them into a statistic. Glad your physics studying is going well\u2014what are you working on?"
+        ],
+        [
+          "Maria Lopez",
+          "That makes sense\u2014keeping the timeline and neighborhood context while letting people speak for themselves sounds important. I\u2019m working on momentum conservation and figuring out when external impulse is small enough to ignore by choosing the right system boundary. Do residents\u2019 accounts ever challenge what the rent data seems to show?"
+        ],
+        [
+          "Klaus Mueller",
+          "Definitely. The overall rent trend can hide what\u2019s happening on particular blocks or to specific groups\u2014for example, residents may describe rising fees or pressure to leave even when the neighborhood average looks fairly stable. Their accounts help me see what the numbers miss, though I check both carefully and avoid treating one person\u2019s experience as representative of everyone. Your system-boundary point seems related: the picture depends on what you include. How do you decide which objects belong in the system?"
+        ],
+        [
+          "Maria Lopez",
+          "I start by asking what I need to explain and choose a boundary around those objects\u2014for a collision, I might include both objects so their forces on each other are internal. Then I check whether the external impulse over the collision interval is small enough to neglect. It\u2019s a good reminder that, like your rent data, the result depends on what the model leaves in or out. Do you have a particular block or time period where residents\u2019 accounts changed how you interpreted the data?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still checking the details, so I don\u2019t want to overstate a specific case. But accounts tied to particular blocks and periods of redevelopment have made me look beyond neighborhood-wide averages\u2014especially for pressures like fees or landlord actions that may not show up clearly in rent data. I\u2019m comparing those accounts with the records for the same places and dates, while keeping people\u2019s identities private. When you choose a system boundary, do you ever revise it after seeing what the first calculation leaves out?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, I sometimes revise it if the first calculation leaves out an important interaction or makes the external impulse harder to justify neglecting. I\u2019ll clarify which objects and time interval matter, then check again what forces act across the boundary. It sounds similar to comparing accounts with records for the same blocks and dates\u2014does lining up that context usually make the discrepancies easier to understand?"
+        ],
+        [
+          "Klaus Mueller",
+          "Usually, yes. Matching the place and time can show whether the difference comes from neighborhood averages obscuring block-level changes, or from pressures like fees that the rent records don\u2019t capture. It doesn\u2019t resolve every discrepancy, though, so I\u2019m careful to note what each source measures and what it might miss. When you revise your system boundary, do you usually find the calculation changes much?"
+        ],
+        [
+          "Maria Lopez",
+          "It depends on what I left out. Including both objects in a collision often makes the interaction forces internal and simplifies the momentum calculation, but if an important external force acts during the interval, the result can change noticeably. I try to state the approximation and check whether the external impulse is small compared with the momentum change I\u2019m tracking. How are you documenting what the rent records and residents\u2019 accounts each leave out?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m keeping a note for each source about what it captures and what it may miss: rent records may not reflect fees or informal pressure, while residents\u2019 accounts offer detail but don\u2019t necessarily represent everyone\u2019s experience. I\u2019m comparing sources for the same places and dates, preserving context without identifying people, and being explicit when the evidence is incomplete. It sounds a bit like stating what your system boundary leaves out. How do you decide when an approximation is reasonable enough to use?"
+        ],
+        [
+          "Maria Lopez",
+          "I compare the neglected effect with the quantity I\u2019m trying to predict and the accuracy the problem needs. For momentum, I estimate the external impulse over the chosen interval and check whether it\u2019s small relative to the system\u2019s momentum change; if not, I include it or revise the boundary or interval. I also state the assumption so it\u2019s clear what could change the result. Your notes about what each source misses seem like a similar way to make limits explicit\u2014have you found a useful way to flag uncertainty when the records and accounts don\u2019t line up?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m marking where the sources agree, where they differ, and what might explain the difference\u2014such as gaps in the records or experiences that aren\u2019t captured by neighborhood averages. I\u2019ll avoid smoothing over unresolved discrepancies and note when the evidence is too limited to draw a firm conclusion. That way the uncertainty stays visible rather than getting mistaken for certainty. For your momentum problems, do you usually estimate the external impulse numerically or judge it from the setup?"
+        ],
+        [
+          "Maria Lopez",
+          "A bit of both. I first use the setup to identify which external forces could matter, then estimate their impulse\u2014roughly force times the collision interval\u2014and compare it with the momentum change or the problem\u2019s tolerance. If it\u2019s clearly small, I explain why I neglect it; if not, I include it or revisit the system and interval. Do you find that writing down what each source can and can\u2019t show helps when you explain an unresolved discrepancy?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, it helps me explain what a discrepancy might mean without pretending I\u2019ve resolved it. Separating each source\u2019s limitations from what remains uncertain also keeps me from overstating the evidence. Hope the momentum problems are going well\u2014are you feeling clearer about when to include external impulse?"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Klaus Mueller discussing Klaus\u2019s research comparing rent records with residents\u2019 accounts while protecting privacy and documenting uncertainty, alongside Maria\u2019s physics work on system boundaries and external impulse. @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey Klaus! How\u2019s your paper coming along? I remember you were thinking about how to compare rent data with residents\u2019 experiences while protecting their privacy."
+        ],
+        [
+          "Klaus Mueller",
+          "It\u2019s coming along! I\u2019m comparing rent and displacement trends with residents\u2019 accounts, and I\u2019m being careful to protect their privacy without losing the context of their experiences. I\u2019m taking a lunch break now\u2014how\u2019s your day going?"
+        ],
+        [
+          "Maria Lopez",
+          "That sounds like a thoughtful balance\u2014how are you keeping the residents\u2019 stories in context while protecting their privacy? My physics studying is going well, and I\u2019m taking a quick lunch break before getting back to it."
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m removing names and other identifying details, but keeping the timeline and neighborhood context that help explain what happened. I also try to let residents describe their experiences in their own words rather than forcing them into a statistic. Glad your physics studying is going well\u2014what are you working on?"
+        ],
+        [
+          "Maria Lopez",
+          "That makes sense\u2014keeping the timeline and neighborhood context while letting people speak for themselves sounds important. I\u2019m working on momentum conservation and figuring out when external impulse is small enough to ignore by choosing the right system boundary. Do residents\u2019 accounts ever challenge what the rent data seems to show?"
+        ],
+        [
+          "Klaus Mueller",
+          "Definitely. The overall rent trend can hide what\u2019s happening on particular blocks or to specific groups\u2014for example, residents may describe rising fees or pressure to leave even when the neighborhood average looks fairly stable. Their accounts help me see what the numbers miss, though I check both carefully and avoid treating one person\u2019s experience as representative of everyone. Your system-boundary point seems related: the picture depends on what you include. How do you decide which objects belong in the system?"
+        ],
+        [
+          "Maria Lopez",
+          "I start by asking what I need to explain and choose a boundary around those objects\u2014for a collision, I might include both objects so their forces on each other are internal. Then I check whether the external impulse over the collision interval is small enough to neglect. It\u2019s a good reminder that, like your rent data, the result depends on what the model leaves in or out. Do you have a particular block or time period where residents\u2019 accounts changed how you interpreted the data?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still checking the details, so I don\u2019t want to overstate a specific case. But accounts tied to particular blocks and periods of redevelopment have made me look beyond neighborhood-wide averages\u2014especially for pressures like fees or landlord actions that may not show up clearly in rent data. I\u2019m comparing those accounts with the records for the same places and dates, while keeping people\u2019s identities private. When you choose a system boundary, do you ever revise it after seeing what the first calculation leaves out?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, I sometimes revise it if the first calculation leaves out an important interaction or makes the external impulse harder to justify neglecting. I\u2019ll clarify which objects and time interval matter, then check again what forces act across the boundary. It sounds similar to comparing accounts with records for the same blocks and dates\u2014does lining up that context usually make the discrepancies easier to understand?"
+        ],
+        [
+          "Klaus Mueller",
+          "Usually, yes. Matching the place and time can show whether the difference comes from neighborhood averages obscuring block-level changes, or from pressures like fees that the rent records don\u2019t capture. It doesn\u2019t resolve every discrepancy, though, so I\u2019m careful to note what each source measures and what it might miss. When you revise your system boundary, do you usually find the calculation changes much?"
+        ],
+        [
+          "Maria Lopez",
+          "It depends on what I left out. Including both objects in a collision often makes the interaction forces internal and simplifies the momentum calculation, but if an important external force acts during the interval, the result can change noticeably. I try to state the approximation and check whether the external impulse is small compared with the momentum change I\u2019m tracking. How are you documenting what the rent records and residents\u2019 accounts each leave out?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m keeping a note for each source about what it captures and what it may miss: rent records may not reflect fees or informal pressure, while residents\u2019 accounts offer detail but don\u2019t necessarily represent everyone\u2019s experience. I\u2019m comparing sources for the same places and dates, preserving context without identifying people, and being explicit when the evidence is incomplete. It sounds a bit like stating what your system boundary leaves out. How do you decide when an approximation is reasonable enough to use?"
+        ],
+        [
+          "Maria Lopez",
+          "I compare the neglected effect with the quantity I\u2019m trying to predict and the accuracy the problem needs. For momentum, I estimate the external impulse over the chosen interval and check whether it\u2019s small relative to the system\u2019s momentum change; if not, I include it or revise the boundary or interval. I also state the assumption so it\u2019s clear what could change the result. Your notes about what each source misses seem like a similar way to make limits explicit\u2014have you found a useful way to flag uncertainty when the records and accounts don\u2019t line up?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m marking where the sources agree, where they differ, and what might explain the difference\u2014such as gaps in the records or experiences that aren\u2019t captured by neighborhood averages. I\u2019ll avoid smoothing over unresolved discrepancies and note when the evidence is too limited to draw a firm conclusion. That way the uncertainty stays visible rather than getting mistaken for certainty. For your momentum problems, do you usually estimate the external impulse numerically or judge it from the setup?"
+        ],
+        [
+          "Maria Lopez",
+          "A bit of both. I first use the setup to identify which external forces could matter, then estimate their impulse\u2014roughly force times the collision interval\u2014and compare it with the momentum change or the problem\u2019s tolerance. If it\u2019s clearly small, I explain why I neglect it; if not, I include it or revisit the system and interval. Do you find that writing down what each source can and can\u2019t show helps when you explain an unresolved discrepancy?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, it helps me explain what a discrepancy might mean without pretending I\u2019ve resolved it. Separating each source\u2019s limitations from what remains uncertain also keeps me from overstating the evidence. Hope the momentum problems are going well\u2014are you feeling clearer about when to include external impulse?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Isabella Rodriguez catching up about Eddy\u2019s musical transition experiments and how open-ended, non-leading feedback can reveal listeners\u2019 interpretations, while comparing this with Isabella and John\u2019s efforts to make medication instructions clear and check understanding in context. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hi Isabella! Good to see you again. I\u2019ll let you finish helping customers\u2014when you get a quiet moment, I\u2019d love to catch up."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Hi Eddy! Good to see you too. Please get comfortable\u2014I\u2019ll come over as soon as things quiet down. I\u2019d love to hear how your musical transitions are coming along."
+        ],
+        [
+          "Eddy Lin",
+          "Thanks, Isabella! I\u2019ll get settled and keep studying. No rush\u2014I\u2019m looking forward to catching up when you have a moment."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Hey Eddy, things have finally quieted down a bit. How are your musical transitions coming along? I\u2019d love to hear what you and Klaus were discussing, too."
+        ],
+        [
+          "Eddy Lin",
+          "They\u2019re coming along! I\u2019m testing a transition that I want to feel natural and recognizable, and Klaus and I were talking about gathering feedback without losing its context\u2014he compares rent data with residents\u2019 accounts while protecting their privacy. I\u2019m trying a similar approach by asking listeners open-ended questions and paying attention to the order they hear things. How\u2019s your shift going now?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "It\u2019s finally slowed down, thankfully! What you and Klaus said about keeping feedback in context really resonates with something John and I were discussing. Ayesha\u2019s thesis looks at how trust, context, and audience shape whether people catch wordplay in Shakespeare\u2014and it reminded us how important it is to make medication instructions clear and check that they make sense to the person hearing them. I\u2019d love to hear more about how you\u2019re testing the transitions."
+        ],
+        [
+          "Eddy Lin",
+          "That\u2019s a great connection\u2014whether it\u2019s a musical cue or an instruction, the listener\u2019s context really matters. I\u2019m playing the transition for a few people without explaining what I intended, then asking open-ended questions about what they noticed and where it felt like the music shifted. I\u2019m also varying what comes before it, since the order can change how it lands. What kinds of questions have you and John found useful for checking whether someone really understands an instruction?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "We\u2019ve found it helps to ask people to explain the instructions back in their own words, rather than just asking if they understand. That gives them room to mention what\u2019s unclear, and we can gently fill in the gaps. Your open-ended questions sound like they do something similar for listeners\u2014have you noticed any patterns in what people pick up on when you change what comes before the transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes\u2014people tend to recognize the transition more readily when a small motif from it has appeared earlier, even if they can\u2019t name it. When I change what comes before, some hear it as a fresh start, while others hear it as a continuation, so I\u2019m trying to separate what they notice from what I hoped they\u2019d notice. Your approach of asking people to explain instructions back in their own words seems like a helpful parallel. Do you find people are comfortable pointing out what\u2019s unclear?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Usually, yes\u2014especially when we make it clear that it\u2019s completely okay to ask questions or say something doesn\u2019t make sense. Some people are hesitant at first, so keeping the tone relaxed and inviting them to explain it in their own words helps. I like your point about separating what listeners notice from what you hoped they\u2019d notice, too. Have you found that people are more comfortable sharing their impressions when you ask about a particular moment, or when you let them describe the whole transition first?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ve found it\u2019s best to let them describe the transition as a whole first, so I don\u2019t steer them toward what I\u2019m listening for. Then I can ask about a particular moment they mentioned and what they heard there. It seems a lot like your approach of making room for people to explain in their own words. Do you find that asking follow-up questions helps people feel more comfortable pointing out what\u2019s unclear?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Definitely. Gentle follow-up questions can show that we\u2019re listening, as long as they feel curious rather than like a quiz. I might ask, \u201cWhich part would you like me to explain another way?\u201d It\u2019s much easier for people to speak up when they know there\u2019s no wrong answer. Do you find that asking about a moment they noticed leads to useful follow-up questions about your transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes, they do. If someone points to a moment, I can ask what they heard changing there or what made the transition feel like a continuation or a fresh start, without suggesting an answer. That usually gives me something useful to explore. I like your \u201cWhich part would you like me to explain another way?\u201d\u2014it feels inviting rather than like a quiz."
+        ],
+        [
+          "Isabella Rodriguez",
+          "I\u2019m glad those questions are giving you useful things to explore. It sounds like you\u2019re making space for people\u2019s impressions without leading them\u2014that\u2019s such a thoughtful way to listen. Have their reactions changed how you\u2019re shaping the transition?"
+        ],
+        [
+          "Eddy Lin",
+          "Yes, their reactions have made me think the transition needs a clearer hint of what came before. I\u2019m trying a subtle return of the earlier motif, while keeping the shift understated, and I\u2019ll see whether listeners hear it as a continuation without me prompting them. Have you found that people\u2019s explanations sometimes reveal a misunderstanding you wouldn\u2019t have anticipated?"
+        ],
+        [
+          "Isabella Rodriguez",
+          "Yes, sometimes someone\u2019s explanation reveals they\u2019ve understood a phrase differently than we expected. Asking them to walk me through it in their own words helps me spot the gap without making them feel at fault, and then I can explain it another way. I like your idea of bringing back the earlier motif subtly\u2014what will you listen for to tell whether people hear it as a continuation?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        123,
+        27
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "Studying at the library and researching language in Shakespeare\u2019s plays (Consult library resources for scholarly interpretations) @ the Ville:Oak Hill College:library:bookshelf",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83c\udfb6",
+      "description": "Traveling home from Oak Hill College (conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        49,
+        30
+      ],
+      "pronunciatio": "\u2615\ud83d\udcac",
+      "description": "Spending time with Jennifer (Catch up and share stories) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83c\udfb5",
+      "description": "Taking a short break (conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83e\ude7a",
+      "description": "Helping customers at the pharmacy counter (Prepare and dispense medications) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        66
+      ],
+      "pronunciatio": "\ud83d\udc69\u200d\ud83c\udf73",
+      "description": "Going home to eat dinner with Jane (Prepare dinner with Jane) @ the Ville:Moreno family's house:kitchen:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:17:40"
+  }
+}

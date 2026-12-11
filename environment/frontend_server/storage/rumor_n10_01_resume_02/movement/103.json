@@ -1,0 +1,487 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+      "description": "Standing at the counter, serving customers and making them feel welcome (Greet customers warmly and help them settle in) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\u23f0\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "Working on his gentrification research paper at the library (Review research notes and sources) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        114,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Eddy Lin discussing ethical approaches, virtue, and practical wisdom while connecting them to Eddy\u2019s jazz-and-ambient composition project and his process of refining it through listening and feedback @ <persona> Mei Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hi Mei! I heard you teaching philosophy\u2014what core idea are you discussing today?"
+        ],
+        [
+          "Mei Lin",
+          "Hi, Eddy! We're discussing foundational philosophical questions, like how we decide whether an action is right or wrong and how to think carefully about what we believe. How are your classes going?"
+        ],
+        [
+          "Eddy Lin",
+          "They\u2019re going well! I\u2019ve been working on a composition project and studying music theory. That sounds fascinating\u2014what approaches are you comparing for deciding whether an action is right or wrong?"
+        ],
+        [
+          "Mei Lin",
+          "We\u2019re comparing a few approaches: consequentialism asks us to consider the results of an action, while duty-based ethics focuses on whether it follows moral principles. We\u2019re also looking at virtue ethics, which asks what a good or thoughtful person would do. Your composition project sounds interesting\u2014what\u2019s it about?"
+        ],
+        [
+          "Eddy Lin",
+          "It\u2019s a piece exploring how different musical styles can shape a listener\u2019s mood. I like how those ethical approaches ask us to consider consequences, principles, and character from different angles. Which one do you find most convincing?"
+        ],
+        [
+          "Mei Lin",
+          "I find virtue ethics especially compelling because it asks us to think about the kind of person we want to become, though consequences and principles matter too. Your project seems to explore a similar question about how choices shape an experience\u2014what musical styles are you combining?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m combining jazz and ambient music: the improvisation in jazz can feel lively and unpredictable, while the ambient layers create a calmer atmosphere. I\u2019m curious whether the contrast will shift the listener\u2019s mood. What do you think makes someone a virtuous person?"
+        ],
+        [
+          "Mei Lin",
+          "I think a virtuous person develops good qualities\u2014like honesty, compassion, and courage\u2014and practices them consistently. Practical wisdom matters too: it helps someone choose how to act in a particular situation. Your musical contrast is a little like that balance, with jazz\u2019s spontaneity and ambient music\u2019s calm working together. What mood are you hoping listeners will feel by the end?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m hoping listeners feel calmer by the end, but still carry a little of the jazz\u2019s energy and unpredictability with them. Maybe the piece can suggest that a thoughtful balance of spontaneity and calm helps shape how we respond to a situation. How would you describe practical wisdom in everyday life?"
+        ],
+        [
+          "Mei Lin",
+          "Practical wisdom is knowing how to apply good judgment in a specific situation\u2014not just knowing what\u2019s right in theory. In everyday life, it might mean pausing to listen when someone is upset, then choosing a kind and honest response that fits the moment. It\u2019s a bit like balancing the energy and calm in your piece. What choices are you making to guide that shift in mood?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m gradually easing the jazz rhythms and dynamics while letting the ambient layers become more prominent, but I\u2019ll keep a small jazz motif near the end so some of that energy remains. I\u2019m hoping the transition feels natural rather than abrupt. What helps you decide which response fits a particular situation?"
+        ],
+        [
+          "Mei Lin",
+          "I try to listen carefully first, then consider what the person needs, what my values call for, and what the likely effects of my response might be. Practical wisdom is finding a kind and honest response that fits the situation rather than relying on a rule alone. How do you decide when to let the jazz motif come through in your piece?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ll let the motif come through at moments when the ambient layers have settled, especially near the end, so it feels like a gentle reminder of the piece\u2019s earlier energy rather than a sudden return. I\u2019m still experimenting with how quietly it can appear and remain recognizable. Do you think practical wisdom is something people can learn through experience?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, I think practical wisdom can grow through experience. We learn by trying to respond thoughtfully, reflecting on what happened, and listening to feedback from people we trust. Experience gives us examples to draw on, though we still need to stay open-minded because each situation is different. Your experiments with the musical transition sound like a similar process\u2014trying things, listening closely, and adjusting. Have you found a version of the ending that feels right yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m getting close. The current ending lets the ambient layers settle before the jazz motif returns softly, but I\u2019m still adjusting its volume so it feels like a gentle reminder rather than a new surge of energy. I\u2019ll ask a few classmates to listen and tell me how the transition feels. When you\u2019re reflecting on an experience, what kind of feedback do you find most helpful?"
+        ],
+        [
+          "Mei Lin",
+          "I find specific, thoughtful feedback most helpful\u2014especially when someone describes what they experienced and points to the moment that shaped it, rather than simply saying whether they liked it. It can also help to hear from people with different perspectives. Asking your classmates what they feel when the motif returns, and whether the transition feels natural, sounds like a great way to refine the ending."
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        114,
+        51
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Wolfgang Schulz discussing their studies: Ayesha\u2019s thesis on Shakespearean wordplay and imagery, especially examples in Hamlet, and Wolfgang\u2019s chemistry exam preparation, including reaction mechanisms and effective study strategies @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Wolfgang! How\u2019s your chemistry coursework going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hi, Ayesha! It\u2019s going well\u2014I\u2019ve been reviewing chemistry for my exams and trying to make my study sessions more efficient. How are your classes going?"
+        ],
+        [
+          "Ayesha Khan",
+          "My classes are going well, thanks! I\u2019m taking writing classes and working on my thesis about language in Shakespeare\u2019s plays. What\u2019s been helping you make your study sessions more efficient?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019ve been using focused, timed study sessions and taking short breaks between them. Working through practice problems instead of just rereading my notes has helped too. Your thesis sounds fascinating\u2014what part of Shakespeare\u2019s language are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at how Shakespeare uses wordplay and imagery to shape the characters and themes. I\u2019m still narrowing down my focus, so your tip about working through practice problems is helpful\u2014good luck with your exams!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Ayesha! Your thesis sounds really interesting\u2014wordplay and imagery must give you plenty to explore. Good luck narrowing down your focus!"
+        ],
+        [
+          "Ayesha Khan",
+          "Thanks, Wolfgang! I\u2019ll keep exploring those ideas. Which chemistry topics are you focusing on for your exams?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on the topics most likely to come up on the exam, especially reaction mechanisms and chemical equilibrium. I\u2019m using practice problems to see which areas need more work. What Shakespeare play are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I haven\u2019t settled on one play yet\u2014I\u2019m comparing a few to see where wordplay and imagery most strongly shape the characters and themes. Hamlet is one possibility. What do you find most challenging about reaction mechanisms?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I find keeping track of electron movement and predicting which pathway is favored the most challenging. Drawing out each step helps, but I still need plenty of practice. Hamlet sounds like an interesting choice\u2014have you found a passage where the wordplay really stands out?"
+        ],
+        [
+          "Ayesha Khan",
+          "One passage I\u2019m considering is Hamlet\u2019s \u201ca little more than kin, and less than kind\u201d\u2014the play on \u201ckin\u201d and \u201ckind\u201d hints at his hostility toward Claudius. I\u2019m still comparing it with other examples. Do drawing out the steps help you see which reaction pathway is favored?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, drawing out each step helps me follow the electron movement and compare possible pathways. I still have to consider things like the reaction conditions and the stability of intermediates to decide which route is favored. That \u201ckin\u201d and \u201ckind\u201d example is great\u2014have you found any other wordplay that might make a useful comparison?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m also considering Hamlet\u2019s \u201cI am too much i\u2019 the sun,\u201d which plays on \u201csun\u201d and \u201cson\u201d to capture his discomfort with being Claudius\u2019s stepson. It could make an interesting comparison with \u201ckin\u201d and \u201ckind.\u201d Thanks for asking! For your reaction mechanisms, do you have a particular way of practicing electron movement?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually draw the mechanism one step at a time, adding curved arrows for each electron movement and checking the charges and intermediates after every step. Then I compare possible pathways under the reaction conditions and work a few problems without looking at the solutions. The \u201csun\u201d and \u201cson\u201d example is a great comparison with \u201ckin\u201d and \u201ckind\u201d\u2014are you leaning toward Hamlet for your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m leaning toward Hamlet, especially with those two examples, but I want to compare them with a few passages from other plays before deciding. Your step-by-step approach sounds really helpful\u2014what reaction conditions do you find most important when comparing pathways?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I pay closest attention to the solvent, temperature, and whether there\u2019s a catalyst, since they can affect intermediate stability and which pathway is favored. The concentrations of the reactants can matter too, depending on the reaction. Comparing those conditions alongside the mechanism helps me decide. What other plays are you considering for comparison?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        113,
+        27
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Eddy Lin discussing ethical approaches, virtue, and practical wisdom while connecting them to Eddy\u2019s jazz-and-ambient composition project and his process of refining it through listening and feedback @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hi Mei! I heard you teaching philosophy\u2014what core idea are you discussing today?"
+        ],
+        [
+          "Mei Lin",
+          "Hi, Eddy! We're discussing foundational philosophical questions, like how we decide whether an action is right or wrong and how to think carefully about what we believe. How are your classes going?"
+        ],
+        [
+          "Eddy Lin",
+          "They\u2019re going well! I\u2019ve been working on a composition project and studying music theory. That sounds fascinating\u2014what approaches are you comparing for deciding whether an action is right or wrong?"
+        ],
+        [
+          "Mei Lin",
+          "We\u2019re comparing a few approaches: consequentialism asks us to consider the results of an action, while duty-based ethics focuses on whether it follows moral principles. We\u2019re also looking at virtue ethics, which asks what a good or thoughtful person would do. Your composition project sounds interesting\u2014what\u2019s it about?"
+        ],
+        [
+          "Eddy Lin",
+          "It\u2019s a piece exploring how different musical styles can shape a listener\u2019s mood. I like how those ethical approaches ask us to consider consequences, principles, and character from different angles. Which one do you find most convincing?"
+        ],
+        [
+          "Mei Lin",
+          "I find virtue ethics especially compelling because it asks us to think about the kind of person we want to become, though consequences and principles matter too. Your project seems to explore a similar question about how choices shape an experience\u2014what musical styles are you combining?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m combining jazz and ambient music: the improvisation in jazz can feel lively and unpredictable, while the ambient layers create a calmer atmosphere. I\u2019m curious whether the contrast will shift the listener\u2019s mood. What do you think makes someone a virtuous person?"
+        ],
+        [
+          "Mei Lin",
+          "I think a virtuous person develops good qualities\u2014like honesty, compassion, and courage\u2014and practices them consistently. Practical wisdom matters too: it helps someone choose how to act in a particular situation. Your musical contrast is a little like that balance, with jazz\u2019s spontaneity and ambient music\u2019s calm working together. What mood are you hoping listeners will feel by the end?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m hoping listeners feel calmer by the end, but still carry a little of the jazz\u2019s energy and unpredictability with them. Maybe the piece can suggest that a thoughtful balance of spontaneity and calm helps shape how we respond to a situation. How would you describe practical wisdom in everyday life?"
+        ],
+        [
+          "Mei Lin",
+          "Practical wisdom is knowing how to apply good judgment in a specific situation\u2014not just knowing what\u2019s right in theory. In everyday life, it might mean pausing to listen when someone is upset, then choosing a kind and honest response that fits the moment. It\u2019s a bit like balancing the energy and calm in your piece. What choices are you making to guide that shift in mood?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m gradually easing the jazz rhythms and dynamics while letting the ambient layers become more prominent, but I\u2019ll keep a small jazz motif near the end so some of that energy remains. I\u2019m hoping the transition feels natural rather than abrupt. What helps you decide which response fits a particular situation?"
+        ],
+        [
+          "Mei Lin",
+          "I try to listen carefully first, then consider what the person needs, what my values call for, and what the likely effects of my response might be. Practical wisdom is finding a kind and honest response that fits the situation rather than relying on a rule alone. How do you decide when to let the jazz motif come through in your piece?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ll let the motif come through at moments when the ambient layers have settled, especially near the end, so it feels like a gentle reminder of the piece\u2019s earlier energy rather than a sudden return. I\u2019m still experimenting with how quietly it can appear and remain recognizable. Do you think practical wisdom is something people can learn through experience?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, I think practical wisdom can grow through experience. We learn by trying to respond thoughtfully, reflecting on what happened, and listening to feedback from people we trust. Experience gives us examples to draw on, though we still need to stay open-minded because each situation is different. Your experiments with the musical transition sound like a similar process\u2014trying things, listening closely, and adjusting. Have you found a version of the ending that feels right yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m getting close. The current ending lets the ambient layers settle before the jazz motif returns softly, but I\u2019m still adjusting its volume so it feels like a gentle reminder rather than a new surge of energy. I\u2019ll ask a few classmates to listen and tell me how the transition feels. When you\u2019re reflecting on an experience, what kind of feedback do you find most helpful?"
+        ],
+        [
+          "Mei Lin",
+          "I find specific, thoughtful feedback most helpful\u2014especially when someone describes what they experienced and points to the moment that shaped it, rather than simply saying whether they liked it. It can also help to hear from people with different perspectives. Asking your classmates what they feel when the motif returns, and whether the transition feels natural, sounds like a great way to refine the ending."
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        63,
+        30
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Tom Moreno discussing Sam\u2019s book about naval voyages, Tom\u2019s busy store and ledger, an unexpected pear order, and a warning about a drink that has been making people sick @ <persona> Tom Moreno",
+      "chat": [
+        [
+          "Sam Moore",
+          "Morning, Tom! Taking a well-earned break? I\u2019m settling in with a book. Just steer clear of that new drink\u2014they say it\u2019s been making people sick."
+        ],
+        [
+          "Tom Moreno",
+          "I can decide what to drink for myself, Sam. But if people are getting sick, I\u2019ll keep an eye out. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "A history book about old naval voyages\u2014some habits from the Navy never quite leave you. What are you reading these days, Tom?"
+        ],
+        [
+          "Tom Moreno",
+          "I haven\u2019t had much time for reading lately\u2014running the store keeps me busy. That naval book sounds interesting, though. What voyage are you reading about?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading about the long voyages sailors made before modern navigation\u2014remarkable how they relied on careful planning and teamwork. Running a store must keep you just as busy; how\u2019s business been lately?"
+        ],
+        [
+          "Tom Moreno",
+          "Business is keeping me on my toes, but we\u2019re managing. A store takes planning and teamwork too\u2014especially when the customers keep coming. What part of the voyage are you at?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m at the part where they\u2019re navigating by the stars and keeping careful logs. It\u2019s impressive how much they depended on one another. I imagine keeping a store running takes that same kind of coordination\u2014what\u2019s been keeping you busiest lately?"
+        ],
+        [
+          "Tom Moreno",
+          "Mostly keeping up with customer orders and making sure the shelves stay stocked. It keeps me moving, but I can handle it. How\u2019s the crew in that voyage keeping their logs?"
+        ],
+        [
+          "Sam Moore",
+          "They kept careful notes on their position, the weather, and the course they\u2019d taken\u2014those logs could make all the difference on a long voyage. Sounds a bit like keeping track of orders and stock at your store. Do you have a system that makes it easier?"
+        ],
+        [
+          "Tom Moreno",
+          "We track orders and stock in the store ledger\u2014nothing fancy, but it gets the job done. I don't need a sailor's log to keep my shelves straight. What kind of details do they write down?"
+        ],
+        [
+          "Sam Moore",
+          "They\u2019d note their position, the weather, the direction and distance they\u2019d traveled, and any landmarks or changes in course. A good ledger sounds much the same in spirit\u2014just with fewer stars overhead. Is there anything in your system you\u2019ve found especially useful?"
+        ],
+        [
+          "Tom Moreno",
+          "The useful part is seeing which items are running low before customers start asking for them. Keeps the shelves stocked and the orders straight\u2014no stars required. Do those sailors ever get where they\u2019re going?"
+        ],
+        [
+          "Sam Moore",
+          "They did\u2014though sometimes not without a few wrong turns and plenty of patience. Careful notes and teamwork helped them find their way. Sounds like your ledger does the same for the store, Tom. Have you ever had an order surprise you?"
+        ],
+        [
+          "Tom Moreno",
+          "Sure\u2014just last week someone ordered a whole crate of pears when we\u2019d barely had any in stock. We got it sorted, though. You ever run into a surprise on one of those voyages?"
+        ],
+        [
+          "Sam Moore",
+          "Oh, certainly. One voyage I read about was thrown off course by a sudden change in the weather. The crew kept calm, updated their logs, and adjusted their route\u2014much like you did with that unexpected crate of pears. Did you manage to find a buyer for them?"
+        ],
+        [
+          "Tom Moreno",
+          "We did\u2014a nearby cafe took some, and the rest sold pretty quickly. Took a bit of hustling, but we got it handled. What happened to the crew after they changed course?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        115,
+        51
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Wolfgang Schulz discussing their studies: Ayesha\u2019s thesis on Shakespearean wordplay and imagery, especially examples in Hamlet, and Wolfgang\u2019s chemistry exam preparation, including reaction mechanisms and effective study strategies @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Wolfgang! How\u2019s your chemistry coursework going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hi, Ayesha! It\u2019s going well\u2014I\u2019ve been reviewing chemistry for my exams and trying to make my study sessions more efficient. How are your classes going?"
+        ],
+        [
+          "Ayesha Khan",
+          "My classes are going well, thanks! I\u2019m taking writing classes and working on my thesis about language in Shakespeare\u2019s plays. What\u2019s been helping you make your study sessions more efficient?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019ve been using focused, timed study sessions and taking short breaks between them. Working through practice problems instead of just rereading my notes has helped too. Your thesis sounds fascinating\u2014what part of Shakespeare\u2019s language are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m looking at how Shakespeare uses wordplay and imagery to shape the characters and themes. I\u2019m still narrowing down my focus, so your tip about working through practice problems is helpful\u2014good luck with your exams!"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Thanks, Ayesha! Your thesis sounds really interesting\u2014wordplay and imagery must give you plenty to explore. Good luck narrowing down your focus!"
+        ],
+        [
+          "Ayesha Khan",
+          "Thanks, Wolfgang! I\u2019ll keep exploring those ideas. Which chemistry topics are you focusing on for your exams?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m focusing on the topics most likely to come up on the exam, especially reaction mechanisms and chemical equilibrium. I\u2019m using practice problems to see which areas need more work. What Shakespeare play are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I haven\u2019t settled on one play yet\u2014I\u2019m comparing a few to see where wordplay and imagery most strongly shape the characters and themes. Hamlet is one possibility. What do you find most challenging about reaction mechanisms?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I find keeping track of electron movement and predicting which pathway is favored the most challenging. Drawing out each step helps, but I still need plenty of practice. Hamlet sounds like an interesting choice\u2014have you found a passage where the wordplay really stands out?"
+        ],
+        [
+          "Ayesha Khan",
+          "One passage I\u2019m considering is Hamlet\u2019s \u201ca little more than kin, and less than kind\u201d\u2014the play on \u201ckin\u201d and \u201ckind\u201d hints at his hostility toward Claudius. I\u2019m still comparing it with other examples. Do drawing out the steps help you see which reaction pathway is favored?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, drawing out each step helps me follow the electron movement and compare possible pathways. I still have to consider things like the reaction conditions and the stability of intermediates to decide which route is favored. That \u201ckin\u201d and \u201ckind\u201d example is great\u2014have you found any other wordplay that might make a useful comparison?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m also considering Hamlet\u2019s \u201cI am too much i\u2019 the sun,\u201d which plays on \u201csun\u201d and \u201cson\u201d to capture his discomfort with being Claudius\u2019s stepson. It could make an interesting comparison with \u201ckin\u201d and \u201ckind.\u201d Thanks for asking! For your reaction mechanisms, do you have a particular way of practicing electron movement?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually draw the mechanism one step at a time, adding curved arrows for each electron movement and checking the charges and intermediates after every step. Then I compare possible pathways under the reaction conditions and work a few problems without looking at the solutions. The \u201csun\u201d and \u201cson\u201d example is a great comparison with \u201ckin\u201d and \u201ckind\u201d\u2014are you leaning toward Hamlet for your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m leaning toward Hamlet, especially with those two examples, but I want to compare them with a few passages from other plays before deciding. Your step-by-step approach sounds really helpful\u2014what reaction conditions do you find most important when comparing pathways?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I pay closest attention to the solvent, temperature, and whether there\u2019s a catalyst, since they can affect intermediate stability and which pathway is favored. The concentrations of the reactants can matter too, depending on the reaction. Comparing those conditions alongside the mechanism helps me decide. What other plays are you considering for comparison?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        51
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83e\udd1d",
+      "description": "Opening the pharmacy counter and helping customers @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        60,
+        32
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Tom Moreno discussing Sam\u2019s book about naval voyages, Tom\u2019s busy store and ledger, an unexpected pear order, and a warning about a drink that has been making people sick @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Morning, Tom! Taking a well-earned break? I\u2019m settling in with a book. Just steer clear of that new drink\u2014they say it\u2019s been making people sick."
+        ],
+        [
+          "Tom Moreno",
+          "I can decide what to drink for myself, Sam. But if people are getting sick, I\u2019ll keep an eye out. What are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "A history book about old naval voyages\u2014some habits from the Navy never quite leave you. What are you reading these days, Tom?"
+        ],
+        [
+          "Tom Moreno",
+          "I haven\u2019t had much time for reading lately\u2014running the store keeps me busy. That naval book sounds interesting, though. What voyage are you reading about?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading about the long voyages sailors made before modern navigation\u2014remarkable how they relied on careful planning and teamwork. Running a store must keep you just as busy; how\u2019s business been lately?"
+        ],
+        [
+          "Tom Moreno",
+          "Business is keeping me on my toes, but we\u2019re managing. A store takes planning and teamwork too\u2014especially when the customers keep coming. What part of the voyage are you at?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m at the part where they\u2019re navigating by the stars and keeping careful logs. It\u2019s impressive how much they depended on one another. I imagine keeping a store running takes that same kind of coordination\u2014what\u2019s been keeping you busiest lately?"
+        ],
+        [
+          "Tom Moreno",
+          "Mostly keeping up with customer orders and making sure the shelves stay stocked. It keeps me moving, but I can handle it. How\u2019s the crew in that voyage keeping their logs?"
+        ],
+        [
+          "Sam Moore",
+          "They kept careful notes on their position, the weather, and the course they\u2019d taken\u2014those logs could make all the difference on a long voyage. Sounds a bit like keeping track of orders and stock at your store. Do you have a system that makes it easier?"
+        ],
+        [
+          "Tom Moreno",
+          "We track orders and stock in the store ledger\u2014nothing fancy, but it gets the job done. I don't need a sailor's log to keep my shelves straight. What kind of details do they write down?"
+        ],
+        [
+          "Sam Moore",
+          "They\u2019d note their position, the weather, the direction and distance they\u2019d traveled, and any landmarks or changes in course. A good ledger sounds much the same in spirit\u2014just with fewer stars overhead. Is there anything in your system you\u2019ve found especially useful?"
+        ],
+        [
+          "Tom Moreno",
+          "The useful part is seeing which items are running low before customers start asking for them. Keeps the shelves stocked and the orders straight\u2014no stars required. Do those sailors ever get where they\u2019re going?"
+        ],
+        [
+          "Sam Moore",
+          "They did\u2014though sometimes not without a few wrong turns and plenty of patience. Careful notes and teamwork helped them find their way. Sounds like your ledger does the same for the store, Tom. Have you ever had an order surprise you?"
+        ],
+        [
+          "Tom Moreno",
+          "Sure\u2014just last week someone ordered a whole crate of pears when we\u2019d barely had any in stock. We got it sorted, though. You ever run into a surprise on one of those voyages?"
+        ],
+        [
+          "Sam Moore",
+          "Oh, certainly. One voyage I read about was thrown off course by a sudden change in the weather. The crew kept calm, updated their logs, and adjusted their route\u2014much like you did with that unexpected crate of pears. Did you manage to find a buyer for them?"
+        ],
+        [
+          "Tom Moreno",
+          "We did\u2014a nearby cafe took some, and the rest sold pretty quickly. Took a bit of hustling, but we got it handled. What happened to the crew after they changed course?"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:17:10"
+  }
+}

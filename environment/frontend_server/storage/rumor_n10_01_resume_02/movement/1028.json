@@ -1,0 +1,333 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        82,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfad",
+      "description": "Serving customers and making them feel welcome at the counter (conversing about Eddy Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience affect recognition of wordplay in Hamlet and Romeo and Juliet, its analogy to clear medication instructions, and catching up after Isabella\u2019s lunch rush) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        22
+      ],
+      "pronunciatio": "\ud83e\uddee\u269b\ufe0f",
+      "description": "Studying physics at Oak Hill College (Work through physics problem sets) (Work through the physics problems) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Klaus Mueller discussing Klaus\u2019s research on how redevelopment affects longtime, low-income residents, including rent and displacement data and residents\u2019 accounts, alongside the importance of consent, context, and checking understanding, as they chat about their plans after lunch. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Hello, Klaus! Mind if I join you for a moment? How\u2019s your lunch, and how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Of course, Sam\u2014please join me. Lunch is good, and my day\u2019s going well. I\u2019m making progress on my paper about gentrification. How\u2019s your lunch?"
+        ],
+        [
+          "Sam Moore",
+          "Lunch is treating me well, thanks. A paper on gentrification sounds like quite a project\u2014what angle are you taking?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how redevelopment affects longtime, low-income residents\u2014especially rent increases and displacement. I\u2019m trying to pair the data with residents\u2019 own accounts and fairly consider who benefits, and whether longtime residents can afford to stay. What have you been thinking about lately?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve been thinking about how much trust depends on clear signals\u2014and on asking people what they need instead of assuming. That seems especially important when redevelopment affects a neighborhood; the numbers matter, but residents\u2019 own stories can show what those changes mean day to day. How are you gathering their accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "That\u2019s a good point. I\u2019m pairing housing and displacement data with residents\u2019 accounts from community reports and interviews, and I want to be careful not to treat any one person\u2019s experience as representative of everyone. If I speak with residents directly, I\u2019ll ask what they want people to understand rather than assume. How do you make sure a signal comes across clearly without speaking for someone else?"
+        ],
+        [
+          "Sam Moore",
+          "In the Navy, we learned that a clear signal wasn\u2019t the same as deciding what someone meant\u2014it meant making your own purpose plain and checking you\u2019d understood theirs. You might tell residents why you\u2019re asking, let them choose what they\u2019re comfortable sharing, and reflect back what you heard: \u201cHave I got that right?\u201d Then keep their words in context and be clear whose experience you\u2019re describing. No single account speaks for a whole neighborhood, but each deserves to be heard on its own terms. What do you think would help residents feel their accounts are being represented fairly?"
+        ],
+        [
+          "Klaus Mueller",
+          "I think being transparent about the paper\u2019s purpose, getting consent, and letting people decide what they\u2019re comfortable sharing would help. I\u2019d also keep their words in context, distinguish individual accounts from broader patterns, and check my interpretation with them when possible. That seems like a good way to show I\u2019m listening rather than putting words in their mouths. How did you handle it when a signal was misunderstood?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019d stop and verify rather than let a guess turn into an order. I remember learning to repeat the message back in plain language and ask for confirmation\u2014better a few extra seconds than a ship heading the wrong way. For your paper, that same habit of checking your interpretation with residents seems wise. Have you thought about how you\u2019ll handle it if someone later says you\u2019ve misunderstood their account?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d thank them for telling me, ask what I misunderstood, and correct my notes or draft. I\u2019d also make sure they\u2019re comfortable with how their account is used and leave out anything they\u2019d rather not share. A follow-up check seems worthwhile\u2014did you ever have a signal misunderstanding that taught you a better way to verify?"
+        ],
+        [
+          "Sam Moore",
+          "I did. Once, a brief radio message was heard as an instruction when I meant it as a status update. Nobody was in danger, thankfully, but it taught me not to rely on shorthand when the stakes are high. After that, I\u2019d state the purpose plainly and ask the other person to repeat back what they understood\u2014not as a test, but to catch any crossed wires early. Your follow-up check with residents sounds like the same kind of care. Have you had a chance to try that approach with anyone yet?"
+        ],
+        [
+          "Klaus Mueller",
+          "I haven\u2019t had a chance to try it directly yet; so far I\u2019ve been working with published interviews and community reports. If I speak with residents, I\u2019ll make room for them to correct my understanding and decide what they\u2019re comfortable having included. Thanks for sharing that example\u2014it\u2019s a good reminder not to rely on shorthand. Did repeating messages back become a habit for you after that?"
+        ],
+        [
+          "Sam Moore",
+          "It did, especially when the stakes were high. We made a habit of confirming the important parts in plain language\u2014not because we distrusted one another, but because even good people can hear a message differently. It\u2019s served me well outside the Navy, too. Sounds like you\u2019re building that same care into your paper. What part are you working on next?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m going to work next on the section that brings the rent and displacement data together with residents\u2019 accounts, while making clear where the evidence shows broader patterns and where it reflects one person\u2019s experience. Your point about checking understanding will help me be careful with that. What are you working on after lunch?"
+        ],
+        [
+          "Sam Moore",
+          "After lunch, I\u2019ll take a walk around Johnson Park, then come back here to Hobbs Cafe and settle in with a book. A little fresh air before reading keeps the mind shipshape! What kinds of rent and displacement data are you using for your section?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing rent trends with eviction and displacement figures from community reports, then reading those alongside residents\u2019 accounts. I\u2019ll be careful about what the data can\u2014and can\u2019t\u2014show, and distinguish broader patterns from individual experiences. What book are you planning to read?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        79,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfad",
+      "description": "Continuing classes at Oak Hill College (conversing about Eddy Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience affect recognition of wordplay in Hamlet and Romeo and Juliet, its analogy to clear medication instructions, and catching up after Isabella\u2019s lunch rush) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        115,
+        25
+      ],
+      "pronunciatio": "\ud83c\udf93",
+      "description": "Attending classes at Oak Hill College @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Mei Lin taking a brief coffee-and-muffin break, discussing his busy morning at the pharmacy, her philosophy class preparation, and his return to work by 12:30 @ <persona> John Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, I'm glad we could meet for a quick break. How's your philosophy class preparation going? Shall we get some coffee and a snack?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m glad we could meet too! Class prep is going well\u2014I\u2019ve been reviewing my materials this morning. Coffee and a snack sound perfect. How\u2019s your morning at the pharmacy been?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s been a busy morning, but everything\u2019s going smoothly at the counter. I\u2019m glad I could step away for a bit\u2014what coffee and snack are you in the mood for?"
+        ],
+        [
+          "Mei Lin",
+          "A latte and a muffin sound lovely. What would you like? We can enjoy a few quiet minutes before we head back."
+        ],
+        [
+          "John Lin",
+          "A coffee and a muffin sound good to me too. Let\u2019s order and enjoy a few quiet minutes together before I head back to the pharmacy."
+        ],
+        [
+          "Mei Lin",
+          "Sounds good. Let\u2019s order our coffee and muffins, then enjoy a few quiet minutes together. I\u2019m glad we could fit this in today."
+        ],
+        [
+          "John Lin",
+          "Me too, Mei. I\u2019m glad we could make time for this. Let\u2019s enjoy our coffee and muffins before I head back to the pharmacy."
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m glad too. Let\u2019s enjoy our coffee and muffins\u2014how has the rest of your morning been at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s been busy, but everything\u2019s gone smoothly and I\u2019ve been able to help everyone at the counter. This break with you has been a lovely pause. How are you feeling about your philosophy class now that you\u2019ve reviewed your materials?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m feeling much more confident now that I\u2019ve reviewed everything. I\u2019m looking forward to class\u2014and this little break has helped me recharge. How much longer do you have before you need to get back to the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "I have a few more minutes before I need to head back by 12:30. Let\u2019s enjoy our coffee and muffins a little longer."
+        ],
+        [
+          "Mei Lin",
+          "That sounds lovely. Let\u2019s enjoy these last few minutes together, and then you can head back to the pharmacy."
+        ],
+        [
+          "John Lin",
+          "Absolutely, Mei. Let\u2019s enjoy these last few minutes together. I\u2019m glad we got to catch up, and I\u2019ll head back to the pharmacy by 12:30."
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Klaus Mueller discussing Klaus\u2019s research on how redevelopment affects longtime, low-income residents, including rent and displacement data and residents\u2019 accounts, alongside the importance of consent, context, and checking understanding, as they chat about their plans after lunch. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Sam Moore",
+          "Hello, Klaus! Mind if I join you for a moment? How\u2019s your lunch, and how\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Of course, Sam\u2014please join me. Lunch is good, and my day\u2019s going well. I\u2019m making progress on my paper about gentrification. How\u2019s your lunch?"
+        ],
+        [
+          "Sam Moore",
+          "Lunch is treating me well, thanks. A paper on gentrification sounds like quite a project\u2014what angle are you taking?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how redevelopment affects longtime, low-income residents\u2014especially rent increases and displacement. I\u2019m trying to pair the data with residents\u2019 own accounts and fairly consider who benefits, and whether longtime residents can afford to stay. What have you been thinking about lately?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve been thinking about how much trust depends on clear signals\u2014and on asking people what they need instead of assuming. That seems especially important when redevelopment affects a neighborhood; the numbers matter, but residents\u2019 own stories can show what those changes mean day to day. How are you gathering their accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "That\u2019s a good point. I\u2019m pairing housing and displacement data with residents\u2019 accounts from community reports and interviews, and I want to be careful not to treat any one person\u2019s experience as representative of everyone. If I speak with residents directly, I\u2019ll ask what they want people to understand rather than assume. How do you make sure a signal comes across clearly without speaking for someone else?"
+        ],
+        [
+          "Sam Moore",
+          "In the Navy, we learned that a clear signal wasn\u2019t the same as deciding what someone meant\u2014it meant making your own purpose plain and checking you\u2019d understood theirs. You might tell residents why you\u2019re asking, let them choose what they\u2019re comfortable sharing, and reflect back what you heard: \u201cHave I got that right?\u201d Then keep their words in context and be clear whose experience you\u2019re describing. No single account speaks for a whole neighborhood, but each deserves to be heard on its own terms. What do you think would help residents feel their accounts are being represented fairly?"
+        ],
+        [
+          "Klaus Mueller",
+          "I think being transparent about the paper\u2019s purpose, getting consent, and letting people decide what they\u2019re comfortable sharing would help. I\u2019d also keep their words in context, distinguish individual accounts from broader patterns, and check my interpretation with them when possible. That seems like a good way to show I\u2019m listening rather than putting words in their mouths. How did you handle it when a signal was misunderstood?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019d stop and verify rather than let a guess turn into an order. I remember learning to repeat the message back in plain language and ask for confirmation\u2014better a few extra seconds than a ship heading the wrong way. For your paper, that same habit of checking your interpretation with residents seems wise. Have you thought about how you\u2019ll handle it if someone later says you\u2019ve misunderstood their account?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d thank them for telling me, ask what I misunderstood, and correct my notes or draft. I\u2019d also make sure they\u2019re comfortable with how their account is used and leave out anything they\u2019d rather not share. A follow-up check seems worthwhile\u2014did you ever have a signal misunderstanding that taught you a better way to verify?"
+        ],
+        [
+          "Sam Moore",
+          "I did. Once, a brief radio message was heard as an instruction when I meant it as a status update. Nobody was in danger, thankfully, but it taught me not to rely on shorthand when the stakes are high. After that, I\u2019d state the purpose plainly and ask the other person to repeat back what they understood\u2014not as a test, but to catch any crossed wires early. Your follow-up check with residents sounds like the same kind of care. Have you had a chance to try that approach with anyone yet?"
+        ],
+        [
+          "Klaus Mueller",
+          "I haven\u2019t had a chance to try it directly yet; so far I\u2019ve been working with published interviews and community reports. If I speak with residents, I\u2019ll make room for them to correct my understanding and decide what they\u2019re comfortable having included. Thanks for sharing that example\u2014it\u2019s a good reminder not to rely on shorthand. Did repeating messages back become a habit for you after that?"
+        ],
+        [
+          "Sam Moore",
+          "It did, especially when the stakes were high. We made a habit of confirming the important parts in plain language\u2014not because we distrusted one another, but because even good people can hear a message differently. It\u2019s served me well outside the Navy, too. Sounds like you\u2019re building that same care into your paper. What part are you working on next?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m going to work next on the section that brings the rent and displacement data together with residents\u2019 accounts, while making clear where the evidence shows broader patterns and where it reflects one person\u2019s experience. Your point about checking understanding will help me be careful with that. What are you working on after lunch?"
+        ],
+        [
+          "Sam Moore",
+          "After lunch, I\u2019ll take a walk around Johnson Park, then come back here to Hobbs Cafe and settle in with a book. A little fresh air before reading keeps the mind shipshape! What kinds of rent and displacement data are you using for your section?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m comparing rent trends with eviction and displacement figures from community reports, then reading those alongside residents\u2019 accounts. I\u2019ll be careful about what the data can\u2014and can\u2019t\u2014show, and distinguish broader patterns from individual experiences. What book are you planning to read?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Studying chemistry using focused, timed sessions (conversing about Klaus Mueller and Wolfgang Schulz discussing Klaus\u2019s research and writing process for a paper on gentrification and its effects on low-income communities, alongside Wolfgang\u2019s focused study strategies for understanding difficult chemistry reaction mechanisms.)   @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        77,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about John Lin and Mei Lin taking a brief coffee-and-muffin break, discussing his busy morning at the pharmacy, her philosophy class preparation, and his return to work by 12:30 @ <persona> Mei Lin",
+      "chat": [
+        [
+          "John Lin",
+          "Hi Mei, I'm glad we could meet for a quick break. How's your philosophy class preparation going? Shall we get some coffee and a snack?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m glad we could meet too! Class prep is going well\u2014I\u2019ve been reviewing my materials this morning. Coffee and a snack sound perfect. How\u2019s your morning at the pharmacy been?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s been a busy morning, but everything\u2019s going smoothly at the counter. I\u2019m glad I could step away for a bit\u2014what coffee and snack are you in the mood for?"
+        ],
+        [
+          "Mei Lin",
+          "A latte and a muffin sound lovely. What would you like? We can enjoy a few quiet minutes before we head back."
+        ],
+        [
+          "John Lin",
+          "A coffee and a muffin sound good to me too. Let\u2019s order and enjoy a few quiet minutes together before I head back to the pharmacy."
+        ],
+        [
+          "Mei Lin",
+          "Sounds good. Let\u2019s order our coffee and muffins, then enjoy a few quiet minutes together. I\u2019m glad we could fit this in today."
+        ],
+        [
+          "John Lin",
+          "Me too, Mei. I\u2019m glad we could make time for this. Let\u2019s enjoy our coffee and muffins before I head back to the pharmacy."
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m glad too. Let\u2019s enjoy our coffee and muffins\u2014how has the rest of your morning been at the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s been busy, but everything\u2019s gone smoothly and I\u2019ve been able to help everyone at the counter. This break with you has been a lovely pause. How are you feeling about your philosophy class now that you\u2019ve reviewed your materials?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m feeling much more confident now that I\u2019ve reviewed everything. I\u2019m looking forward to class\u2014and this little break has helped me recharge. How much longer do you have before you need to get back to the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "I have a few more minutes before I need to head back by 12:30. Let\u2019s enjoy our coffee and muffins a little longer."
+        ],
+        [
+          "Mei Lin",
+          "That sounds lovely. Let\u2019s enjoy these last few minutes together, and then you can head back to the pharmacy."
+        ],
+        [
+          "John Lin",
+          "Absolutely, Mei. Let\u2019s enjoy these last few minutes together. I\u2019m glad we got to catch up, and I\u2019ll head back to the pharmacy by 12:30."
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        50
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83d\udcac",
+      "description": "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Take orders and answer product questions) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:51:20"
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    82,
+    26
+  ],
+  "daily_plan_req": "Eddy Lin goes to Oak Hill College to take classes starting 10am. In the afternoon, he likes to go to Hobbs Cafe to eat and study.",
+  "name": "Eddy Lin",
+  "first_name": "Eddy",
+  "last_name": "Lin",
+  "age": 19,
+  "innate": "curious, analytical, musical",
+  "learned": "Eddy Lin is a student at Oak Hill College studying music theory and composition. He loves to explore different musical styles and is always looking for ways to expand his knowledge.",
+  "currently": "Eddy Lin is working on a composition project for his college class. He is also taking classes to learn more about music theory.",
+  "lifestyle": "Eddy Lin goes to bed around 11pm, awakes up around 7amam, eats dinner around 5pm.",
+  "living_area": "the Ville:Lin family's house:Eddy Lin's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 60,
+  "importance_ele_n": 94,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00 am",
+    "7:00 am\u20137:30 am: Wake up and get ready for the day",
+    "7:30 am\u20138:00 am: Eat breakfast",
+    "8:00 am\u20139:00 am: Work on his composition project",
+    "9:00 am\u20139:30 am: Review music theory notes and prepare for class",
+    "9:30 am\u201310:00 am: Travel to Oak Hill College",
+    "10:00 am\u201312:00 pm: Attend classes at Oak Hill College",
+    "12:00 pm\u20131:00 pm: Have lunch",
+    "1:00 pm\u20132:30 pm: Continue classes at Oak Hill College",
+    "2:30 pm\u20133:00 pm: Travel to Hobbs Cafe",
+    "3:00 pm\u20134:30 pm: Eat and study at Hobbs Cafe",
+    "4:30 pm\u20135:00 pm: Travel home",
+    "5:00 pm\u20135:45 pm: Eat dinner",
+    "5:45 pm\u20137:30 pm: Work on his composition project",
+    "7:30 pm\u20138:30 pm: Explore a different musical style and listen analytically",
+    "8:30 pm\u20139:30 pm: Study music theory",
+    "9:30 pm\u201310:30 pm: Relax and enjoy music",
+    "10:30 pm\u201311:00 pm: Get ready for bed",
+    "11:00 pm\u20137:00 am: Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "Reviewing music theory notes and preparing for class",
+      60
+    ],
+    [
+      "Attending classes at Oak Hill College (Travel to Oak Hill College)",
+      20
+    ],
+    [
+      "Attending classes at Oak Hill College (on the way to Attend music theory class)",
+      0
+    ],
+    [
+      "Attending classes at Oak Hill College (conversing about Mei Lin and Eddy Lin discussing ethical approaches, virtue, and practical wisdom while connecting them to Eddy\u2019s jazz-and-ambient composition project and his process of refining it through listening and feedback)",
+      22
+    ],
+    [
+      "Attending classes at Oak Hill College (on the way to Take a short break)",
+      0
+    ],
+    [
+      "Attending classes at Oak Hill College (conversing about Ayesha Khan and Eddy Lin discussing Eddy\u2019s jazz-and-ambient project and feedback plans, alongside Ayesha\u2019s developing thesis about how Hamlet\u2019s wordplay, tone, audience, and setting compare with Mercutio\u2019s pun in Romeo and Juliet.)",
+      23
+    ],
+    [
+      "Attending classes at Oak Hill College (Attend composition class)",
+      40
+    ],
+    [
+      "Having lunch (Choose and order lunch)",
+      8
+    ],
+    [
+      "Having lunch (Eat lunch)",
+      29
+    ],
+    [
+      "Having lunch (on the way to Clear the table and pack up)",
+      0
+    ],
+    [
+      "Having lunch (conversing about Eddy Lin and Sam Moore discussing Sam\u2019s Navy lesson about clear, trusted signals and asking rather than assuming, and how Eddy can apply that lesson to shaping a reassuring, subtly varied returning motif in his jazz-and-ambient composition while studying at Hobbs Cafe.)",
+      20
+    ],
+    [
+      "Continuing classes at Oak Hill College (Attend music theory lecture) (Settle in and review lecture notes)",
+      5
+    ],
+    [
+      "Continuing classes at Oak Hill College (on the way to Attend the music theory lecture)",
+      0
+    ],
+    [
+      "Continuing classes at Oak Hill College (conversing about Eddy Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience affect recognition of wordplay in Hamlet and Romeo and Juliet, its analogy to clear medication instructions, and catching up after Isabella\u2019s lunch rush)",
+      4
+    ],
+    [
+      "Continuing classes at Oak Hill College (Attend music theory lecture) (Note key concepts and assignments)",
+      5
+    ],
+    [
+      "Continuing classes at Oak Hill College (Take notes on composition techniques)",
+      30
+    ],
+    [
+      "Continuing classes at Oak Hill College (Participate in class discussion)",
+      20
+    ],
+    [
+      "Continuing classes at Oak Hill College (on the way to Review key concepts and assignments)",
+      0
+    ],
+    [
+      "Continuing classes at Oak Hill College (conversing about Eddy Lin and Mei Lin discussing practical wisdom, listening to diverse perspectives, and testing composition revisions to make a musical transition feel natural, reassuring, and recognizable.)",
+      22
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (on the way to Travel to Hobbs Cafe)",
+      0
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (conversing about Maria Lopez and Eddy Lin discussing Eddy\u2019s effort to refine a natural, recognizable musical transition using classmates\u2019 blind feedback, while Maria shares her approach to momentum problems and deciding when external impulse can be neglected)",
+      23
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (Order food and settle in)",
+      5
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (on the way to Eat lunch)",
+      0
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (conversing about Eddy Lin and Klaus Mueller discussing how to gather and interpret feedback carefully\u2014Klaus on comparing rent and displacement data with residents\u2019 accounts while protecting privacy and preserving context, and Eddy on testing musical transitions through open-ended, order-aware listening.)",
+      25
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (Review music theory notes)",
+      5
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (Work on composition project)",
+      35
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (on the way to on the way to Pack up and leave)",
+      0
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (conversing about Eddy Lin and Sam Moore discussing how to vary a returning musical motif while keeping it recognizable, ultimately choosing harmony changes as the main variation and softer endings when appropriate)",
+      12
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (on the way to conversing about Eddy Lin and Isabella Rodriguez catching up about Eddy\u2019s musical transition experiments and how open-ended, non-leading feedback can reveal listeners\u2019 interpretations, while comparing this with Isabella and John\u2019s efforts to make medication instructions clear and check understanding in context.)",
+      0
+    ],
+    [
+      "Eating and studying at Hobbs Cafe (conversing about Eddy Lin updating Wolfgang Schulz on how changing the harmony of a returning motif made it feel warmer and more open, planning to gather listeners\u2019 feedback, and arranging to share the latest version with Wolfgang for his first impressions.)",
+      7
+    ],
+    [
+      "Eating dinner (Prepare dinner)",
+      10
+    ],
+    [
+      "Eating dinner (Eat dinner)",
+      35
+    ],
+    [
+      "Eating dinner (Clean up)",
+      3
+    ],
+    [
+      "Working on his composition project",
+      41
+    ],
+    [
+      "working on his composition project (Review the composition brief and set goals)",
+      5
+    ],
+    [
+      "working on his composition project (Develop melodic ideas)",
+      15
+    ],
+    [
+      "working on his composition project (Experiment with harmonic progressions)",
+      15
+    ],
+    [
+      "working on his composition project (on the way to Draft and refine the arrangement)",
+      0
+    ],
+    [
+      "working on his composition project (conversing about Eddy Lin discussing his jazzier harmonic progressions for a returning musical motif with Isabella Rodriguez, who offers to listen and share her first impressions after she finishes closing up.)",
+      8
+    ],
+    [
+      "working on his composition project (Save the work and note next steps)",
+      5
+    ],
+    [
+      "exploring a different musical style and listening analytically (Choose a musical style and listening focus)",
+      5
+    ],
+    [
+      "exploring a different musical style and listening analytically (Listen to a representative piece without interruption)",
+      10
+    ],
+    [
+      "exploring a different musical style and listening analytically (Listen again and note instrumentation and texture)",
+      10
+    ],
+    [
+      "exploring a different musical style and listening analytically (Analyze rhythm, meter, and groove)",
+      10
+    ],
+    [
+      "exploring a different musical style and listening analytically (Examine melody, harmony, and form)",
+      15
+    ],
+    [
+      "exploring a different musical style and listening analytically (Summarize defining traits and ideas for the composition)",
+      10
+    ],
+    [
+      "studying music theory",
+      60
+    ],
+    [
+      "relaxing and enjoying music",
+      60
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      28
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      46
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      17
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      12
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "Reviewing music theory notes and preparing for class",
+      60
+    ],
+    [
+      "Attending classes at Oak Hill College",
+      120
+    ],
+    [
+      "Having lunch",
+      60
+    ],
+    [
+      "Continuing classes at Oak Hill College",
+      120
+    ],
+    [
+      "Eating and studying at Hobbs Cafe",
+      120
+    ],
+    [
+      "Eating dinner",
+      60
+    ],
+    [
+      "Working on his composition project",
+      60
+    ],
+    [
+      "working on his composition project",
+      60
+    ],
+    [
+      "exploring a different musical style and listening analytically",
+      60
+    ],
+    [
+      "studying music theory",
+      60
+    ],
+    [
+      "relaxing and enjoying music",
+      60
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:piano",
+  "act_start_time": "February 13, 2023, 17:59:00",
+  "act_duration": 15,
+  "act_description": "working on his composition project (Experiment with harmonic progressions)",
+  "act_pronunciatio": "\ud83c\udfbc\ud83c\udfb9",
+  "act_event": [
+    "Eddy Lin",
+    "Eddy Lin",
+    "is"
+  ],
+  "act_obj_description": "being played",
+  "act_obj_pronunciatio": "\ud83c\udfae",
+  "act_obj_event": [
+    "piano",
+    "piano",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Mei Lin": -676,
+    "Ayesha Khan": -1702,
+    "Sam Moore": -10,
+    "Isabella Rodriguez": 794,
+    "Maria Lopez": -538,
+    "Klaus Mueller": -286,
+    "Wolfgang Schulz": 38
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

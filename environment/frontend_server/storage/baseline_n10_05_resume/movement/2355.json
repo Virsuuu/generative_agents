@@ -1,0 +1,179 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\ud83d\uddfa\ufe0f\ud83d\udcac",
+      "description": "Serving customers and helping them feel at home (Share local recommendations and conversation) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        22
+      ],
+      "pronunciatio": "\ud83d\ude97\u269b\ufe0f",
+      "description": "working on physics coursework (on the way to Work through assigned physics problems) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        76,
+        36
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Sam Moore chatting about dinner and Klaus\u2019s search for diverse perspectives and local sources for his gentrification paper focused on neighborhoods around Oak Hill College @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hi, Sam! I hope I\u2019m not interrupting dinner. How are you and Jennifer doing?"
+        ],
+        [
+          "Sam Moore",
+          "Hi, Klaus! You\u2019re not interrupting\u2014we\u2019ve just sat down to dinner, and Jennifer says hello. How\u2019s your dinner going? I hear you\u2019ve been working on that gentrification paper and comparing notes with Maria."
+        ],
+        [
+          "Klaus Mueller",
+          "Dinner\u2019s going well, thanks! Maria and I compared notes on her physics problem and my paper\u2014I'm still gathering perspectives for the gentrification section. Please tell Jennifer I said hello. What are you two having for dinner?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019ve got a simple home-cooked dinner tonight, Klaus. Jennifer and I are glad you and Maria got to compare notes. What kinds of perspectives are you hoping to find for your gentrification section?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m hoping to include a range of views: longtime residents\u2019 experiences with rising rents and neighborhood changes, newcomers\u2019 perspectives, and research on the effects of redevelopment and possible community protections. I want to represent people respectfully and make sure any personal perspectives are shared voluntarily. Have you come across any useful sources or viewpoints?"
+        ],
+        [
+          "Sam Moore",
+          "That sounds like a thoughtful approach, Klaus. You might compare city planning documents and housing data with reports from tenant groups, local businesses, and neighborhood organizations, then use academic research to put those perspectives in context. For personal stories, asking people directly and making sure they\u2019re comfortable being quoted is the right course. What neighborhood or city are you focusing on?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m focusing on neighborhoods around Oak Hill College, though I\u2019m still narrowing down the specific area. Your suggestion to compare planning documents and housing data with tenant and neighborhood-group reports is really helpful. Do you know of any local organizations or sources I should look into?"
+        ],
+        [
+          "Sam Moore",
+          "I don\u2019t know which local groups are most active around Oak Hill, Klaus, so I wouldn\u2019t want to point you to the wrong ones. The college library may have a local-news archive or community research guide, and the city\u2019s planning and housing pages should lead you to redevelopment plans, meeting minutes, and neighborhood contacts. You could also check whether tenant associations or neighborhood groups have published reports. Which city is Oak Hill College in? That might help me think of more specific places to look."
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still narrowing down the specific neighborhood around Oak Hill, so I don\u2019t have a city or area to point you to just yet. I\u2019ll check the library\u2019s local research guides and Oak Hill\u2019s community engagement office, along with the city planning and housing pages once I\u2019ve settled on an area. Thanks for the suggestions\u2014and I hope you and Jennifer enjoy dinner!"
+        ],
+        [
+          "Sam Moore",
+          "Thanks, Klaus. I\u2019m glad the suggestions helped. Good luck narrowing down your area and gathering a range of perspectives\u2014and please tell Maria I said hello. Jennifer and I will get back to dinner now; have a pleasant evening!"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        83,
+        31
+      ],
+      "pronunciatio": "\ud83c\udf73\ud83c\udf7d\ufe0f",
+      "description": "Eating dinner (Prepare and cook dinner) @ the Ville:Lin family's house:kitchen:cooking area",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcd6",
+      "description": "Studying at the library and working on thesis notes (Record thesis notes with quotations and page references) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83e\uded6\ud83d\udcac",
+      "description": "continuing work on her research paper at home (conversing about John Lin helping Mei Lin refine her paper\u2019s argument that everyday acts of kindness make care tangible, strengthen relationships, and contribute to a meaningful life, while sharing tea) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        83,
+        30
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Klaus Mueller and Sam Moore chatting about dinner and Klaus\u2019s search for diverse perspectives and local sources for his gentrification paper focused on neighborhoods around Oak Hill College @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Klaus Mueller",
+          "Hi, Sam! I hope I\u2019m not interrupting dinner. How are you and Jennifer doing?"
+        ],
+        [
+          "Sam Moore",
+          "Hi, Klaus! You\u2019re not interrupting\u2014we\u2019ve just sat down to dinner, and Jennifer says hello. How\u2019s your dinner going? I hear you\u2019ve been working on that gentrification paper and comparing notes with Maria."
+        ],
+        [
+          "Klaus Mueller",
+          "Dinner\u2019s going well, thanks! Maria and I compared notes on her physics problem and my paper\u2014I'm still gathering perspectives for the gentrification section. Please tell Jennifer I said hello. What are you two having for dinner?"
+        ],
+        [
+          "Sam Moore",
+          "We\u2019ve got a simple home-cooked dinner tonight, Klaus. Jennifer and I are glad you and Maria got to compare notes. What kinds of perspectives are you hoping to find for your gentrification section?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m hoping to include a range of views: longtime residents\u2019 experiences with rising rents and neighborhood changes, newcomers\u2019 perspectives, and research on the effects of redevelopment and possible community protections. I want to represent people respectfully and make sure any personal perspectives are shared voluntarily. Have you come across any useful sources or viewpoints?"
+        ],
+        [
+          "Sam Moore",
+          "That sounds like a thoughtful approach, Klaus. You might compare city planning documents and housing data with reports from tenant groups, local businesses, and neighborhood organizations, then use academic research to put those perspectives in context. For personal stories, asking people directly and making sure they\u2019re comfortable being quoted is the right course. What neighborhood or city are you focusing on?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m focusing on neighborhoods around Oak Hill College, though I\u2019m still narrowing down the specific area. Your suggestion to compare planning documents and housing data with tenant and neighborhood-group reports is really helpful. Do you know of any local organizations or sources I should look into?"
+        ],
+        [
+          "Sam Moore",
+          "I don\u2019t know which local groups are most active around Oak Hill, Klaus, so I wouldn\u2019t want to point you to the wrong ones. The college library may have a local-news archive or community research guide, and the city\u2019s planning and housing pages should lead you to redevelopment plans, meeting minutes, and neighborhood contacts. You could also check whether tenant associations or neighborhood groups have published reports. Which city is Oak Hill College in? That might help me think of more specific places to look."
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still narrowing down the specific neighborhood around Oak Hill, so I don\u2019t have a city or area to point you to just yet. I\u2019ll check the library\u2019s local research guides and Oak Hill\u2019s community engagement office, along with the city planning and housing pages once I\u2019ve settled on an area. Thanks for the suggestions\u2014and I hope you and Jennifer enjoy dinner!"
+        ],
+        [
+          "Sam Moore",
+          "Thanks, Klaus. I\u2019m glad the suggestions helped. Good luck narrowing down your area and gathering a range of perspectives\u2014and please tell Maria I said hello. Jennifer and I will get back to dinner now; have a pleasant evening!"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        107,
+        57
+      ],
+      "pronunciatio": "\u2705\ud83d\udd01",
+      "description": "Reviewing notes and preparing for exams (Check answers and revisit weak areas) @ the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room:desk",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udfe0",
+      "description": "Heading home (Travel home from Willow Market and Pharmacy) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        70,
+        67
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0c",
+      "description": "spending the evening at home with Jane (Greet Jane and unwind together) @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:32:30"
+  }
+}

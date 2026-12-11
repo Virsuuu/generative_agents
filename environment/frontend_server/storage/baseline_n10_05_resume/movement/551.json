@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcac",
+      "description": "serving customers and welcoming them at Hobbs Cafe (Take orders and answer questions) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        77,
+        37
+      ],
+      "pronunciatio": "\ud83d\udcda\u269b\ufe0f",
+      "description": "Studying physics at Hobbs Cafe (Review physics notes and concepts) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        49
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83c\udfd9",
+      "description": "Writing and organizing notes for the research paper (conversing about Maria Lopez and Klaus Mueller discussing her physics studies and his paper on gentrification\u2019s effects on low-income communities, including how he can respectfully seek voluntary perspectives from longtime residents and newcomers.) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciatio": "\ud83e\uddf9\ud83d\udeaa",
+      "description": "Eating lunch (Clear the table and leave) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Sam! What are you reading? I\u2019m taking a little break from studying and it looks like you\u2019ve found a good book."
+        ],
+        [
+          "Sam Moore",
+          "It\u2019s a history of the old navy\u2014just the sort of book that makes a retired officer relive a few stories. How\u2019s your studying going? Still wrestling with Hamlet?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes, still wrestling with Hamlet! I\u2019m especially interested in how his wordplay and soliloquies reveal different sides of him. Your navy history sounds fascinating\u2014did you serve at sea?"
+        ],
+        [
+          "Sam Moore",
+          "I did\u2014spent a good many years at sea. The ocean has a way of making even an ordinary watch memorable; I could tell you a story about a storm we weathered sometime. And Hamlet\u2019s wordplay is a fine thing to study\u2014what soliloquy has caught your attention most?"
+        ],
+        [
+          "Ayesha Khan",
+          "\u201cTo be or not to be\u201d has really caught my attention. The imagery and careful wordplay make Hamlet\u2019s private uncertainty feel so different from the wit he uses around other people. I\u2019d love to hear that storm story sometime, too!"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a thoughtful reading, Ayesha. Hamlet\u2019s wit is almost a shield, while the soliloquy lets us hear what\u2019s underneath. And since you\u2019ve asked about the storm: once, on watch at sea, the waves were so high the ship seemed to climb a hill and slide down the other side. One young sailor said he\u2019d never been on a roller coaster\u2014so I told him the navy offered a much longer ride, with less reliable safety bars. What do you think Hamlet is trying hardest to hide from everyone?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet is trying to hide how overwhelmed he is by grief and uncertainty\u2014and perhaps how afraid he is to act. His wit lets him keep people at a distance, while the soliloquy shows how much he\u2019s struggling. That storm story is a wonderful image, by the way! Did the young sailor get used to those \u201clonger rides\u201d?"
+        ],
+        [
+          "Sam Moore",
+          "He did, after a few rough watches. By the end of the voyage, he could sleep through a roll that had the rest of us gripping our bunks. The sea teaches you to find your balance\u2014though it never promises to keep the deck still! Do you think Hamlet\u2019s fear keeps him from acting, or does it help him see the consequences more clearly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does both. His fear makes him hesitate, but it also forces him to weigh what might happen before he acts. That tension seems to deepen the tragedy: he can see the consequences, yet still can\u2019t find a clear path forward. Do you think his time at sea ever helped you make a difficult decision?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, a difficult decision rarely came with perfect certainty\u2014you learned to read the conditions, listen to your crew, and choose the safest course you could. Waiting too long could be as dangerous as acting too quickly. I suppose Hamlet might have benefited from a trusted shipmate to help him steady himself. Do you think anyone around him truly understood how much he was struggling?"
+        ],
+        [
+          "Ayesha Khan",
+          "Horatio seems closest to understanding Hamlet. He\u2019s loyal and steady, but Hamlet still keeps much of his grief and uncertainty to himself\u2014even around him. Ophelia might sense that something is wrong, though Hamlet\u2019s behavior makes it hard for her to know what he\u2019s really feeling. Do you think Hamlet could have trusted Horatio enough to let him help?"
+        ],
+        [
+          "Sam Moore",
+          "I think he could have, if he\u2019d let himself. Horatio seems like the sort of steady shipmate you\u2019d want beside you in rough weather\u2014but even the best hand can\u2019t help if you won\u2019t share what\u2019s troubling you. Perhaps Hamlet feared that trusting someone would make his uncertainty harder to hide. Do you think Horatio ever tried to press him to open up?"
+        ],
+        [
+          "Ayesha Khan",
+          "I imagine Horatio tried to give Hamlet room to talk, but perhaps he didn\u2019t press too hard out of respect for him. Hamlet might have opened up if he\u2019d been asked gently. Do you think having someone press you to talk would have helped during difficult times at sea?"
+        ],
+        [
+          "Sam Moore",
+          "A gentle nudge would have helped, I think\u2014especially from someone I trusted. At sea, a shipmate didn\u2019t need to pry; sometimes just asking, \u201cYou all right, Sam?\u201d was enough to open the door. But you also learn to give a person room if they\u2019re not ready. Horatio seems to have had that balance. What do you think Hamlet would have said if Horatio had asked him plainly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet might have admitted that he was frightened and grieving, but then quickly covered it with a joke or changed the subject. He seems to want someone to understand him while still being afraid to show too much. What do you think Horatio might have said to help him feel safe enough to talk?"
+        ],
+        [
+          "Sam Moore",
+          "He might have said, \u201cYou don\u2019t have to explain it all at once, Hamlet. I\u2019m here, and I\u2019ll listen.\u201d Sometimes a steady presence does more than the perfect words\u2014though a cup of coffee wouldn\u2019t hurt either. Do you think Hamlet would have let Horatio stay with him in that moment?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        23
+      ],
+      "pronunciatio": "\ud83e\uddd1\u200d\ud83c\udfeb",
+      "description": "teaching philosophy at Oak Hill College (Guide a short in-class activity) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Sam! What are you reading? I\u2019m taking a little break from studying and it looks like you\u2019ve found a good book."
+        ],
+        [
+          "Sam Moore",
+          "It\u2019s a history of the old navy\u2014just the sort of book that makes a retired officer relive a few stories. How\u2019s your studying going? Still wrestling with Hamlet?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes, still wrestling with Hamlet! I\u2019m especially interested in how his wordplay and soliloquies reveal different sides of him. Your navy history sounds fascinating\u2014did you serve at sea?"
+        ],
+        [
+          "Sam Moore",
+          "I did\u2014spent a good many years at sea. The ocean has a way of making even an ordinary watch memorable; I could tell you a story about a storm we weathered sometime. And Hamlet\u2019s wordplay is a fine thing to study\u2014what soliloquy has caught your attention most?"
+        ],
+        [
+          "Ayesha Khan",
+          "\u201cTo be or not to be\u201d has really caught my attention. The imagery and careful wordplay make Hamlet\u2019s private uncertainty feel so different from the wit he uses around other people. I\u2019d love to hear that storm story sometime, too!"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a thoughtful reading, Ayesha. Hamlet\u2019s wit is almost a shield, while the soliloquy lets us hear what\u2019s underneath. And since you\u2019ve asked about the storm: once, on watch at sea, the waves were so high the ship seemed to climb a hill and slide down the other side. One young sailor said he\u2019d never been on a roller coaster\u2014so I told him the navy offered a much longer ride, with less reliable safety bars. What do you think Hamlet is trying hardest to hide from everyone?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet is trying to hide how overwhelmed he is by grief and uncertainty\u2014and perhaps how afraid he is to act. His wit lets him keep people at a distance, while the soliloquy shows how much he\u2019s struggling. That storm story is a wonderful image, by the way! Did the young sailor get used to those \u201clonger rides\u201d?"
+        ],
+        [
+          "Sam Moore",
+          "He did, after a few rough watches. By the end of the voyage, he could sleep through a roll that had the rest of us gripping our bunks. The sea teaches you to find your balance\u2014though it never promises to keep the deck still! Do you think Hamlet\u2019s fear keeps him from acting, or does it help him see the consequences more clearly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does both. His fear makes him hesitate, but it also forces him to weigh what might happen before he acts. That tension seems to deepen the tragedy: he can see the consequences, yet still can\u2019t find a clear path forward. Do you think his time at sea ever helped you make a difficult decision?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, a difficult decision rarely came with perfect certainty\u2014you learned to read the conditions, listen to your crew, and choose the safest course you could. Waiting too long could be as dangerous as acting too quickly. I suppose Hamlet might have benefited from a trusted shipmate to help him steady himself. Do you think anyone around him truly understood how much he was struggling?"
+        ],
+        [
+          "Ayesha Khan",
+          "Horatio seems closest to understanding Hamlet. He\u2019s loyal and steady, but Hamlet still keeps much of his grief and uncertainty to himself\u2014even around him. Ophelia might sense that something is wrong, though Hamlet\u2019s behavior makes it hard for her to know what he\u2019s really feeling. Do you think Hamlet could have trusted Horatio enough to let him help?"
+        ],
+        [
+          "Sam Moore",
+          "I think he could have, if he\u2019d let himself. Horatio seems like the sort of steady shipmate you\u2019d want beside you in rough weather\u2014but even the best hand can\u2019t help if you won\u2019t share what\u2019s troubling you. Perhaps Hamlet feared that trusting someone would make his uncertainty harder to hide. Do you think Horatio ever tried to press him to open up?"
+        ],
+        [
+          "Ayesha Khan",
+          "I imagine Horatio tried to give Hamlet room to talk, but perhaps he didn\u2019t press too hard out of respect for him. Hamlet might have opened up if he\u2019d been asked gently. Do you think having someone press you to talk would have helped during difficult times at sea?"
+        ],
+        [
+          "Sam Moore",
+          "A gentle nudge would have helped, I think\u2014especially from someone I trusted. At sea, a shipmate didn\u2019t need to pry; sometimes just asking, \u201cYou all right, Sam?\u201d was enough to open the door. But you also learn to give a person room if they\u2019re not ready. Horatio seems to have had that balance. What do you think Hamlet would have said if Horatio had asked him plainly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet might have admitted that he was frightened and grieving, but then quickly covered it with a joke or changed the subject. He seems to want someone to understand him while still being afraid to show too much. What do you think Horatio might have said to help him feel safe enough to talk?"
+        ],
+        [
+          "Sam Moore",
+          "He might have said, \u201cYou don\u2019t have to explain it all at once, Hamlet. I\u2019m here, and I\u2019ll listen.\u201d Sometimes a steady presence does more than the perfect words\u2014though a cup of coffee wouldn\u2019t hurt either. Do you think Hamlet would have let Horatio stay with him in that moment?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        21
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83d\udcdd",
+      "description": "Attending classes and studying between sessions (Attend scheduled class and take notes) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\udcdd",
+      "description": "Opening the pharmacy counter and helping customers (Organize orders and update customer records) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        79,
+        46
+      ],
+      "pronunciatio": "\ud83d\udecd\ufe0f\ud83d\udce6",
+      "description": "Helping customers at the grocery counter and managing store operations (Restock shelves and organize merchandise) (Organize merchandise and straighten displays) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:31:50"
+  }
+}

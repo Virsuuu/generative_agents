@@ -1,0 +1,245 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:00:00",
+  "curr_tile": [
+    91,
+    74
+  ],
+  "daily_plan_req": "John Lin goes to the Willow Market and Pharmacy around 9am to open the pharmacy counter. He stands behind the counter until 5pm and returns home. John Lin would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "John Lin",
+  "first_name": "John",
+  "last_name": "Lin",
+  "age": 45,
+  "innate": "patient, kind, organized",
+  "learned": "John Lin is a pharmacy shop keeper at the Willow Market and Pharmacy who loves to help people. He is always looking for ways to make the process of getting medication easier for his customers.",
+  "currently": "John Lin is living with his wife, Mei Lin, and son, Eddy Lin, and is shop keeping a pharmacy at the Willow Market and Pharmacy. He is also taking online classes to stay up to date on new medications and treatments.",
+  "lifestyle": "John Lin goes to bed around 10pm, awakes up around 6am, eats dinner around 5pm.",
+  "living_area": "the Ville:Lin family's house:Mei and John Lin's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 245,
+  "importance_ele_n": 5,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 6:00 am",
+    "6:00 am\u20136:30 am \u2014 Wake up and get ready for the day",
+    "6:30 am\u20137:00 am \u2014 Have breakfast with Mei and Eddy",
+    "7:00 am\u20138:00 am \u2014 Spend time with family and get ready for work",
+    "8:00 am\u20139:00 am \u2014 Travel to Willow Market and Pharmacy",
+    "9:00 am\u201312:00 pm \u2014 Open the pharmacy counter and help customers",
+    "12:00 pm\u201312:30 pm \u2014 Take a break and stop by Hobbs Cafe",
+    "12:30 pm\u20135:00 pm \u2014 Return to the pharmacy counter and help customers",
+    "5:00 pm\u20135:30 pm \u2014 Travel home",
+    "5:30 pm\u20136:00 pm \u2014 Have dinner with Mei and Eddy",
+    "6:00 pm\u20137:00 pm \u2014 Spend time with family",
+    "7:00 pm\u20138:00 pm \u2014 Take online classes on medications and treatments",
+    "8:00 pm\u20139:30 pm \u2014 Relax and prepare for bed",
+    "9:30 pm\u201310:00 pm \u2014 Get ready for bed",
+    "10:00 pm\u20136:00 am \u2014 Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast with Mei and Eddy",
+      60
+    ],
+    [
+      "Spending time with family and getting ready for work",
+      60
+    ],
+    [
+      "Traveling to Willow Market and Pharmacy",
+      60
+    ],
+    [
+      "Opening the pharmacy counter and helping customers",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter (on the way to Ask customers what they need and listen to their questions)",
+      0
+    ],
+    [
+      "Helping customers at the pharmacy counter (conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon)",
+      5
+    ],
+    [
+      "Helping customers at the pharmacy counter (Review prescriptions and check medication details)",
+      15
+    ],
+    [
+      "Helping customers at the pharmacy counter (Prepare and dispense medications)",
+      20
+    ],
+    [
+      "Helping customers at the pharmacy counter (Explain dosage, side effects, and safe use)",
+      10
+    ],
+    [
+      "Helping customers at the pharmacy counter (Answer follow-up questions and complete customer records)",
+      5
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter",
+      240
+    ],
+    [
+      "Traveling home",
+      60
+    ],
+    [
+      "having dinner with his family",
+      60
+    ],
+    [
+      "Taking online classes on medications and treatments",
+      60
+    ],
+    [
+      "Relaxing and preparing for bed",
+      120
+    ],
+    [
+      "Sleeping",
+      120
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast with Mei and Eddy",
+      60
+    ],
+    [
+      "Spending time with family and getting ready for work",
+      60
+    ],
+    [
+      "Traveling to Willow Market and Pharmacy",
+      60
+    ],
+    [
+      "Opening the pharmacy counter and helping customers",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter",
+      60
+    ],
+    [
+      "Taking a break and stopping by Hobbs Cafe",
+      60
+    ],
+    [
+      "Helping customers at the pharmacy counter",
+      240
+    ],
+    [
+      "Traveling home",
+      60
+    ],
+    [
+      "having dinner with his family",
+      60
+    ],
+    [
+      "Taking online classes on medications and treatments",
+      60
+    ],
+    [
+      "Relaxing and preparing for bed",
+      120
+    ],
+    [
+      "Sleeping",
+      120
+    ]
+  ],
+  "act_address": "<persona> Mei Lin",
+  "act_start_time": "February 13, 2023, 10:00:00",
+  "act_duration": 5,
+  "act_description": "conversing about John Lin and Mei Lin discussing her philosophy class preparation, John\u2019s morning at the pharmacy, and plans to meet for coffee and a snack at Hobbs Cafe around noon",
+  "act_pronunciatio": "\ud83d\udcac",
+  "act_event": [
+    "John Lin",
+    "chat with",
+    "Mei Lin"
+  ],
+  "act_obj_description": null,
+  "act_obj_pronunciatio": null,
+  "act_obj_event": [
+    null,
+    null,
+    null
+  ],
+  "chatting_with": "Mei Lin",
+  "chat": [
+    [
+      "John Lin",
+      "Hi Mei, how's the philosophy class preparation going? Do you have a moment to talk?"
+    ],
+    [
+      "Mei Lin",
+      "It\u2019s going well, thanks! I\u2019m getting the philosophy materials ready, and I have a moment to talk. How are things at the pharmacy?"
+    ],
+    [
+      "John Lin",
+      "Things are going well at the pharmacy\u2014it's been a steady morning helping customers. I'm hoping to take a quick break at Hobbs Cafe later. What materials are you getting ready for class?"
+    ],
+    [
+      "Mei Lin",
+      "I\u2019m organizing the readings and discussion questions for today\u2019s philosophy class. Hobbs Cafe sounds nice\u2014I may stop by during my break too. What are you hoping to get there?"
+    ],
+    [
+      "John Lin",
+      "Probably a coffee and a small snack. If your break lines up with mine, it\u2019d be nice to see you there around noon. I hope the class prep goes smoothly!"
+    ],
+    [
+      "Mei Lin",
+      "Thanks! The prep is going smoothly. I\u2019m planning to stop by Hobbs Cafe around noon, so it would be lovely to see you there. Enjoy your coffee and snack!"
+    ],
+    [
+      "John Lin",
+      "That sounds great, Mei. I\u2019ll see you at Hobbs Cafe around noon\u2014good luck with the class!"
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Mei Lin": 800
+  },
+  "chatting_end_time": "February 13, 2023, 10:05:00",
+  "act_path_set": true,
+  "planned_path": []
+}

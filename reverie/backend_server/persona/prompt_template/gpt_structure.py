@@ -9,9 +9,28 @@ import random
 import openai
 import time 
 
-from utils import *
+from simulation_config import *
 
-openai.api_key = openai_api_key
+use_nanogpt = bool(nanogpt_api_key or not openai_api_key)
+openai.api_key = nanogpt_api_key if use_nanogpt else openai_api_key
+if use_nanogpt:
+  openai.api_base = "https://api.nano-gpt.com/api/v1"
+
+
+def require_api_key():
+  if use_nanogpt and not openai.api_key:
+    raise RuntimeError("Set NANOGPT_API_KEY before running live simulation steps.")
+
+
+def chat_request(prompt, model, **options):
+  require_api_key()
+  completion = openai.ChatCompletion.create(
+    model=nanogpt_model if use_nanogpt else model,
+    messages=[{"role": "user", "content": prompt}],
+    request_timeout=90,
+    **options,
+  )
+  return completion["choices"][0]["message"]["content"] or ""
 
 def temp_sleep(seconds=0.1):
   time.sleep(seconds)
@@ -19,11 +38,7 @@ def temp_sleep(seconds=0.1):
 def ChatGPT_single_request(prompt): 
   temp_sleep()
 
-  completion = openai.ChatCompletion.create(
-    model="gpt-3.5-turbo", 
-    messages=[{"role": "user", "content": prompt}]
-  )
-  return completion["choices"][0]["message"]["content"]
+  return chat_request(prompt, "gpt-3.5-turbo")
 
 
 # ============================================================================
@@ -45,11 +60,7 @@ def GPT4_request(prompt):
   temp_sleep()
 
   try: 
-    completion = openai.ChatCompletion.create(
-    model="gpt-4", 
-    messages=[{"role": "user", "content": prompt}]
-    )
-    return completion["choices"][0]["message"]["content"]
+    return chat_request(prompt, "gpt-4")
   
   except: 
     print ("ChatGPT ERROR")
@@ -70,11 +81,7 @@ def ChatGPT_request(prompt):
   """
   # temp_sleep()
   try: 
-    completion = openai.ChatCompletion.create(
-    model="gpt-3.5-turbo", 
-    messages=[{"role": "user", "content": prompt}]
-    )
-    return completion["choices"][0]["message"]["content"]
+    return chat_request(prompt, "gpt-3.5-turbo")
   
   except: 
     print ("ChatGPT ERROR")
@@ -208,6 +215,20 @@ def GPT_request(prompt, gpt_parameter):
   """
   temp_sleep()
   try: 
+    if use_nanogpt:
+      # GPT-6 Luna uses chat. Apply legacy stop sequences to the returned text.
+      response = chat_request(
+        prompt, nanogpt_model,
+        max_completion_tokens=gpt_parameter["max_tokens"],
+        reasoning_effort="none",
+      )
+      stops = gpt_parameter.get("stop") or []
+      if isinstance(stops, str):
+        stops = [stops]
+      for stop in filter(None, stops):
+        response = response.split(stop, 1)[0]
+      return response
+
     response = openai.Completion.create(
                 model=gpt_parameter["engine"],
                 prompt=prompt,
@@ -242,7 +263,7 @@ def generate_prompt(curr_input, prompt_lib_file):
     curr_input = [curr_input]
   curr_input = [str(i) for i in curr_input]
 
-  f = open(prompt_lib_file, "r")
+  f = open(prompt_lib_file, "r", encoding="utf-8")
   prompt = f.read()
   f.close()
   for count, i in enumerate(curr_input):   
@@ -274,11 +295,12 @@ def safe_generate_response(prompt,
 
 
 def get_embedding(text, model="text-embedding-ada-002"):
+  require_api_key()
   text = text.replace("\n", " ")
   if not text: 
     text = "this is blank"
   return openai.Embedding.create(
-          input=[text], model=model)['data'][0]['embedding']
+          input=[text], model=model, request_timeout=90)['data'][0]['embedding']
 
 
 if __name__ == '__main__':

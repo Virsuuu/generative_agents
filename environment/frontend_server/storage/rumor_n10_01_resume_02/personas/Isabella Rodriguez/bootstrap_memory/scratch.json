@@ -1,0 +1,460 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    78,
+    21
+  ],
+  "daily_plan_req": "Isabella Rodriguez opens Hobbs Cafe at 8am everyday, and stands at the counter until 8pm, at which point she closes the cafe.",
+  "name": "Isabella Rodriguez",
+  "first_name": "Isabella",
+  "last_name": "Rodriguez",
+  "age": 34,
+  "innate": "friendly, outgoing, hospitable",
+  "learned": "Isabella Rodriguez is a cafe owner of Hobbs Cafe who loves to make people feel welcome. She is always looking for ways to make the cafe a place where people can come to relax and enjoy themselves.",
+  "currently": "Isabella Rodriguez runs Hobbs Cafe and enjoys welcoming customers.",
+  "lifestyle": "Isabella Rodriguez goes to bed around 11pm, awakes up around 6am.",
+  "living_area": "the Ville:Isabella Rodriguez's apartment:main room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 127,
+  "importance_ele_n": 75,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 6:00 am",
+    "6:00 am \u2013 Wake up and get ready for the day",
+    "6:30 am \u2013 Have breakfast",
+    "7:00 am \u2013 Prepare for the cafe and travel to Hobbs Cafe",
+    "8:00 am \u2013 Open Hobbs Cafe and welcome customers",
+    "8:00 am\u20138:00 pm \u2013 Stand at the counter, serve customers, and make them feel welcome",
+    "8:00 pm \u2013 Close Hobbs Cafe",
+    "8:30 pm \u2013 Head home and unwind",
+    "9:00 pm \u2013 Have dinner",
+    "10:00 pm \u2013 Relax and get ready for bed",
+    "11:00 pm \u2013 Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Preparing for the cafe and traveling to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and welcoming customers",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Greet customers warmly and help them settle in)",
+      45
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Take orders and answer questions about the menu)",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (on the way to on the way to Prepare and serve drinks and cafe orders)",
+      0
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (conversing about Isabella Rodriguez serving Tom Moreno a regular coffee and discussing the new drink being removed from the menu after making people sick)",
+      3
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (conversing about Sam Moore asking Isabella Rodriguez for tea while they discuss the caf\u00e9\u2019s decision to stop serving a new drink that has been making people sick)",
+      5
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Check in with customers and make conversation)",
+      45
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Clear the counter and keep the service area tidy)",
+      30
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (on the way to Take more orders and welcome arriving customers)",
+      0
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (conversing about Ayesha Khan discussing her thesis with caf\u00e9 worker Isabella Rodriguez, focusing on how audience, setting, and trust shape the interpretation and acknowledgment of wordplay in Hamlet and Romeo and Juliet, and how to use the Magellan comparison briefly while clarifying its limits.)",
+      16
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (on the way to on the way to Greet customers warmly)",
+      0
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about John Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience relationships shape interpretations of wordplay in Hamlet and Romeo and Juliet, alongside parallels with helping customers understand medication instructions)",
+      22
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Klaus Mueller asking Isabella Rodriguez for a cup of plain tea with his lunch, which she agrees to bring)",
+      3
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (on the way to Take orders and answer questions)",
+      0
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Eddy Lin and Isabella Rodriguez discussing Ayesha\u2019s thesis on how trust, context, and audience affect recognition of wordplay in Hamlet and Romeo and Juliet, its analogy to clear medication instructions, and catching up after Isabella\u2019s lunch rush)",
+      4
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (Prepare and hand over drinks and snacks)",
+      20
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (on the way to Check in with customers and offer assistance)",
+      0
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Mei Lin ordering a coffee and muffin from Isabella Rodriguez while waiting for John to join her for a break.)",
+      3
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (Thank customers and keep the counter welcoming)",
+      5
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Greet customers and welcome them to the cafe)",
+      20
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (on the way to Take orders and answer questions)",
+      0
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (conversing about Isabella offering Sam tea as he reads, while they agree to keep a mystery drink off the menu until they learn what caused the illness.)",
+      3
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (on the way to Prepare and serve drinks and food)",
+      30
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (conversing about Isabella Rodriguez offering Wolfgang Schulz a black coffee to enjoy with lunch before he returns to chemistry.)",
+      3
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Check in with customers and make sure they are comfortable)",
+      22
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Process payments and keep the counter tidy)",
+      20
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (Greet customers warmly)",
+      20
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (on the way to on the way to Take orders and answer questions)",
+      0
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Eddy Lin and Isabella Rodriguez catching up about Eddy\u2019s musical transition experiments and how open-ended, non-leading feedback can reveal listeners\u2019 interpretations, while comparing this with Isabella and John\u2019s efforts to make medication instructions clear and check understanding in context.)",
+      24
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (on the way to conversing about Klaus Mueller\u2019s research on rent and displacement, his efforts to fairly represent residents\u2019 experiences, and Isabella Rodriguez\u2019s busy caf\u00e9 shift and questions about a drink removed from the menu while the cause of an illness is investigated)",
+      0
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Maria Lopez and Isabella Rodriguez discussing Maria\u2019s study of momentum in a two-cart collision and Isabella\u2019s thoughts on gathering open-ended listener feedback about Eddy\u2019s musical transitions)",
+      14
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (Prepare and serve drinks and snacks)",
+      50
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (on the way to on the way to Check in with customers and refill orders)",
+      0
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Wolfgang Schulz taking a break from his chemistry review to chat with caf\u00e9 worker Isabella Rodriguez, order a small black coffee, and wish her a calm shift.)",
+      5
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (conversing about Isabella Rodriguez chatting with Sam Moore about Maria\u2019s two-cart momentum study and its measurement uncertainty, Sam\u2019s tea, avoiding a new drink linked to illness, and his planned walk with Jennifer)",
+      5
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter (Thank customers and handle payments)",
+      20
+    ],
+    [
+      "Closing the cafe (Tidy tables and seating areas)",
+      10
+    ],
+    [
+      "Closing the cafe (Wipe down counters and cafe surfaces)",
+      10
+    ],
+    [
+      "Closing the cafe (Wash and put away dishes and utensils)",
+      10
+    ],
+    [
+      "Closing the cafe (Restock supplies for tomorrow)",
+      8
+    ],
+    [
+      "Closing the cafe (on the way to Check and clean coffee equipment)",
+      0
+    ],
+    [
+      "Closing the cafe (conversing about Eddy Lin discussing his jazzier harmonic progressions for a returning musical motif with Isabella Rodriguez, who offers to listen and share her first impressions after she finishes closing up.)",
+      8
+    ],
+    [
+      "Closing the cafe (Sweep and mop floors)",
+      8
+    ],
+    [
+      "Closing the cafe (Take out trash and recycling)",
+      4
+    ],
+    [
+      "Closing the cafe (Lock up and set the alarm)",
+      2
+    ],
+    [
+      "having dinner (Choose and order dinner)",
+      5
+    ],
+    [
+      "having dinner (Prepare the meal)",
+      15
+    ],
+    [
+      "having dinner (Eat dinner)",
+      30
+    ],
+    [
+      "having dinner (Clear dishes and tidy up)",
+      10
+    ],
+    [
+      "Relaxing and getting ready for bed",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      70
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      29
+    ],
+    [
+      "sleeping",
+      7
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      11
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      7
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      -3
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      26
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      16
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Preparing for the cafe and traveling to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and welcoming customers",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome",
+      300
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome",
+      120
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter",
+      180
+    ],
+    [
+      "Closing the cafe",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "Relaxing and getting ready for bed",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+  "act_start_time": "February 13, 2023, 17:59:00",
+  "act_duration": 8,
+  "act_description": "Closing the cafe (conversing about Eddy Lin discussing his jazzier harmonic progressions for a returning musical motif with Isabella Rodriguez, who offers to listen and share her first impressions after she finishes closing up.)",
+  "act_pronunciatio": "\ud83c\udfb7\ud83c\udfb6",
+  "act_event": [
+    "Isabella Rodriguez",
+    "Isabella Rodriguez",
+    "is"
+  ],
+  "act_obj_description": "not in use",
+  "act_obj_pronunciatio": "\ud83d\udcf4",
+  "act_obj_event": [
+    "cafe customer seating",
+    "cafe customer seating",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Sam Moore": 140,
+    "Tom Moreno": -1871,
+    "Ayesha Khan": -1373,
+    "Klaus Mueller": -233,
+    "John Lin": -1091,
+    "Eddy Lin": 794,
+    "Mei Lin": -1013,
+    "Wolfgang Schulz": 260,
+    "Maria Lopez": 25
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

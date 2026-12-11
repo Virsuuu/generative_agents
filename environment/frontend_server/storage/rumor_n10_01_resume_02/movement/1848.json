@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+      "description": "Serving customers and making them feel welcome at the counter (Greet customers warmly) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83c\udf7d\ufe0f",
+      "description": "Having lunch and taking a study break at Hobbs Cafe (Order and have lunch) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        76,
+        21
+      ],
+      "pronunciatio": "\ud83d\udc42\ud83d\udd0d",
+      "description": "Writing and researching his gentrification paper at the library (conversing about Eddy Lin and Klaus Mueller discussing how to gather and interpret feedback carefully\u2014Klaus on comparing rent and displacement data with residents\u2019 accounts while protecting privacy and preserving context, and Eddy on testing musical transitions through open-ended, order-aware listening.) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udc42",
+      "description": "Eating and studying at Hobbs Cafe (conversing about Eddy Lin and Klaus Mueller discussing how to gather and interpret feedback carefully\u2014Klaus on comparing rent and displacement data with residents\u2019 accounts while protecting privacy and preserving context, and Eddy on testing musical transitions through open-ended, order-aware listening.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        123,
+        25
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "Studying at the library and researching language in Shakespeare\u2019s plays (Compare passages and note recurring patterns) @ the Ville:Oak Hill College:library:bookshelf",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        98,
+        34
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83c\udfb6",
+      "description": "Traveling home from Oak Hill College (conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        51,
+        30
+      ],
+      "pronunciatio": "\ud83d\uddd3\ufe0f\ud83d\udc6b",
+      "description": "spending time with Jennifer (Plan a future outing or activity together) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        97,
+        32
+      ],
+      "pronunciatio": "\ud83e\uddea\ud83c\udfb5",
+      "description": "Taking a short break (conversing about Mei Lin and Wolfgang Schulz comparing how to weigh evidence, make assumptions explicit, and acknowledge uncertainty when analyzing collision-system boundaries and momentum conservation or predicting SN2 versus E2 pathways, while briefly mentioning Eddy\u2019s blind feedback on musical transitions) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83e\ude7a",
+      "description": "Helping customers at the pharmacy counter (Prepare and dispense medications) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        60
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udfe0",
+      "description": "Going home to eat dinner with Jane (Travel home) @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:08:00"
+  }
+}

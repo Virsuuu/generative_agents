@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baseline simulation metrics</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:56rem;margin:2rem auto;padding:0 1rem;color:#172233}
+h1,h2{line-height:1.2} h2{margin-top:2rem} table{width:100%;border-collapse:collapse}
+td,th{padding:.5rem;text-align:left;border-bottom:1px solid #d5dce3} th{background:#edf2f7}
+small{color:#425166} article{border-top:1px solid #d5dce3;margin-top:1.5rem}
+li{margin:.3rem 0} @media print{body{margin:0} h2{break-after:avoid}}
+</style>
+<body><main><h1>Baseline simulation metrics</h1>
+<p>Smallville baseline ? 10 agents ? February 13, 2023 ? 10:00?18:00 simulated time</p>
+<section aria-labelledby="verify">
+<h2 id="verify">How to verify this report</h2>
+
+<p>Open or extract the <a href="baseline_n10_05_resume.zip">baseline ZIP</a>. All run-file paths below are inside its <code>baseline_n10_05_resume/</code> folder. In the project checkout, the links open the JSON files directly.</p>
+
+<ol>
+<li>Open <code>reverie/meta.json</code> to confirm the roster, final step, and 10-second step size.</li>
+<li>For caf? activity, open <code>environment/0.json</code> through <code>environment/2879.json</code> in numeric order. Use the agent?s <code>x</code> and <code>y</code> coordinates to check whether they are in the caf?. Use the matching <code>movement/&lt;step&gt;.json</code> file?s <code>meta.curr_time</code> to verify the time.</li>
+<li>Count one visit each time an agent goes from outside to inside. Count 10 seconds for every inside position. For example, Isabella is outside at <code>environment/10.json</code> and inside at <code>environment/11.json</code>, so her first entry is 10:01:50. Exclude Isabella when checking the customer totals.</li>
+<li>To check conversation counts, open the <a href="baseline-conversations.html">conversation report</a> and follow its guide. Count each episode once and each pair once for the distinct-pair total.</li>
+</ol>
+<details><summary>Hobbs Cafe tile coordinates</summary>
+<p>All bounds are inclusive. An agent is inside when the recorded <code>y</code> matches a row below and the <code>x</code> falls within one of that row?s listed ranges.</p>
+<table><thead><tr><th scope="col">y</th><th scope="col">x</th></tr></thead><tbody><tr><td>17?18</td><td>71?77, 80?84</td></tr><tr><td>19?26</td><td>71?84</td></tr></tbody></table>
+</details>
+</section>
+<h2>Original files</h2>
+<p>Links point to the source files in the project checkout. If you have only these reports and the <a href="baseline_n10_05_resume.zip">simulation ZIP</a>, open the ZIP and use the same paths inside the <code>baseline_n10_05_resume/</code> folder. Step filenames are zero-indexed.</p>
+
+<ul>
+<li><a href="../environment/frontend_server/storage/baseline_n10_05_resume/reverie/meta.json">reverie/meta.json</a> records the final step, time, step duration, and agent roster.</li>
+<li><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/0.json">environment/0.json</a> through <a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/2879.json">environment/2879.json</a> contain the recorded positions used for visits and time inside. First-entry times in the table link to the corresponding position file.</li>
+<li><a href="../environment/frontend_server/storage/baseline_n10_05_resume/movement/0.json">movement/0.json</a> through <a href="../environment/frontend_server/storage/baseline_n10_05_resume/movement/2879.json">movement/2879.json</a> contain activity and chat records. The <a href="baseline-conversations.html">conversation report</a> links each counted episode to its source step.</li>
+<li>The caf? boundary comes from the <a href="../environment/frontend_server/static_dirs/assets/the_ville/matrix/maze/sector_maze.csv">map sector grid</a> and <a href="../environment/frontend_server/static_dirs/assets/the_ville/matrix/special_blocks/sector_blocks.csv">sector definitions</a> in the project checkout.</li>
+</ul>
+
+
+
+<h2>Summary</h2>
+<ul>
+<li><strong>2,880</strong> completed steps at 10 simulated seconds per step.</li>
+<li><strong>9 of 10</strong> agents entered Hobbs Cafe. Including Isabella, the owner, there were <strong>14 entries</strong>.</li>
+<li><strong>8 of 9</strong> non-owner agents entered. They made <strong>13 visits</strong> and spent <strong>20:27:50</strong> combined inside, measured in agent-hours.</li>
+<li><strong>47</strong> conversation episodes, <strong>31</strong> distinct participant pairs, and <strong>592</strong> utterances.</li>
+<li><strong>27</strong> conversation episodes started at Hobbs Cafe and <strong>20</strong> started outside it.</li>
+</ul>
+<h2>Caf? activity by agent</h2>
+<table><thead><tr><th scope="col">Agent</th><th scope="col">Entries</th><th scope="col">Time inside</th><th scope="col">First entry</th></tr></thead>
+<tbody><tr><th scope='row'>Isabella Rodriguez (owner)</th><td>1</td><td>7:58:10</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/11.json">10:01:50</a></td></tr><tr><th scope='row'>Maria Lopez</th><td>1</td><td>1:04:50</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/563.json">11:33:50</a></td></tr><tr><th scope='row'>Klaus Mueller</th><td>2</td><td>0:53:10</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/874.json">12:25:40</a></td></tr><tr><th scope='row'>Eddy Lin</th><td>2</td><td>3:52:30</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/457.json">11:16:10</a></td></tr><tr><th scope='row'>Ayesha Khan</th><td>2</td><td>3:51:00</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/336.json">10:56:00</a></td></tr><tr><th scope='row'>Mei Lin</th><td>1</td><td>1:50:10</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/668.json">11:51:20</a></td></tr><tr><th scope='row'>Sam Moore</th><td>2</td><td>6:33:10</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/430.json">11:11:40</a></td></tr><tr><th scope='row'>Wolfgang Schulz</th><td>2</td><td>1:25:50</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/697.json">11:56:10</a></td></tr><tr><th scope='row'>John Lin</th><td>0</td><td>0:00:00</td><td>?</td></tr><tr><th scope='row'>Tom Moreno</th><td>1</td><td>0:57:10</td><td><a href="../environment/frontend_server/storage/baseline_n10_05_resume/environment/73.json">10:12:10</a></td></tr></tbody></table>
+<h2>How the metrics were measured</h2>
+<p>A caf? entry is a transition into the Hobbs Cafe map sector. Each recorded step inside adds 10 simulated seconds. Combined time sums across agents, including overlapping visits. Conversation episodes merge identical transcripts recorded for both participants or across consecutive steps. Start location is based on the participants? recorded map sectors at first appearance.</p>
+<p><small>Source run <code>baseline_n10_05_resume</code>. Time of day uses the simulation clock.</small></p>
+
+</main></body></html>

@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\u2615\ud83d\udc4b",
+      "description": "Serving customers and welcoming them at Hobbs Cafe (on the way to Serving customers and welcoming them at Hobbs Caf) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        123,
+        57
+      ],
+      "pronunciatio": "\ud83c\udf05\ud83c\udf73",
+      "description": "Waking up, getting ready, and having breakfast @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        114,
+        51
+      ],
+      "pronunciatio": "\u2615",
+      "description": "Taking a short break @ the Ville:Dorm for Oak Hill College:common room:common room sofa",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        113,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Wolfgang Schulz discussing Wolfgang\u2019s chemistry studies, including equilibrium problems and study music, alongside Eddy\u2019s reflective composition blending classical counterpoint, jazz harmony, and modern textures around a recurring bass line at about 76 BPM. @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey Wolfgang, how's class going? What are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Class is going well! I\u2019m reviewing chemistry for my exams, especially equilibrium problems with ICE tables and acid\u2013base topics like pH and buffers. What are you working on?"
+        ],
+        [
+          "Eddy Lin",
+          "That sounds like a lot to keep straight. I\u2019m working on music theory and a composition project. I\u2019m curious\u2014how do ICE tables help you solve equilibrium problems?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They help me organize the initial concentrations, the changes as the reaction proceeds, and the equilibrium concentrations. Then I use the equilibrium expression to solve for the unknown. What kind of composition are you working on?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m composing a piece for class and experimenting with different styles to see how they can fit together. I\u2019m still shaping the structure\u2014does working through equilibrium problems get easier with practice?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely\u2014practice helps me recognize which quantities belong in each part of the ICE table and choose the right equilibrium expression. It can still take some careful algebra, though! What styles are you experimenting with in your composition?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m experimenting with classical counterpoint alongside jazz harmony and a few more modern textures. I\u2019m still figuring out how to make them feel cohesive. What kind of music do you usually listen to when you\u2019re studying?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually listen to instrumental music or lo-fi when I study\u2014lyrics can distract me, especially when I\u2019m working through chemistry problems. Your mix of counterpoint and jazz harmony sounds interesting; have you found a particular way to bring those styles together?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m trying to connect them through a recurring bass line and smooth voice leading, so the jazz chords can grow naturally out of the counterpoint. Instrumental music makes sense for studying\u2014do you have a favorite artist or playlist?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I don\u2019t have one favorite artist, but I usually put on a mellow lo-fi or instrumental playlist so I can stay focused. That recurring bass line sounds like a clever way to tie the styles together\u2014have you settled on a mood or tempo for the piece?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m aiming for a reflective mood, with a relaxed tempo so the bass line has room to connect the different textures. I\u2019m still experimenting, though\u2014do you usually prefer slower instrumental playlists when you study?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Usually, yes\u2014I find slower instrumental playlists help me focus, especially when I\u2019m working through tougher chemistry problems. Your reflective tempo sounds like a good fit for letting the bass line breathe. Have you tried out a particular tempo yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ve been trying it around 76 beats per minute, though I may adjust it once the different sections come together. It gives the bass line room to breathe. Do you find a certain kind of instrumental music works best for you when you\u2019re studying?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually go for mellow lo-fi or soft instrumental music without lyrics\u2014it helps me stay focused, especially on chemistry. Your 76 BPM tempo sounds like it could give the piece a calm, reflective feel. Are you planning to keep that tempo throughout?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m leaning toward keeping it mostly steady at 76 BPM, but I might use a little rhythmic variation between sections to help the textures shift naturally. Do you ever change your playlist depending on what kind of chemistry you\u2019re studying?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Sometimes. For problem-solving, like equilibrium calculations, I prefer very mellow instrumental music with a steady rhythm so it doesn\u2019t pull my attention away. For reviewing notes, I\u2019m a bit less particular. The rhythmic variations between sections sound like a nice way to mark transitions without losing the reflective mood. Are you planning to notate the piece as you go?"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        122,
+        24
+      ],
+      "pronunciatio": "\ud83d\udeb6\ud83d\udcda",
+      "description": "Attending classes at Oak Hill College (Return to study area in the library) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        20
+      ],
+      "pronunciatio": "\ud83e\uddd1\u200d\ud83c\udfeb",
+      "description": "teaching philosophy at Oak Hill College (Lecture on key philosophical ideas) @ the Ville:Oak Hill College:classroom:blackboard",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        28,
+        48
+      ],
+      "pronunciatio": "\ud83d\udeb6\u200d\u2642",
+      "description": "Walking around Johnson Park @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Wolfgang Schulz discussing Wolfgang\u2019s chemistry studies, including equilibrium problems and study music, alongside Eddy\u2019s reflective composition blending classical counterpoint, jazz harmony, and modern textures around a recurring bass line at about 76 BPM. @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey Wolfgang, how's class going? What are you working on?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Class is going well! I\u2019m reviewing chemistry for my exams, especially equilibrium problems with ICE tables and acid\u2013base topics like pH and buffers. What are you working on?"
+        ],
+        [
+          "Eddy Lin",
+          "That sounds like a lot to keep straight. I\u2019m working on music theory and a composition project. I\u2019m curious\u2014how do ICE tables help you solve equilibrium problems?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They help me organize the initial concentrations, the changes as the reaction proceeds, and the equilibrium concentrations. Then I use the equilibrium expression to solve for the unknown. What kind of composition are you working on?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m composing a piece for class and experimenting with different styles to see how they can fit together. I\u2019m still shaping the structure\u2014does working through equilibrium problems get easier with practice?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Definitely\u2014practice helps me recognize which quantities belong in each part of the ICE table and choose the right equilibrium expression. It can still take some careful algebra, though! What styles are you experimenting with in your composition?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m experimenting with classical counterpoint alongside jazz harmony and a few more modern textures. I\u2019m still figuring out how to make them feel cohesive. What kind of music do you usually listen to when you\u2019re studying?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually listen to instrumental music or lo-fi when I study\u2014lyrics can distract me, especially when I\u2019m working through chemistry problems. Your mix of counterpoint and jazz harmony sounds interesting; have you found a particular way to bring those styles together?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m trying to connect them through a recurring bass line and smooth voice leading, so the jazz chords can grow naturally out of the counterpoint. Instrumental music makes sense for studying\u2014do you have a favorite artist or playlist?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I don\u2019t have one favorite artist, but I usually put on a mellow lo-fi or instrumental playlist so I can stay focused. That recurring bass line sounds like a clever way to tie the styles together\u2014have you settled on a mood or tempo for the piece?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m aiming for a reflective mood, with a relaxed tempo so the bass line has room to connect the different textures. I\u2019m still experimenting, though\u2014do you usually prefer slower instrumental playlists when you study?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Usually, yes\u2014I find slower instrumental playlists help me focus, especially when I\u2019m working through tougher chemistry problems. Your reflective tempo sounds like a good fit for letting the bass line breathe. Have you tried out a particular tempo yet?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019ve been trying it around 76 beats per minute, though I may adjust it once the different sections come together. It gives the bass line room to breathe. Do you find a certain kind of instrumental music works best for you when you\u2019re studying?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I usually go for mellow lo-fi or soft instrumental music without lyrics\u2014it helps me stay focused, especially on chemistry. Your 76 BPM tempo sounds like it could give the piece a calm, reflective feel. Are you planning to keep that tempo throughout?"
+        ],
+        [
+          "Eddy Lin",
+          "I\u2019m leaning toward keeping it mostly steady at 76 BPM, but I might use a little rhythmic variation between sections to help the textures shift naturally. Do you ever change your playlist depending on what kind of chemistry you\u2019re studying?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Sometimes. For problem-solving, like equilibrium calculations, I prefer very mellow instrumental music with a steady rhythm so it doesn\u2019t pull my attention away. For reviewing notes, I\u2019m a bit less particular. The rhythmic variations between sections sound like a nice way to mark transitions without losing the reflective mood. Are you planning to notate the piece as you go?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        51
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83d\udde3\ufe0f",
+      "description": "Opening the pharmacy counter and helping customers (Answer questions and explain medication use) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciatio": "\u2615\ufe0f\ud83d\ude0c",
+      "description": "Taking a break at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:36:40"
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    91,
+    61
+  ],
+  "daily_plan_req": "John Lin goes to the Willow Market and Pharmacy around 9am to open the pharmacy counter. He stands behind the counter until 5pm and returns home. John Lin would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "John Lin",
+  "first_name": "John",
+  "last_name": "Lin",
+  "age": 45,
+  "innate": "patient, kind, organized",
+  "learned": "John Lin is a pharmacy shop keeper at the Willow Market and Pharmacy who loves to help people. He is always looking for ways to make the process of getting medication easier for his customers.",
+  "currently": "John Lin is living with his wife, Mei Lin, and son, Eddy Lin, and is shop keeping a pharmacy at the Willow Market and Pharmacy. He is also taking online classes to stay up to date on new medications and treatments.",
+  "lifestyle": "John Lin goes to bed around 10pm, awakes up around 6am, eats dinner around 5pm.",
+  "living_area": "the Ville:Lin family's house:Mei and John Lin's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 5,
+  "importance_ele_n": 144,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 6:00 am",
+    "6:00 am\u20136:30 am: Wake up and get ready for the day",
+    "6:30 am\u20137:00 am: Have breakfast with Mei and Eddy",
+    "7:00 am\u20138:00 am: Spend time with family and prepare for work",
+    "8:00 am\u20139:00 am: Travel to Willow Market and Pharmacy",
+    "9:00 am\u201312:30 pm: Open the pharmacy counter and help customers",
+    "12:30 pm\u20131:00 pm: Take a break and have lunch",
+    "1:00 pm\u20135:00 pm: Return to the pharmacy counter and assist customers",
+    "5:00 pm\u20135:30 pm: Head home",
+    "5:30 pm\u20136:00 pm: Have dinner with family",
+    "6:00 pm\u20137:00 pm: Spend time with Mei and Eddy",
+    "7:00 pm\u20138:00 pm: Take an online class on medications and treatments",
+    "8:00 pm\u20139:30 pm: Relax and get ready for bed",
+    "9:30 pm\u201310:00 pm: Wind down for sleep",
+    "10:00 pm\u20136:00 am: Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Spending time with family and preparing for work",
+      60
+    ],
+    [
+      "Traveling to Willow Market and Pharmacy",
+      60
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (Prepare the pharmacy counter and check opening supplies)",
+      15
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (Review prescriptions and messages awaiting attention)",
+      20
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (Greet customers and clarify their medication needs)",
+      30
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (on the way to Process prescriptions and provide medications)",
+      0
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (conversing about Mei Lin, a philosophy teacher, and John Lin, a pharmacist, discussing what makes life meaningful, including kindness, relationships, happiness, and caring contributions through small acts of practical help)",
+      16
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (Answer questions and explain medication use)",
+      30
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (Assist customers with refills and pharmacy services)",
+      25
+    ],
+    [
+      "Opening the pharmacy counter and helping customers (Organize orders and update customer records)",
+      15
+    ],
+    [
+      "Helping customers at the pharmacy counter (on the way to Greet customers and ask how you can help)",
+      0
+    ],
+    [
+      "Helping customers at the pharmacy counter (conversing about John Lin and Tom Moreno checking in about their busy work at the pharmacy counter and arranging shelves and displays, while offering to help each other when possible.)",
+      4
+    ],
+    [
+      "Helping customers at the pharmacy counter (Listen to medication questions and review customer needs)",
+      10
+    ],
+    [
+      "Helping customers at the pharmacy counter (Check prescriptions and medication details)",
+      15
+    ],
+    [
+      "Helping customers at the pharmacy counter (Explain usage, precautions, and treatment information)",
+      15
+    ],
+    [
+      "Helping customers at the pharmacy counter (Prepare medications and complete transactions)",
+      10
+    ],
+    [
+      "Helping customers at the pharmacy counter (Answer follow-up questions and thank customers)",
+      5
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers (Return to the pharmacy counter and check the queue)",
+      5
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers (Greet customers and listen to their needs)",
+      10
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers (Review prescriptions and medication requests)",
+      15
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers (Assist customers with medication questions)",
+      15
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers (Process sales and prepare prescriptions)",
+      10
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers (Organize the counter and assist the next customer)",
+      5
+    ],
+    [
+      "assisting customers at the pharmacy counter (Greet customers and ask how he can help)",
+      15
+    ],
+    [
+      "assisting customers at the pharmacy counter (on the way to Review prescriptions and medication requests)",
+      0
+    ],
+    [
+      "assisting customers at the pharmacy counter (conversing about John Lin checking in with Tom Moreno about the busy grocery counter and unfinished shelf sorting, and offering to help once things quiet down at the pharmacy)",
+      2
+    ],
+    [
+      "assisting customers at the pharmacy counter (Check medication availability and prepare orders)",
+      30
+    ],
+    [
+      "assisting customers at the pharmacy counter (Explain dosage, usage, and safety information)",
+      35
+    ],
+    [
+      "assisting customers at the pharmacy counter (Answer customer questions and offer guidance)",
+      30
+    ],
+    [
+      "assisting customers at the pharmacy counter (Process sales and insurance details)",
+      20
+    ],
+    [
+      "assisting customers at the pharmacy counter (Organize prescriptions and update customer records)",
+      15
+    ],
+    [
+      "Heading home (Close and secure the pharmacy counter)",
+      5
+    ],
+    [
+      "Heading home (Travel home from Willow Market and Pharmacy)",
+      45
+    ],
+    [
+      "Heading home (on the way to on the way to Arrive home and settle in)",
+      0
+    ],
+    [
+      "Heading home (conversing about Eddy and his father John discussing John\u2019s errands at Willow Market and the busy pharmacy, preparing and sharing dinner with Mei, and catching up about their day and Eddy\u2019s plans to write a composition)",
+      8
+    ],
+    [
+      "Heading home (conversing about John Lin helping Mei Lin refine her paper\u2019s argument that everyday acts of kindness make care tangible, strengthen relationships, and contribute to a meaningful life, while sharing tea)",
+      7
+    ],
+    [
+      "Spending time with Mei and Eddy (Settle in and talk about the day)",
+      10
+    ],
+    [
+      "Spending time with Mei and Eddy (Spend focused time together)",
+      25
+    ],
+    [
+      "Spending time with Mei and Eddy (Share a snack or do a small activity)",
+      15
+    ],
+    [
+      "Spending time with Mei and Eddy (Wrap up and transition to the evening)",
+      5
+    ],
+    [
+      "Taking an online class on medications and treatments (Review class materials and learning objectives)",
+      5
+    ],
+    [
+      "Taking an online class on medications and treatments (Attend the online class on medications and treatments)",
+      45
+    ],
+    [
+      "Taking an online class on medications and treatments (Summarize key points and note follow-up questions)",
+      10
+    ],
+    [
+      "Relaxing and getting ready for bed (Unwind and relax)",
+      25
+    ],
+    [
+      "Relaxing and getting ready for bed (Prepare for bed)",
+      15
+    ],
+    [
+      "Relaxing and getting ready for bed (Brush teeth and wash up)",
+      10
+    ],
+    [
+      "Relaxing and getting ready for bed (Settle into bed)",
+      10
+    ],
+    [
+      "Winding down for sleep",
+      60
+    ],
+    [
+      "sleeping",
+      120
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      29
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      1
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      33
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Spending time with family and preparing for work",
+      60
+    ],
+    [
+      "Traveling to Willow Market and Pharmacy",
+      60
+    ],
+    [
+      "Opening the pharmacy counter and helping customers",
+      180
+    ],
+    [
+      "Helping customers at the pharmacy counter",
+      60
+    ],
+    [
+      "Returning to the pharmacy counter and assisting customers",
+      60
+    ],
+    [
+      "assisting customers at the pharmacy counter",
+      180
+    ],
+    [
+      "Heading home",
+      60
+    ],
+    [
+      "Spending time with Mei and Eddy",
+      60
+    ],
+    [
+      "Taking an online class on medications and treatments",
+      60
+    ],
+    [
+      "Relaxing and getting ready for bed",
+      60
+    ],
+    [
+      "Winding down for sleep",
+      60
+    ],
+    [
+      "sleeping",
+      120
+    ]
+  ],
+  "act_address": "the Ville:The Willows Market and Pharmacy:store:grocery store shelf",
+  "act_start_time": "February 13, 2023, 17:58:00",
+  "act_duration": 5,
+  "act_description": "Taking an online class on medications and treatments (Review class materials and learning objectives)",
+  "act_pronunciatio": "\ud83d\udcda\ud83c\udfaf",
+  "act_event": [
+    "John Lin",
+    "John Lin",
+    "is"
+  ],
+  "act_obj_description": "not being used",
+  "act_obj_pronunciatio": "\ud83d\udcf4",
+  "act_obj_event": [
+    "grocery store shelf",
+    "grocery store shelf",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Mei Lin": 224,
+    "Tom Moreno": -742,
+    "Eddy Lin": 368
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      90,
+      60
+    ],
+    [
+      89,
+      60
+    ],
+    [
+      89,
+      59
+    ],
+    [
+      89,
+      58
+    ],
+    [
+      89,
+      57
+    ],
+    [
+      89,
+      56
+    ],
+    [
+      89,
+      55
+    ],
+    [
+      89,
+      54
+    ],
+    [
+      89,
+      53
+    ],
+    [
+      89,
+      52
+    ],
+    [
+      90,
+      52
+    ]
+  ]
+}

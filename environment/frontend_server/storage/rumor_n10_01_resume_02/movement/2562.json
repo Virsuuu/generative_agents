@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83c\udf79\ud83c\udf6a",
+      "description": "Serving customers and making them feel welcome at the counter (Prepare and serve drinks and snacks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        114,
+        51
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfae",
+      "description": "Studying physics at Oak Hill College (conversing about Maria Lopez and Ayesha Khan discussing Maria\u2019s momentum study and its measurement uncertainties, Ayesha\u2019s interpretation of Hamlet\u2019s wordplay, their dinners, and Maria\u2019s plans to stream a cooperative or party game) @ the Ville:Dorm for Oak Hill College:common room:common room sofa",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcc4",
+      "description": "Writing and researching his gentrification paper at the library (Draft paper sections) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfbc\u270d\ufe0f",
+      "description": "Working on his composition project @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        49
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Eating dinner (on the way to conversing about Ayesha Khan and Klaus Mueller discussing their theses\u2014Ayesha\u2019s study of audience-dependent wordplay in Hamlet and Romeo and Juliet, and Klaus\u2019s comparison of rent records and residents\u2019 accounts in gentrification research, including privacy, uncertainty, and how to avoid overstating evidence.) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        88,
+        67
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83d\udcda",
+      "description": "Having dinner with her family and tidying up (conversing about Mei Lin and John Lin catching up after his trip home and discussing how she is revising her research paper to ensure her claims accurately reflect the evidence in her sources) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        83,
+        26
+      ],
+      "pronunciatio": "\ud83d\udcd6\u2693",
+      "description": "Reading or sharing stories with Jennifer (Choose a book or a story from Sam\u2019s Navy days to share) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        107,
+        57
+      ],
+      "pronunciatio": "\ud83d\udcdd",
+      "description": "Studying and reviewing exam material (Summarize key points for later revision) @ the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room:desk",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        67
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udfe0",
+      "description": "Traveling home (on the way to Traveling hom) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+      "description": "Spending the evening at home with Jane and winding down for bed @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 17:07:00"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciatio": "\ud83e\udd64\ud83c\udf7f",
+      "description": "Serving customers and helping them feel at home (Prepare and serve drinks and snacks) (Prepare drinks and snacks) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        126,
+        54
+      ],
+      "pronunciatio": "\ud83d\udcf9\ud83d\udcac",
+      "description": "Twitch streaming and gaming (Continue streaming and engage with viewers) @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        131,
+        46
+      ],
+      "pronunciatio": "\ud83d\udd0d\ud83d\udcda",
+      "description": "Reviewing sources and revising the draft (Review key sources for evidence) @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udc42\ud83c\udf38",
+      "description": "Eating and studying at Hobbs Cafe (conversing about Ayesha Khan and Eddy Lin discussing how to listen carefully to Ophelia\u2019s songs and flowers without claiming certainty about their meanings, while considering the court\u2019s interpretations, Gertrude\u2019s compassionate yet idealizing account of her death, and the limits and traces of Ophelia\u2019s agency.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        103,
+        32
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Wolfgang Schulz discussing Ayesha\u2019s thesis on Ophelia\u2019s songs, flowers, and Gertrude\u2019s account, alongside Wolfgang\u2019s chemistry studies on buffers and equilibrium and his exam preparation @ <persona> Wolfgang Schulz",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Wolfgang! Taking a study break too? I\u2019ve been working on my thesis notes about Ophelia. How are your chemistry and physics studies going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hi, Ayesha! Yes, I\u2019m taking a quick break at Hobbs Cafe. Chemistry is keeping me busy\u2014I\u2019m working on equilibrium and buffer problems\u2014and I\u2019ve been reviewing physics with Maria too. Your thesis notes on Ophelia sound fascinating. How are you balancing what her songs and flowers might suggest with the uncertainty around how the court interprets them?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m trying to treat the songs and flowers as clues rather than a code with one definite answer. They give Ophelia a way to express grief and perhaps some agency, but the court\u2019s interpretations shape what we can hear. Gertrude\u2019s account is compassionate, though it may idealize Ophelia too. Your equilibrium problems sound like a very different kind of ambiguity\u2014are the buffer questions going okay?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re going better when I work through the setup step by step\u2014identify the acid and base, then track how the ratio changes before calculating the pH. I like your idea of treating the flowers as clues rather than a fixed code; it leaves room for Ophelia\u2019s voice without pretending we can know exactly what she meant. How are you handling the tension between her own expressions and the court\u2019s version of her story in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m separating what Ophelia says and does from what the court says about her. Her songs and flowers give us traces of her own expression, while Gertrude\u2019s account frames her death compassionately but may soften its complexity. I\u2019m trying to show how both matter without treating either as the whole story. Your step-by-step approach to buffers sounds useful\u2014are you feeling more confident with the problems now?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I\u2019m feeling more confident\u2014breaking each problem into steps makes it easier to see where I went wrong. I like how you\u2019re keeping Ophelia\u2019s own expressions distinct from the court\u2019s account while still considering both. What moment or detail has been most useful for showing how the court shapes her story?"
+        ],
+        [
+          "Ayesha Khan",
+          "Gertrude\u2019s account of Ophelia falling into the brook is especially useful: its lyrical, compassionate imagery makes her death seem almost serene, while Ophelia\u2019s songs and the flowers she hands out feel more fragmented and difficult to contain. That contrast shows how the court shapes her story without erasing the traces of her own expression. I\u2019m still weighing how much to infer from it. What\u2019s been the trickiest part of the buffer problems for you?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That contrast between the serene imagery and Ophelia\u2019s more fragmented expressions is really striking. With buffers, the trickiest part is tracking how the acid and conjugate base amounts change after they react, before using their ratio to find the pH. Once I keep those steps separate, it\u2019s much less confusing. How are you deciding what to infer from Gertrude\u2019s imagery without letting it overwhelm Ophelia\u2019s own expressions?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m trying to anchor each inference in what the text actually gives us: Gertrude\u2019s lyrical description shapes how we see Ophelia\u2019s death, but it doesn\u2019t tell us everything Ophelia felt or intended. I\u2019ll set it beside her songs and gestures, and mark uncertainty rather than treating the imagery as proof. It sounds like keeping the reaction steps separate helps with buffers\u2014does that approach work for you on other chemistry problems too?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, it helps with other chemistry problems too\u2014especially equilibrium and ICE tables. I first track what changes in the reaction, then use the resulting amounts in the equilibrium expression, rather than trying to do everything at once. Your approach sounds similar: separate what the text shows from what you infer. Are you planning to build that contrast between Gertrude\u2019s account and Ophelia\u2019s songs into your thesis\u2019s main argument?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes, I think that contrast will be central to my argument. I want to show how Ophelia\u2019s songs and gestures offer traces of her own expression, while Gertrude\u2019s account shapes how the court\u2014and the audience\u2014understands her death. I\u2019ll be careful to distinguish what the text shows from what I infer. It sounds like separating what changes from what you calculate is useful beyond buffers too\u2014are you feeling ready for your chemistry exam?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m feeling more prepared, though I still want to practice a few equilibrium and buffer problems before the exam. Breaking them into clear steps has helped a lot. Your thesis argument sounds thoughtful\u2014how will you make room for uncertainty while still showing what Ophelia\u2019s songs and gestures contribute?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll distinguish what the text makes clear\u2014like the songs and gestures themselves\u2014from what remains uncertain about Ophelia\u2019s intentions. That way, I can show how her expressions complicate the court\u2019s account without claiming they reveal a single definitive meaning. I\u2019m glad the step-by-step practice is helping with your exam prep. Which equilibrium or buffer problem are you planning to tackle next?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m planning to tackle an equilibrium problem with an ICE table next, then check a buffer problem where a small amount of strong acid is added. I\u2019ll keep tracking the changes before calculating, just as you\u2019re separating the text from your inferences. Have you found a good way to signal that uncertainty in your thesis without weakening your argument?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll signal uncertainty by grounding each claim in specific lines and gestures, then using careful language like \u201csuggests\u201d or \u201cmay imply\u201d where the text leaves room for other readings. That lets me make a clear argument about how Ophelia\u2019s expressions complicate the court\u2019s account without claiming to know her intentions for certain. Your plan sounds solid\u2014what will you check first in the buffer problem after adding the strong acid?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "First I\u2019ll check how much of the added strong acid reacts with the buffer\u2019s conjugate base, then update the acid and base amounts before using their ratio to calculate the pH. I\u2019ll make sure the reaction goes to completion before applying the equilibrium formula. Your approach to signaling uncertainty sounds strong, too\u2014specific evidence can keep the argument grounded. Have you found a passage that best shows Ophelia\u2019s expressions complicating the court\u2019s account?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        67
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83c\udfe0",
+      "description": "Traveling home from Oak Hill College @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        80,
+        21
+      ],
+      "pronunciatio": "\ud83c\udf38\ud83e\udec2",
+      "description": "Sharing navy stories and advice with a friend or neighbor (conversing about Sam Moore and Isabella Rodriguez discussing Ophelia\u2019s flowers and grief, how the court misreads her signals, and the importance of listening without judgment and offering steady companionship.) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        102,
+        32
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Wolfgang Schulz discussing Ayesha\u2019s thesis on Ophelia\u2019s songs, flowers, and Gertrude\u2019s account, alongside Wolfgang\u2019s chemistry studies on buffers and equilibrium and his exam preparation @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Wolfgang! Taking a study break too? I\u2019ve been working on my thesis notes about Ophelia. How are your chemistry and physics studies going?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Hi, Ayesha! Yes, I\u2019m taking a quick break at Hobbs Cafe. Chemistry is keeping me busy\u2014I\u2019m working on equilibrium and buffer problems\u2014and I\u2019ve been reviewing physics with Maria too. Your thesis notes on Ophelia sound fascinating. How are you balancing what her songs and flowers might suggest with the uncertainty around how the court interprets them?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m trying to treat the songs and flowers as clues rather than a code with one definite answer. They give Ophelia a way to express grief and perhaps some agency, but the court\u2019s interpretations shape what we can hear. Gertrude\u2019s account is compassionate, though it may idealize Ophelia too. Your equilibrium problems sound like a very different kind of ambiguity\u2014are the buffer questions going okay?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "They\u2019re going better when I work through the setup step by step\u2014identify the acid and base, then track how the ratio changes before calculating the pH. I like your idea of treating the flowers as clues rather than a fixed code; it leaves room for Ophelia\u2019s voice without pretending we can know exactly what she meant. How are you handling the tension between her own expressions and the court\u2019s version of her story in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m separating what Ophelia says and does from what the court says about her. Her songs and flowers give us traces of her own expression, while Gertrude\u2019s account frames her death compassionately but may soften its complexity. I\u2019m trying to show how both matter without treating either as the whole story. Your step-by-step approach to buffers sounds useful\u2014are you feeling more confident with the problems now?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, I\u2019m feeling more confident\u2014breaking each problem into steps makes it easier to see where I went wrong. I like how you\u2019re keeping Ophelia\u2019s own expressions distinct from the court\u2019s account while still considering both. What moment or detail has been most useful for showing how the court shapes her story?"
+        ],
+        [
+          "Ayesha Khan",
+          "Gertrude\u2019s account of Ophelia falling into the brook is especially useful: its lyrical, compassionate imagery makes her death seem almost serene, while Ophelia\u2019s songs and the flowers she hands out feel more fragmented and difficult to contain. That contrast shows how the court shapes her story without erasing the traces of her own expression. I\u2019m still weighing how much to infer from it. What\u2019s been the trickiest part of the buffer problems for you?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "That contrast between the serene imagery and Ophelia\u2019s more fragmented expressions is really striking. With buffers, the trickiest part is tracking how the acid and conjugate base amounts change after they react, before using their ratio to find the pH. Once I keep those steps separate, it\u2019s much less confusing. How are you deciding what to infer from Gertrude\u2019s imagery without letting it overwhelm Ophelia\u2019s own expressions?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m trying to anchor each inference in what the text actually gives us: Gertrude\u2019s lyrical description shapes how we see Ophelia\u2019s death, but it doesn\u2019t tell us everything Ophelia felt or intended. I\u2019ll set it beside her songs and gestures, and mark uncertainty rather than treating the imagery as proof. It sounds like keeping the reaction steps separate helps with buffers\u2014does that approach work for you on other chemistry problems too?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "Yes, it helps with other chemistry problems too\u2014especially equilibrium and ICE tables. I first track what changes in the reaction, then use the resulting amounts in the equilibrium expression, rather than trying to do everything at once. Your approach sounds similar: separate what the text shows from what you infer. Are you planning to build that contrast between Gertrude\u2019s account and Ophelia\u2019s songs into your thesis\u2019s main argument?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes, I think that contrast will be central to my argument. I want to show how Ophelia\u2019s songs and gestures offer traces of her own expression, while Gertrude\u2019s account shapes how the court\u2014and the audience\u2014understands her death. I\u2019ll be careful to distinguish what the text shows from what I infer. It sounds like separating what changes from what you calculate is useful beyond buffers too\u2014are you feeling ready for your chemistry exam?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m feeling more prepared, though I still want to practice a few equilibrium and buffer problems before the exam. Breaking them into clear steps has helped a lot. Your thesis argument sounds thoughtful\u2014how will you make room for uncertainty while still showing what Ophelia\u2019s songs and gestures contribute?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll distinguish what the text makes clear\u2014like the songs and gestures themselves\u2014from what remains uncertain about Ophelia\u2019s intentions. That way, I can show how her expressions complicate the court\u2019s account without claiming they reveal a single definitive meaning. I\u2019m glad the step-by-step practice is helping with your exam prep. Which equilibrium or buffer problem are you planning to tackle next?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "I\u2019m planning to tackle an equilibrium problem with an ICE table next, then check a buffer problem where a small amount of strong acid is added. I\u2019ll keep tracking the changes before calculating, just as you\u2019re separating the text from your inferences. Have you found a good way to signal that uncertainty in your thesis without weakening your argument?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll signal uncertainty by grounding each claim in specific lines and gestures, then using careful language like \u201csuggests\u201d or \u201cmay imply\u201d where the text leaves room for other readings. That lets me make a clear argument about how Ophelia\u2019s expressions complicate the court\u2019s account without claiming to know her intentions for certain. Your plan sounds solid\u2014what will you check first in the buffer problem after adding the strong acid?"
+        ],
+        [
+          "Wolfgang Schulz",
+          "First I\u2019ll check how much of the added strong acid reacts with the buffer\u2019s conjugate base, then update the acid and base amounts before using their ratio to calculate the pH. I\u2019ll make sure the reaction goes to completion before applying the equilibrium formula. Your approach to signaling uncertainty sounds strong, too\u2014specific evidence can keep the argument grounded. Have you found a passage that best shows Ophelia\u2019s expressions complicating the court\u2019s account?"
+        ]
+      ]
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83e\udded",
+      "description": "assisting customers at the pharmacy counter (Answer customer questions and offer guidance) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        70,
+        65
+      ],
+      "pronunciatio": "\ud83d\udecd\ufe0f\ud83c\udfe0",
+      "description": "Spending the evening at home with Jane (Finish up at the store and head home) @ the Ville:Moreno family's house:common room:shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 15:11:40"
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    78,
+    19
+  ],
+  "daily_plan_req": "Isabella Rodriguez opens Hobbs Cafe at 8am everyday, and stands at the counter until 8pm, at which point she closes the cafe.",
+  "name": "Isabella Rodriguez",
+  "first_name": "Isabella",
+  "last_name": "Rodriguez",
+  "age": 34,
+  "innate": "friendly, outgoing, hospitable",
+  "learned": "Isabella Rodriguez is a cafe owner of Hobbs Cafe who loves to make people feel welcome. She is always looking for ways to make the cafe a place where people can come to relax and enjoy themselves.",
+  "currently": "Isabella Rodriguez runs Hobbs Cafe and enjoys welcoming customers.",
+  "lifestyle": "Isabella Rodriguez goes to bed around 11pm, awakes up around 6am.",
+  "living_area": "the Ville:Isabella Rodriguez's apartment:main room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 110,
+  "importance_ele_n": 81,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 6:00 am",
+    "6:00 am \u2013 Wake up and get ready for the day",
+    "6:30 am \u2013 Have breakfast and prepare for the cafe",
+    "7:30 am \u2013 Head to Hobbs Cafe and get ready to open",
+    "8:00 am \u2013 Open Hobbs Cafe and stand at the counter, welcoming customers",
+    "12:00 pm \u2013 Continue serving customers and helping them feel at home",
+    "6:00 pm \u2013 Keep the cafe welcoming while serving the evening crowd",
+    "8:00 pm \u2013 Close Hobbs Cafe",
+    "8:30 pm \u2013 Head home and unwind",
+    "10:30 pm \u2013 Get ready for bed",
+    "11:00 pm \u2013 Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast and preparing for the cafe",
+      60
+    ],
+    [
+      "Opening Hobbs Cafe and welcoming customers",
+      60
+    ],
+    [
+      "Serving customers and welcoming them at Hobbs Cafe (on the way to on the way to Serving customers and welcoming them at Hobbs Caf)",
+      120
+    ],
+    [
+      "Serving customers and welcoming them at Hobbs Cafe (conversing about Ayesha Khan taking a study break and asking Isabella Rodriguez for a latte and a croissant)",
+      4
+    ],
+    [
+      "Serving customers and welcoming them at Hobbs Cafe (conversing about Isabella Rodriguez serving Tom Moreno a strong coffee during his break, while they chat about their busy workdays and the rest of Isabella\u2019s shift.)",
+      5
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (Greet customers as they arrive)",
+      10
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (Take orders and answer questions)",
+      15
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (on the way to Prepare and serve drinks and food)",
+      0
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (conversing about Isabella Rodriguez checking whether Eddy Lin has finished lunch so she can clear the table, and Eddy saying he has finished and is heading out)",
+      1
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (on the way to Check in with customers and ensure they feel welcome)",
+      0
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (conversing about Sam Moore and Isabella Rodriguez discussing Hamlet over coffee, especially how Hamlet\u2019s wit masks grief and fear, whether Horatio\u2019s loyalty helps him face uncertainty, and how Sam\u2019s experiences at sea shape his view of friendship.)",
+      16
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (on the way to Clear and tidy the counter)",
+      0
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe (conversing about Maria Lopez and Isabella Rodriguez discussing Hamlet\u2019s wit as a way to conceal and reveal his grief while catching up during Isabella\u2019s busy shift and Maria\u2019s physics-study break)",
+      6
+    ],
+    [
+      "Serving customers and helping them feel at home (Greet customers warmly)",
+      40
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Greet customers warmly and invite them in)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Isabella Rodriguez and Klaus Mueller chatting over lunch about Eddy\u2019s music project, their musical tastes, and choosing relaxed music for the caf\u00e9.)",
+      14
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Answer questions about the menu and cafe)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Isabella Rodriguez and Mei Lin discussing how Ophelia\u2019s songs and flowers\u2014especially rue\u2014express her grief, anger, and quiet resistance, how the court and Hamlet interpret or overshadow her suffering, and whether Shakespeare asks the audience to hear her more fully.)",
+      24
+    ],
+    [
+      "Serving customers and helping them feel at home (Take orders and answer questions) (Take customer orders and confirm details)",
+      20
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Offer recommendations and accommodate requests)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Ayesha Khan and Isabella Rodriguez discussing how Ophelia\u2019s rue and \u201cwith a difference\u201d express grief and possible blame, while leaving her intentions and control over how the court interprets her gesture uncertain.)",
+      20
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Check in with customers and help them feel at home)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Eddy Lin and Isabella Rodriguez discussing the ambiguity of Ophelia\u2019s rue and songs, her grief, and how audiences can listen attentively without claiming to know her full meaning.)",
+      21
+    ],
+    [
+      "Serving customers and helping them feel at home (Prepare and serve drinks and snacks) (Greet customers and take orders)",
+      15
+    ],
+    [
+      "Serving customers and helping them feel at home (Prepare and serve drinks and snacks) (Prepare drinks and snacks)",
+      30
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Serve orders and check in with guests)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Sam Moore and Isabella Rodriguez discussing Ophelia\u2019s flowers and grief, how the court misreads her signals, and the importance of listening without judgment and offering steady companionship.)",
+      24
+    ],
+    [
+      "Serving customers and helping them feel at home (Prepare and serve drinks and snacks) (Clear the counter and welcome the next customers)",
+      15
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Check in on customers)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Wolfgang Schulz ordering coffee from caf\u00e9 worker Isabella Rodriguez, discussing his buffer chemistry exam preparations, their favorite coffee drinks, and the caf\u00e9\u2019s welcoming atmosphere and exam-time rush)",
+      12
+    ],
+    [
+      "Serving customers and helping them feel at home (Share local recommendations and conversation)",
+      45
+    ],
+    [
+      "Serving customers and helping them feel at home (Clear tables and refresh the cafe)",
+      40
+    ],
+    [
+      "Serving customers and helping them feel at home (on the way to Help customers with special requests)",
+      0
+    ],
+    [
+      "Serving customers and helping them feel at home (conversing about Klaus Mueller asking Isabella Rodriguez for local leads for his paper on neighborhoods around Oak Hill College, including community groups and public sources, while planning to check with his professor about consent before contacting anyone)",
+      7
+    ],
+    [
+      "serving the evening crowd at the cafe (on the way to serving the evening crowd at the caf)",
+      48
+    ],
+    [
+      "serving the evening crowd at the cafe (conversing about Sam Moore and Isabella Rodriguez reflecting on their earlier talk about Ophelia, sharing a kind moment during a busy evening, and Sam asking for coffee while he reads)",
+      3
+    ],
+    [
+      "Serving the evening crowd at the cafe (Greet evening customers and welcome them in)",
+      10
+    ],
+    [
+      "Serving the evening crowd at the cafe (Take drink and food orders at the counter)",
+      15
+    ],
+    [
+      "Serving the evening crowd at the cafe (Prepare and serve orders)",
+      20
+    ],
+    [
+      "Serving the evening crowd at the cafe (Check on customers and clear used dishes)",
+      10
+    ],
+    [
+      "Serving the evening crowd at the cafe (Restock the counter and tidy the cafe)",
+      5
+    ],
+    [
+      "Close Hobbs Cafe",
+      60
+    ],
+    [
+      "heading home and unwinding",
+      60
+    ],
+    [
+      "Unwinding at home",
+      60
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      -5
+    ],
+    [
+      "sleeping",
+      -4
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      19
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      38
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      -3
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Having breakfast and preparing for the cafe",
+      60
+    ],
+    [
+      "Opening Hobbs Cafe and welcoming customers",
+      60
+    ],
+    [
+      "Serving customers and welcoming them at Hobbs Cafe",
+      120
+    ],
+    [
+      "serving customers and welcoming them at Hobbs Cafe",
+      60
+    ],
+    [
+      "Serving customers and helping them feel at home",
+      360
+    ],
+    [
+      "serving the evening crowd at the cafe",
+      60
+    ],
+    [
+      "Serving the evening crowd at the cafe",
+      60
+    ],
+    [
+      "Close Hobbs Cafe",
+      60
+    ],
+    [
+      "heading home and unwinding",
+      60
+    ],
+    [
+      "Unwinding at home",
+      60
+    ],
+    [
+      "Getting ready for bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+  "act_start_time": "February 13, 2023, 17:35:00",
+  "act_duration": 48,
+  "act_description": "serving the evening crowd at the cafe (on the way to serving the evening crowd at the caf)",
+  "act_pronunciatio": "\ud83e\uddd1\u200d\ud83c\udf73",
+  "act_event": [
+    "Isabella Rodriguez",
+    "Isabella Rodriguez",
+    "is"
+  ],
+  "act_obj_description": "occupied",
+  "act_obj_pronunciatio": "\ud83d\udeab",
+  "act_obj_event": [
+    "behind the cafe counter",
+    "behind the cafe counter",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Tom Moreno": -1979,
+    "Ayesha Khan": -719,
+    "Eddy Lin": -587,
+    "Sam Moore": 650,
+    "Maria Lopez": -1385,
+    "Klaus Mueller": 386,
+    "Mei Lin": -971,
+    "Wolfgang Schulz": 19
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

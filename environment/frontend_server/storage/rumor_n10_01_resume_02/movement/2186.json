@@ -1,0 +1,317 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        72,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac\ud83c\udfb6",
+      "description": "Serving customers and making them feel welcome at the counter (conversing about Maria Lopez and Isabella Rodriguez discussing Maria\u2019s study of momentum in a two-cart collision and Isabella\u2019s thoughts on gathering open-ended listener feedback about Eddy\u2019s musical transitions) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        74,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Maria Lopez discussing Maria\u2019s two-cart momentum study, including external impulse and measurement uncertainty, while Sam mentions plans to walk with Jennifer @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Maria, good to see you! How\u2019s your two-cart momentum study coming along? I hope you\u2019re getting a proper lunch break, too."
+        ],
+        [
+          "Maria Lopez",
+          "Good to see you too! The study\u2019s going well\u2014I\u2019m checking how the system boundary and any external impulse affect the momentum analysis. Lunch is a nice break. How are you and Jennifer doing?"
+        ],
+        [
+          "Sam Moore",
+          "Jennifer and I are doing well, thanks\u2014we were enjoying some time together before I spotted you. You\u2019re right to keep an eye on the system boundary and external impulse; those can change the whole momentum picture. What are you using to measure the impulse?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m checking the net external force over the collision interval and estimating its impulse from the force\u2013time data. If it\u2019s small compared with the carts\u2019 momentum change, I can justify treating the system\u2019s momentum as conserved. Hope I\u2019m not interrupting your time with Jennifer\u2014what have you two been up to?"
+        ],
+        [
+          "Sam Moore",
+          "You\u2019re not interrupting at all, Maria\u2014we were just enjoying some time together. Your force\u2013time approach sounds sensible; comparing the external impulse with the carts\u2019 momentum change is a good check. Have you found the impulse small so far?"
+        ],
+        [
+          "Maria Lopez",
+          "So far, my estimate suggests the external impulse is small compared with the carts\u2019 momentum change, but I\u2019m still checking the force\u2013time data and the uncertainty. I\u2019m treating both carts as the system over the collision interval; if the impulse isn\u2019t negligible at the accuracy I need, I\u2019ll revise the analysis. What have you and Jennifer been up to?"
+        ],
+        [
+          "Sam Moore",
+          "That sounds like a careful way to handle it, Maria\u2014better to let the uncertainty have its say before declaring momentum conserved. Jennifer and I were just enjoying each other\u2019s company; we may take a walk later. How are you estimating the uncertainty in that force\u2013time data?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m accounting for the force sensor\u2019s calibration and noise, the sampling and integration uncertainty, and how precisely I can identify the collision interval. Then I\u2019ll propagate those uncertainties through the force\u2013time integral and compare the impulse estimate with the momentum change, rather than relying only on the central values. Are you and Jennifer still thinking of taking that walk?"
+        ],
+        [
+          "Sam Moore",
+          "Yes, Jennifer and I are still thinking of taking that walk later. Your uncertainty checks sound thorough\u2014accounting for the sensor, integration, and collision timing should make the comparison much more convincing. I\u2019d be interested to hear what you find once you\u2019ve finished checking the data."
+        ],
+        [
+          "Maria Lopez",
+          "Thanks, Sam! I\u2019ll let you know what I find after I finish checking the data. I hope you and Jennifer enjoy your walk\u2014are you two heading out soon?"
+        ],
+        [
+          "Sam Moore",
+          "Not quite\u2014we\u2019ll finish our coffee, then Jennifer and I are planning to take a walk around Johnson Park. Enjoy the rest of your lunch, Maria, and I look forward to hearing what you find!"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        120,
+        46
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Klaus Mueller discussing their theses\u2014Ayesha\u2019s study of audience-dependent wordplay in Hamlet and Romeo and Juliet, and Klaus\u2019s comparison of rent records and residents\u2019 accounts in gentrification research, including privacy, uncertainty, and how to avoid overstating evidence. @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi Klaus! I noticed you\u2019re working on your gentrification paper. How\u2019s it going comparing the rent records with residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "It\u2019s going well, though the records don\u2019t tell the whole story. I\u2019m comparing rent changes and displacement data with residents\u2019 accounts, while being careful to protect their privacy and leave room for different experiences. How\u2019s your thesis coming along?"
+        ],
+        [
+          "Ayesha Khan",
+          "It\u2019s coming along! I\u2019m looking at how audience and context shape the interpretation of wordplay in Hamlet and Romeo and Juliet. Your point about records not telling the whole story resonates with my work too\u2014what\u2019s been the hardest part of balancing residents\u2019 accounts with the data while protecting their privacy?"
+        ],
+        [
+          "Klaus Mueller",
+          "The hardest part is making the two kinds of evidence speak to each other without letting the rent figures flatten people\u2019s different experiences\u2014or treating one person\u2019s account as representative of everyone. I\u2019m anonymizing identifying details and being clear about what the records can and can\u2019t show, while giving residents room to explain what happened in their own words. How do you handle cases where a line of wordplay could be read differently depending on the audience or context?"
+        ],
+        [
+          "Ayesha Khan",
+          "I look at who\u2019s present, what\u2019s happening in the scene, and how the surrounding lines guide the interpretation. In Hamlet, for example, a line can sound playful to one listener but carry resentment or danger for another; I try to support each reading with the text rather than treating one as definitive. That seems similar to how you\u2019re letting residents\u2019 accounts add context to the rent data without making any one account stand for everyone. Have you found a good way to show where the records and accounts agree\u2014or where they don\u2019t?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m organizing the evidence side by side by neighborhood and time period, so I can see where rent increases or displacement patterns line up with residents\u2019 accounts. When they don\u2019t, I\u2019m treating that as something to investigate rather than a contradiction to smooth over\u2014records may miss informal arrangements or experiences that vary from household to household. I\u2019ll be careful to describe what each source can and can\u2019t establish. How do you decide when the text supports multiple readings rather than just one?"
+        ],
+        [
+          "Ayesha Khan",
+          "I look for more than one reading that fits the wording and the scene, then check whether the surrounding lines and the listeners\u2019 reactions support each interpretation. If a reading depends on context the play doesn\u2019t provide, I\u2019ll present it as a possibility rather than a conclusion. That way I can acknowledge ambiguity without treating every interpretation as equally well supported. Do you find that some neighborhoods or time periods show especially clear gaps between the records and residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still checking, so I don\u2019t want to call any pattern clear too soon. One gap I\u2019m watching for is when a household\u2019s circumstances\u2014like an informal rental arrangement or a move within the neighborhood\u2014aren\u2019t captured well by the records. I\u2019ll compare those cases with residents\u2019 accounts and describe the uncertainty rather than assume the data and testimony should match perfectly. In your thesis, have you found a way to show that a reading is plausible without making it sound conclusive?"
+        ],
+        [
+          "Ayesha Khan",
+          "I anchor each reading in the exact wording, the scene, and how the listeners respond. Then I explain what those details make plausible while noting what they don\u2019t prove, rather than presenting the interpretation as settled. It sounds like you\u2019re taking a similar approach by showing what each source can establish and where uncertainty remains. Have you started deciding how you\u2019ll present those gaps in the paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m thinking of presenting them side by side by neighborhood and time period, then describing specific gaps without identifying anyone. I\u2019ll explain what the records capture, what residents\u2019 accounts add, and where neither source lets me draw a firm conclusion. If possible, I\u2019ll invite residents to clarify their experiences rather than filling in the gaps myself. How are you planning to organize the different readings in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m planning to organize it around a few close readings, comparing Hamlet\u2019s audience-dependent, often deniable wordplay with Mercutio\u2019s more openly shared pun in Romeo and Juliet. For each, I\u2019ll look at the wording, who is present, and how the scene\u2019s reactions shape what can plausibly be understood or acknowledged\u2014while noting where the evidence leaves room for uncertainty. Your side-by-side structure sounds useful for making those differences visible. Are you planning to include a short explanation of how you anonymized the residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes. I\u2019ll briefly explain that I\u2019m removing names and other identifying details, and that I\u2019ll avoid including combinations of information that could point to a particular person or household. I\u2019ll also make clear that residents\u2019 accounts are presented with care and that I\u2019ll check with them if I need clarification, rather than filling in missing details myself. Your plan to organize the close readings around what the scene makes plausible sounds thoughtful\u2014how will you distinguish the audience\u2019s understanding from what a character can safely acknowledge?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll separate what the audience can infer from what a character explicitly says or can safely admit. The wording and scene may let the audience recognize a double meaning, while a character\u2019s reaction\u2014or lack of one\u2014can show whether acknowledging it would be risky; I\u2019ll treat that as evidence, not proof of what they privately understand. Your approach to distinguishing what the records show from what residents\u2019 accounts add seems similar. Do you think you\u2019ll include an example where the two sources leave an uncertainty you can\u2019t resolve?"
+        ],
+        [
+          "Klaus Mueller",
+          "I might include a carefully anonymized example if I find one in the material\u2014for instance, where the records don\u2019t show a displacement but a resident describes a temporary move or an informal rental arrangement. I\u2019d make clear what I can verify, avoid details that could identify the household, and leave the uncertainty unresolved if the evidence doesn\u2019t settle it. Have you found an example in your plays where the audience can infer something a character doesn\u2019t openly acknowledge?"
+        ],
+        [
+          "Ayesha Khan",
+          "One example is Hamlet\u2019s \u201cI am too much i\u2019 the sun,\u201d said after Claudius calls him \u201cmy son.\u201d The audience can hear \u201csun\u201d and \u201cson\u201d together, making Hamlet\u2019s resentment plausible, while the pun lets him avoid stating it outright. I\u2019d frame that as an inference supported by the exchange, not proof of exactly what every listener understands. It seems a little like an account that adds context the records don\u2019t capture, though the comparison has limits. Have you found a way to show what a source suggests without claiming more than it can establish?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll describe each source\u2019s contribution carefully: the records may show a rent increase or a recorded move, while a resident\u2019s account may suggest pressures or temporary changes the records miss. I\u2019ll distinguish what\u2019s documented from what\u2019s reported, note where the evidence is incomplete, and avoid treating a plausible explanation as proven. If something remains unclear, I can invite residents to explain their experience rather than filling in the gap myself. Your Hamlet example makes that distinction clear\u2014what other scene are you considering for a contrast?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        83,
+        42
+      ],
+      "pronunciatio": "\ud83c\udf73\ud83c\udf7d\ufe0f",
+      "description": "Eating dinner (Prepare dinner) @ the Ville:Lin family's house:kitchen:cooking area",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        120,
+        46
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and Klaus Mueller discussing their theses\u2014Ayesha\u2019s study of audience-dependent wordplay in Hamlet and Romeo and Juliet, and Klaus\u2019s comparison of rent records and residents\u2019 accounts in gentrification research, including privacy, uncertainty, and how to avoid overstating evidence. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi Klaus! I noticed you\u2019re working on your gentrification paper. How\u2019s it going comparing the rent records with residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "It\u2019s going well, though the records don\u2019t tell the whole story. I\u2019m comparing rent changes and displacement data with residents\u2019 accounts, while being careful to protect their privacy and leave room for different experiences. How\u2019s your thesis coming along?"
+        ],
+        [
+          "Ayesha Khan",
+          "It\u2019s coming along! I\u2019m looking at how audience and context shape the interpretation of wordplay in Hamlet and Romeo and Juliet. Your point about records not telling the whole story resonates with my work too\u2014what\u2019s been the hardest part of balancing residents\u2019 accounts with the data while protecting their privacy?"
+        ],
+        [
+          "Klaus Mueller",
+          "The hardest part is making the two kinds of evidence speak to each other without letting the rent figures flatten people\u2019s different experiences\u2014or treating one person\u2019s account as representative of everyone. I\u2019m anonymizing identifying details and being clear about what the records can and can\u2019t show, while giving residents room to explain what happened in their own words. How do you handle cases where a line of wordplay could be read differently depending on the audience or context?"
+        ],
+        [
+          "Ayesha Khan",
+          "I look at who\u2019s present, what\u2019s happening in the scene, and how the surrounding lines guide the interpretation. In Hamlet, for example, a line can sound playful to one listener but carry resentment or danger for another; I try to support each reading with the text rather than treating one as definitive. That seems similar to how you\u2019re letting residents\u2019 accounts add context to the rent data without making any one account stand for everyone. Have you found a good way to show where the records and accounts agree\u2014or where they don\u2019t?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m organizing the evidence side by side by neighborhood and time period, so I can see where rent increases or displacement patterns line up with residents\u2019 accounts. When they don\u2019t, I\u2019m treating that as something to investigate rather than a contradiction to smooth over\u2014records may miss informal arrangements or experiences that vary from household to household. I\u2019ll be careful to describe what each source can and can\u2019t establish. How do you decide when the text supports multiple readings rather than just one?"
+        ],
+        [
+          "Ayesha Khan",
+          "I look for more than one reading that fits the wording and the scene, then check whether the surrounding lines and the listeners\u2019 reactions support each interpretation. If a reading depends on context the play doesn\u2019t provide, I\u2019ll present it as a possibility rather than a conclusion. That way I can acknowledge ambiguity without treating every interpretation as equally well supported. Do you find that some neighborhoods or time periods show especially clear gaps between the records and residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still checking, so I don\u2019t want to call any pattern clear too soon. One gap I\u2019m watching for is when a household\u2019s circumstances\u2014like an informal rental arrangement or a move within the neighborhood\u2014aren\u2019t captured well by the records. I\u2019ll compare those cases with residents\u2019 accounts and describe the uncertainty rather than assume the data and testimony should match perfectly. In your thesis, have you found a way to show that a reading is plausible without making it sound conclusive?"
+        ],
+        [
+          "Ayesha Khan",
+          "I anchor each reading in the exact wording, the scene, and how the listeners respond. Then I explain what those details make plausible while noting what they don\u2019t prove, rather than presenting the interpretation as settled. It sounds like you\u2019re taking a similar approach by showing what each source can establish and where uncertainty remains. Have you started deciding how you\u2019ll present those gaps in the paper?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m thinking of presenting them side by side by neighborhood and time period, then describing specific gaps without identifying anyone. I\u2019ll explain what the records capture, what residents\u2019 accounts add, and where neither source lets me draw a firm conclusion. If possible, I\u2019ll invite residents to clarify their experiences rather than filling in the gaps myself. How are you planning to organize the different readings in your thesis?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m planning to organize it around a few close readings, comparing Hamlet\u2019s audience-dependent, often deniable wordplay with Mercutio\u2019s more openly shared pun in Romeo and Juliet. For each, I\u2019ll look at the wording, who is present, and how the scene\u2019s reactions shape what can plausibly be understood or acknowledged\u2014while noting where the evidence leaves room for uncertainty. Your side-by-side structure sounds useful for making those differences visible. Are you planning to include a short explanation of how you anonymized the residents\u2019 accounts?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes. I\u2019ll briefly explain that I\u2019m removing names and other identifying details, and that I\u2019ll avoid including combinations of information that could point to a particular person or household. I\u2019ll also make clear that residents\u2019 accounts are presented with care and that I\u2019ll check with them if I need clarification, rather than filling in missing details myself. Your plan to organize the close readings around what the scene makes plausible sounds thoughtful\u2014how will you distinguish the audience\u2019s understanding from what a character can safely acknowledge?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019ll separate what the audience can infer from what a character explicitly says or can safely admit. The wording and scene may let the audience recognize a double meaning, while a character\u2019s reaction\u2014or lack of one\u2014can show whether acknowledging it would be risky; I\u2019ll treat that as evidence, not proof of what they privately understand. Your approach to distinguishing what the records show from what residents\u2019 accounts add seems similar. Do you think you\u2019ll include an example where the two sources leave an uncertainty you can\u2019t resolve?"
+        ],
+        [
+          "Klaus Mueller",
+          "I might include a carefully anonymized example if I find one in the material\u2014for instance, where the records don\u2019t show a displacement but a resident describes a temporary move or an informal rental arrangement. I\u2019d make clear what I can verify, avoid details that could identify the household, and leave the uncertainty unresolved if the evidence doesn\u2019t settle it. Have you found an example in your plays where the audience can infer something a character doesn\u2019t openly acknowledge?"
+        ],
+        [
+          "Ayesha Khan",
+          "One example is Hamlet\u2019s \u201cI am too much i\u2019 the sun,\u201d said after Claudius calls him \u201cmy son.\u201d The audience can hear \u201csun\u201d and \u201cson\u201d together, making Hamlet\u2019s resentment plausible, while the pun lets him avoid stating it outright. I\u2019d frame that as an inference supported by the exchange, not proof of exactly what every listener understands. It seems a little like an account that adds context the records don\u2019t capture, though the comparison has limits. Have you found a way to show what a source suggests without claiming more than it can establish?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll describe each source\u2019s contribution carefully: the records may show a rent increase or a recorded move, while a resident\u2019s account may suggest pressures or temporary changes the records miss. I\u2019ll distinguish what\u2019s documented from what\u2019s reported, note where the evidence is incomplete, and avoid treating a plausible explanation as proven. If something remains unclear, I can invite residents to explain their experience rather than filling in the gap myself. Your Hamlet example makes that distinction clear\u2014what other scene are you considering for a contrast?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        90,
+        69
+      ],
+      "pronunciatio": "\u270d\ufe0f\ud83d\udcc4",
+      "description": "Working on her research paper (Draft a section of the paper) @ the Ville:Lin family's house:Mei and John Lin's bedroom:desk",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        74,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and Maria Lopez discussing Maria\u2019s two-cart momentum study, including external impulse and measurement uncertainty, while Sam mentions plans to walk with Jennifer @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Sam Moore",
+          "Maria, good to see you! How\u2019s your two-cart momentum study coming along? I hope you\u2019re getting a proper lunch break, too."
+        ],
+        [
+          "Maria Lopez",
+          "Good to see you too! The study\u2019s going well\u2014I\u2019m checking how the system boundary and any external impulse affect the momentum analysis. Lunch is a nice break. How are you and Jennifer doing?"
+        ],
+        [
+          "Sam Moore",
+          "Jennifer and I are doing well, thanks\u2014we were enjoying some time together before I spotted you. You\u2019re right to keep an eye on the system boundary and external impulse; those can change the whole momentum picture. What are you using to measure the impulse?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m checking the net external force over the collision interval and estimating its impulse from the force\u2013time data. If it\u2019s small compared with the carts\u2019 momentum change, I can justify treating the system\u2019s momentum as conserved. Hope I\u2019m not interrupting your time with Jennifer\u2014what have you two been up to?"
+        ],
+        [
+          "Sam Moore",
+          "You\u2019re not interrupting at all, Maria\u2014we were just enjoying some time together. Your force\u2013time approach sounds sensible; comparing the external impulse with the carts\u2019 momentum change is a good check. Have you found the impulse small so far?"
+        ],
+        [
+          "Maria Lopez",
+          "So far, my estimate suggests the external impulse is small compared with the carts\u2019 momentum change, but I\u2019m still checking the force\u2013time data and the uncertainty. I\u2019m treating both carts as the system over the collision interval; if the impulse isn\u2019t negligible at the accuracy I need, I\u2019ll revise the analysis. What have you and Jennifer been up to?"
+        ],
+        [
+          "Sam Moore",
+          "That sounds like a careful way to handle it, Maria\u2014better to let the uncertainty have its say before declaring momentum conserved. Jennifer and I were just enjoying each other\u2019s company; we may take a walk later. How are you estimating the uncertainty in that force\u2013time data?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m accounting for the force sensor\u2019s calibration and noise, the sampling and integration uncertainty, and how precisely I can identify the collision interval. Then I\u2019ll propagate those uncertainties through the force\u2013time integral and compare the impulse estimate with the momentum change, rather than relying only on the central values. Are you and Jennifer still thinking of taking that walk?"
+        ],
+        [
+          "Sam Moore",
+          "Yes, Jennifer and I are still thinking of taking that walk later. Your uncertainty checks sound thorough\u2014accounting for the sensor, integration, and collision timing should make the comparison much more convincing. I\u2019d be interested to hear what you find once you\u2019ve finished checking the data."
+        ],
+        [
+          "Maria Lopez",
+          "Thanks, Sam! I\u2019ll let you know what I find after I finish checking the data. I hope you and Jennifer enjoy your walk\u2014are you two heading out soon?"
+        ],
+        [
+          "Sam Moore",
+          "Not quite\u2014we\u2019ll finish our coffee, then Jennifer and I are planning to take a walk around Johnson Park. Enjoy the rest of your lunch, Maria, and I look forward to hearing what you find!"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciatio": "\ud83d\udeb6\ud83e\uddd8",
+      "description": "Taking a short break (Take a relaxed walk or sit quietly) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        53
+      ],
+      "pronunciatio": "\ud83d\udc8a\ud83d\udcac",
+      "description": "Helping customers at the pharmacy counter (Explain medication use and answer questions) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+      "description": "Spending the evening at home with Jane and winding down for bed @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:04:20"
+  }
+}

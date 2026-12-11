@@ -1,0 +1,227 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83c\udf79\ud83c\udf6a",
+      "description": "Serving customers and making them feel welcome at the counter (Prepare and serve drinks and snacks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        46
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Ayesha Khan discussing Maria\u2019s momentum study and its measurement uncertainties, Ayesha\u2019s interpretation of Hamlet\u2019s wordplay, their dinners, and Maria\u2019s plans to stream a cooperative or party game @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey, Ayesha! Hope I\u2019m not interrupting dinner. I was thinking about our earlier conversation\u2014defining the system boundary really does change what we count as external, just like the audience\u2019s perspective shifts in Hamlet. How\u2019s your evening going?"
+        ],
+        [
+          "Ayesha Khan",
+          "You\u2019re not interrupting at all\u2014I\u2019m just having dinner. That\u2019s a helpful connection. How are the force-sensor drift and your choice of collision interval affecting your momentum results?"
+        ],
+        [
+          "Maria Lopez",
+          "The baseline drift adds a small systematic offset to the force readings, so I\u2019m checking it against the pre-collision baseline before calculating impulse. Choosing the interval is a balancing act: it needs to include the whole collision, but keeping it tight helps limit the effect of external forces. Once I account for those and the measurement uncertainty, the momentum change looks much more reasonable. How\u2019s dinner?"
+        ],
+        [
+          "Ayesha Khan",
+          "Dinner\u2019s good, thanks! It sounds like checking the baseline and carefully choosing the collision interval helped make your results more reliable. I like how you\u2019re accounting for what the measurements can\u2014and can\u2019t\u2014show. What uncertainty is having the biggest effect on your final estimate?"
+        ],
+        [
+          "Maria Lopez",
+          "I think the collision-interval choice is having the biggest effect so far, since shifting the start or end changes the force area I use for the impulse. Baseline drift matters too, especially over a longer interval, so I\u2019m comparing a few reasonable windows and checking them against the video and sensor trace. How\u2019s your dinner going?"
+        ],
+        [
+          "Ayesha Khan",
+          "Dinner\u2019s going well, thanks! Comparing the plausible time windows with the video and sensor trace sounds like a careful way to test how sensitive the impulse estimate is. Are you planning to report the spread across those windows as part of your uncertainty?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, I\u2019m planning to report how much the impulse estimate changes across those reasonable windows as a sensitivity range, alongside the force and timing uncertainties. That should make the interval choice\u2019s effect clear without overstating precision. Glad your dinner\u2019s going well\u2014what are you having?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m having a simple dinner, and it\u2019s hitting the spot. Reporting the sensitivity range alongside the other uncertainties sounds clear and appropriately cautious. Do the video and sensor trace point to roughly the same collision interval?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, they point to roughly the same interval: the video shows the carts making contact around the force trace\u2019s main pulse. The exact start and end are a little ambiguous, though, so I\u2019m keeping a few reasonable windows in my comparison. What are you reading for class tonight?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m planning to reread a few passages from Hamlet for my thesis, especially the wordplay and how its meaning shifts with the audience and setting. What are you working on after the momentum study?"
+        ],
+        [
+          "Maria Lopez",
+          "After I finish comparing the external impulse with the carts\u2019 momentum change and uncertainties, I\u2019ll send Sam a quick update. Then I\u2019m planning to stream games for the rest of the evening. Your Hamlet rereading sounds interesting\u2014what passages are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m focusing on Hamlet\u2019s \u201cA little more than kin, and less than kind\u201d and the \u201csun/son\u201d wordplay. I want to look at how the court audience\u2014and the tense setting of Hamlet\u2019s exchange with Claudius\u2014shape whether the lines land as a joke, a challenge, or both. Your careful approach to showing uncertainty is making me think about how to qualify my interpretations too. What games are you planning to stream?"
+        ],
+        [
+          "Maria Lopez",
+          "I haven\u2019t settled on a specific game yet\u2014I\u2019ll probably pick something fun that viewers can join in on. It\u2019s interesting how the audience shapes both a line onstage and the feel of a stream. Do you think Hamlet means the \u201csun/son\u201d wordplay as both a joke and a challenge?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it can work as both: the \u201cson\u201d pun answers Claudius\u2019s claim of kinship, while \u201csun\u201d hints at Hamlet\u2019s discomfort under the court\u2019s attention. The court setting lets him voice resentment under cover of wit, though I\u2019d be cautious about claiming exactly how every listener understood it. What kind of game do you think you\u2019ll stream?"
+        ],
+        [
+          "Maria Lopez",
+          "That makes sense\u2014the pun lets Hamlet challenge Claudius while keeping some cover in the court\u2019s presence. I\u2019ll probably stream a cooperative or party game viewers can join, but I haven\u2019t picked one yet. Do you have a favorite game to watch or play?"
+        ],
+        [
+          "Ayesha Khan",
+          "I like watching cooperative games where the players have to communicate and adapt\u2014it\u2019s fun seeing how the group\u2019s dynamic changes the experience. Maybe your viewers could help you choose one. Do you have a couple of games in mind?"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        108,
+        38
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcc4",
+      "description": "Writing and researching his gentrification paper at the library (Draft paper sections) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        93,
+        66
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f",
+      "description": "Eating dinner (Eat dinner) @ the Ville:Lin family's house:kitchen:cooking area",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        47
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Ayesha Khan discussing Maria\u2019s momentum study and its measurement uncertainties, Ayesha\u2019s interpretation of Hamlet\u2019s wordplay, their dinners, and Maria\u2019s plans to stream a cooperative or party game @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey, Ayesha! Hope I\u2019m not interrupting dinner. I was thinking about our earlier conversation\u2014defining the system boundary really does change what we count as external, just like the audience\u2019s perspective shifts in Hamlet. How\u2019s your evening going?"
+        ],
+        [
+          "Ayesha Khan",
+          "You\u2019re not interrupting at all\u2014I\u2019m just having dinner. That\u2019s a helpful connection. How are the force-sensor drift and your choice of collision interval affecting your momentum results?"
+        ],
+        [
+          "Maria Lopez",
+          "The baseline drift adds a small systematic offset to the force readings, so I\u2019m checking it against the pre-collision baseline before calculating impulse. Choosing the interval is a balancing act: it needs to include the whole collision, but keeping it tight helps limit the effect of external forces. Once I account for those and the measurement uncertainty, the momentum change looks much more reasonable. How\u2019s dinner?"
+        ],
+        [
+          "Ayesha Khan",
+          "Dinner\u2019s good, thanks! It sounds like checking the baseline and carefully choosing the collision interval helped make your results more reliable. I like how you\u2019re accounting for what the measurements can\u2014and can\u2019t\u2014show. What uncertainty is having the biggest effect on your final estimate?"
+        ],
+        [
+          "Maria Lopez",
+          "I think the collision-interval choice is having the biggest effect so far, since shifting the start or end changes the force area I use for the impulse. Baseline drift matters too, especially over a longer interval, so I\u2019m comparing a few reasonable windows and checking them against the video and sensor trace. How\u2019s your dinner going?"
+        ],
+        [
+          "Ayesha Khan",
+          "Dinner\u2019s going well, thanks! Comparing the plausible time windows with the video and sensor trace sounds like a careful way to test how sensitive the impulse estimate is. Are you planning to report the spread across those windows as part of your uncertainty?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, I\u2019m planning to report how much the impulse estimate changes across those reasonable windows as a sensitivity range, alongside the force and timing uncertainties. That should make the interval choice\u2019s effect clear without overstating precision. Glad your dinner\u2019s going well\u2014what are you having?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m having a simple dinner, and it\u2019s hitting the spot. Reporting the sensitivity range alongside the other uncertainties sounds clear and appropriately cautious. Do the video and sensor trace point to roughly the same collision interval?"
+        ],
+        [
+          "Maria Lopez",
+          "Yes, they point to roughly the same interval: the video shows the carts making contact around the force trace\u2019s main pulse. The exact start and end are a little ambiguous, though, so I\u2019m keeping a few reasonable windows in my comparison. What are you reading for class tonight?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m planning to reread a few passages from Hamlet for my thesis, especially the wordplay and how its meaning shifts with the audience and setting. What are you working on after the momentum study?"
+        ],
+        [
+          "Maria Lopez",
+          "After I finish comparing the external impulse with the carts\u2019 momentum change and uncertainties, I\u2019ll send Sam a quick update. Then I\u2019m planning to stream games for the rest of the evening. Your Hamlet rereading sounds interesting\u2014what passages are you focusing on?"
+        ],
+        [
+          "Ayesha Khan",
+          "I\u2019m focusing on Hamlet\u2019s \u201cA little more than kin, and less than kind\u201d and the \u201csun/son\u201d wordplay. I want to look at how the court audience\u2014and the tense setting of Hamlet\u2019s exchange with Claudius\u2014shape whether the lines land as a joke, a challenge, or both. Your careful approach to showing uncertainty is making me think about how to qualify my interpretations too. What games are you planning to stream?"
+        ],
+        [
+          "Maria Lopez",
+          "I haven\u2019t settled on a specific game yet\u2014I\u2019ll probably pick something fun that viewers can join in on. It\u2019s interesting how the audience shapes both a line onstage and the feel of a stream. Do you think Hamlet means the \u201csun/son\u201d wordplay as both a joke and a challenge?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it can work as both: the \u201cson\u201d pun answers Claudius\u2019s claim of kinship, while \u201csun\u201d hints at Hamlet\u2019s discomfort under the court\u2019s attention. The court setting lets him voice resentment under cover of wit, though I\u2019d be cautious about claiming exactly how every listener understood it. What kind of game do you think you\u2019ll stream?"
+        ],
+        [
+          "Maria Lopez",
+          "That makes sense\u2014the pun lets Hamlet challenge Claudius while keeping some cover in the court\u2019s presence. I\u2019ll probably stream a cooperative or party game viewers can join, but I haven\u2019t picked one yet. Do you have a favorite game to watch or play?"
+        ],
+        [
+          "Ayesha Khan",
+          "I like watching cooperative games where the players have to communicate and adapt\u2014it\u2019s fun seeing how the group\u2019s dynamic changes the experience. Maybe your viewers could help you choose one. Do you have a couple of games in mind?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        89,
+        74
+      ],
+      "pronunciatio": "\u270d\ufe0f\ud83d\udcc4",
+      "description": "Working on her research paper (Draft a section of the paper) @ the Ville:Lin family's house:Mei and John Lin's bedroom:desk",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        41,
+        32
+      ],
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83d\udc69",
+      "description": "Having dinner with Jennifer (Have dinner with Jennifer) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udca1",
+      "description": "Studying and reviewing exam material (Review incorrect answers and clarify concepts) @ the Ville:Dorm for Oak Hill College:Wolfgang Schulz's room:desk",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udcb3\ud83d\udee1\ufe0f",
+      "description": "Helping customers at the pharmacy counter (Process purchases and insurance details) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+      "description": "Spending the evening at home with Jane and winding down for bed @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 16:35:10"
+  }
+}

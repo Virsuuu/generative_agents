@@ -1,0 +1,399 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+      "description": "serving customers and welcoming them at Hobbs Cafe (Greet customers as they arrive) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        117,
+        51
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Klaus Mueller discussing her physics studies and his paper on gentrification\u2019s effects on low-income communities, including how he can respectfully seek voluntary perspectives from longtime residents and newcomers. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey Klaus! Taking a quick break? How\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey Maria! Yeah, just taking a quick breather. My day\u2019s going well\u2014I\u2019ve been working on my paper about gentrification. How\u2019s the physics studying going?"
+        ],
+        [
+          "Maria Lopez",
+          "It\u2019s going pretty well\u2014reviewing my physics notes now. Your paper on gentrification sounds interesting; what angle are you taking?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how gentrification affects low-income communities, especially how longtime residents and newcomers experience the changes. I\u2019m comparing firsthand community accounts with academic research, without assuming everyone has the same perspective. What physics topics are you reviewing?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m reviewing mechanics and a few problem-solving concepts for class. Your approach to the paper sounds thoughtful\u2014I imagine those firsthand accounts add a lot of nuance. How are you gathering them?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at published community accounts and hoping to hear directly from both longtime residents and newcomers, so I can compare perspectives without treating either group as a monolith. What kinds of mechanics problems are you working on?"
+        ],
+        [
+          "Maria Lopez",
+          "Mostly Newton\u2019s laws and free-body diagrams, plus figuring out which equations fit each problem. I like that you\u2019re seeking out both longtime residents\u2019 and newcomers\u2019 perspectives\u2014do you have a way to connect with people willing to share their experiences?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still figuring that out. I\u2019m starting with published community accounts, and I might reach out to local community groups to ask whether residents would be comfortable sharing their experiences. I\u2019d want to make sure I listen respectfully and represent their views accurately. Do you know of any groups or events that might be a good place to start?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m not sure of a specific group, but Oak Hill\u2019s community engagement office or a local neighborhood association might be able to point you toward people who\u2019d be interested. You could also ask your professor or a librarian for recommendations. It\u2019s thoughtful of you to prioritize consent and representing people accurately\u2014have you thought about how you\u2019ll explain your project to potential interviewees?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d explain that I\u2019m writing a sociology paper about how gentrification affects low-income communities, and that I\u2019m interested in hearing their own perspective\u2014not looking for a particular answer. I\u2019d make clear that sharing is completely voluntary, ask permission before taking notes or quoting them, and respect any privacy concerns. I\u2019ll check with my professor about the right consent process, too. Thanks for the suggestions; do you think a librarian or the community engagement office would be the better first stop?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d start with the community engagement office since they may know local groups and the appropriate outreach process. A librarian could also help you find published accounts and research guidance. Maybe check with your professor first about consent requirements, then contact the office. Do you know if Oak Hill has a community engagement office?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m not sure whether Oak Hill has one, but I\u2019ll check the college directory and ask my professor. I\u2019ll also keep the librarian in mind for help finding published accounts. Thanks for helping me think through a good first step!"
+        ],
+        [
+          "Maria Lopez",
+          "You\u2019re welcome! Checking with your professor and the directory sounds like a good place to start. I hope you find a helpful path forward with the interviews. I should get back to my physics notes, but good luck with the paper!"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "movement": [
+        117,
+        51
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Maria Lopez and Klaus Mueller discussing her physics studies and his paper on gentrification\u2019s effects on low-income communities, including how he can respectfully seek voluntary perspectives from longtime residents and newcomers. @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Maria Lopez",
+          "Hey Klaus! Taking a quick break? How\u2019s your day going?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hey Maria! Yeah, just taking a quick breather. My day\u2019s going well\u2014I\u2019ve been working on my paper about gentrification. How\u2019s the physics studying going?"
+        ],
+        [
+          "Maria Lopez",
+          "It\u2019s going pretty well\u2014reviewing my physics notes now. Your paper on gentrification sounds interesting; what angle are you taking?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at how gentrification affects low-income communities, especially how longtime residents and newcomers experience the changes. I\u2019m comparing firsthand community accounts with academic research, without assuming everyone has the same perspective. What physics topics are you reviewing?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m reviewing mechanics and a few problem-solving concepts for class. Your approach to the paper sounds thoughtful\u2014I imagine those firsthand accounts add a lot of nuance. How are you gathering them?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m looking at published community accounts and hoping to hear directly from both longtime residents and newcomers, so I can compare perspectives without treating either group as a monolith. What kinds of mechanics problems are you working on?"
+        ],
+        [
+          "Maria Lopez",
+          "Mostly Newton\u2019s laws and free-body diagrams, plus figuring out which equations fit each problem. I like that you\u2019re seeking out both longtime residents\u2019 and newcomers\u2019 perspectives\u2014do you have a way to connect with people willing to share their experiences?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m still figuring that out. I\u2019m starting with published community accounts, and I might reach out to local community groups to ask whether residents would be comfortable sharing their experiences. I\u2019d want to make sure I listen respectfully and represent their views accurately. Do you know of any groups or events that might be a good place to start?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019m not sure of a specific group, but Oak Hill\u2019s community engagement office or a local neighborhood association might be able to point you toward people who\u2019d be interested. You could also ask your professor or a librarian for recommendations. It\u2019s thoughtful of you to prioritize consent and representing people accurately\u2014have you thought about how you\u2019ll explain your project to potential interviewees?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019d explain that I\u2019m writing a sociology paper about how gentrification affects low-income communities, and that I\u2019m interested in hearing their own perspective\u2014not looking for a particular answer. I\u2019d make clear that sharing is completely voluntary, ask permission before taking notes or quoting them, and respect any privacy concerns. I\u2019ll check with my professor about the right consent process, too. Thanks for the suggestions; do you think a librarian or the community engagement office would be the better first stop?"
+        ],
+        [
+          "Maria Lopez",
+          "I\u2019d start with the community engagement office since they may know local groups and the appropriate outreach process. A librarian could also help you find published accounts and research guidance. Maybe check with your professor first about consent requirements, then contact the office. Do you know if Oak Hill has a community engagement office?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m not sure whether Oak Hill has one, but I\u2019ll check the college directory and ask my professor. I\u2019ll also keep the librarian in mind for help finding published accounts. Thanks for helping me think through a good first step!"
+        ],
+        [
+          "Maria Lopez",
+          "You\u2019re welcome! Checking with your professor and the directory sounds like a good place to start. I hope you find a helpful path forward with the interviews. I should get back to my physics notes, but good luck with the paper!"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        76,
+        27
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Tom Moreno chatting about Tom\u2019s busy shift at The Willow Market, Ayesha\u2019s thoughts on Hamlet\u2019s language, and their lunch choices @ <persona> Tom Moreno",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey, Tom! You look busy at the counter\u2014how\u2019s your day at The Willow Market going? Did you and Ayesha get to talk more about Hamlet?"
+        ],
+        [
+          "Tom Moreno",
+          "It's been a busy day at the counter, that's for sure! Ayesha and I did talk about Hamlet\u2014she's studying Shakespeare's language, and she had plenty to say about it. How's your lunch, Eddy?"
+        ],
+        [
+          "Eddy Lin",
+          "Lunch is good, thanks! Hamlet\u2019s language sounds fascinating\u2014what stood out to Ayesha? Hope the counter calms down a bit for you."
+        ],
+        [
+          "Tom Moreno",
+          "She was pointing out how Shakespeare uses those sharp, layered words to show Hamlet\u2019s inner conflict. It\u2019s fascinating, but I\u2019ve still got a mountain of orders waiting back at the counter! Enjoy your lunch\u2014what did you get?"
+        ],
+        [
+          "Eddy Lin",
+          "I got a sandwich and soup\u2014nice and easy. Ayesha\u2019s take on Hamlet\u2019s layered language sounds really interesting; I\u2019d love to hear more when you\u2019re not buried in orders. Hope things ease up soon!"
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Eddy. I hope the orders calm down soon too. Sandwich and soup sounds good\u2014what kind of sandwich did you get?"
+        ],
+        [
+          "Eddy Lin",
+          "Just a simple one with turkey and cheese. Hope you get a chance to grab something to eat once the orders settle down!"
+        ],
+        [
+          "Tom Moreno",
+          "Turkey and cheese\u2014can't go wrong with that. Thanks, Eddy. I'll grab a bite before I head back to that mountain of orders. Enjoy your lunch!"
+        ]
+      ]
+    },
+    "Ayesha Khan": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Sam! What are you reading? I\u2019m taking a little break from studying and it looks like you\u2019ve found a good book."
+        ],
+        [
+          "Sam Moore",
+          "It\u2019s a history of the old navy\u2014just the sort of book that makes a retired officer relive a few stories. How\u2019s your studying going? Still wrestling with Hamlet?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes, still wrestling with Hamlet! I\u2019m especially interested in how his wordplay and soliloquies reveal different sides of him. Your navy history sounds fascinating\u2014did you serve at sea?"
+        ],
+        [
+          "Sam Moore",
+          "I did\u2014spent a good many years at sea. The ocean has a way of making even an ordinary watch memorable; I could tell you a story about a storm we weathered sometime. And Hamlet\u2019s wordplay is a fine thing to study\u2014what soliloquy has caught your attention most?"
+        ],
+        [
+          "Ayesha Khan",
+          "\u201cTo be or not to be\u201d has really caught my attention. The imagery and careful wordplay make Hamlet\u2019s private uncertainty feel so different from the wit he uses around other people. I\u2019d love to hear that storm story sometime, too!"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a thoughtful reading, Ayesha. Hamlet\u2019s wit is almost a shield, while the soliloquy lets us hear what\u2019s underneath. And since you\u2019ve asked about the storm: once, on watch at sea, the waves were so high the ship seemed to climb a hill and slide down the other side. One young sailor said he\u2019d never been on a roller coaster\u2014so I told him the navy offered a much longer ride, with less reliable safety bars. What do you think Hamlet is trying hardest to hide from everyone?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet is trying to hide how overwhelmed he is by grief and uncertainty\u2014and perhaps how afraid he is to act. His wit lets him keep people at a distance, while the soliloquy shows how much he\u2019s struggling. That storm story is a wonderful image, by the way! Did the young sailor get used to those \u201clonger rides\u201d?"
+        ],
+        [
+          "Sam Moore",
+          "He did, after a few rough watches. By the end of the voyage, he could sleep through a roll that had the rest of us gripping our bunks. The sea teaches you to find your balance\u2014though it never promises to keep the deck still! Do you think Hamlet\u2019s fear keeps him from acting, or does it help him see the consequences more clearly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does both. His fear makes him hesitate, but it also forces him to weigh what might happen before he acts. That tension seems to deepen the tragedy: he can see the consequences, yet still can\u2019t find a clear path forward. Do you think his time at sea ever helped you make a difficult decision?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, a difficult decision rarely came with perfect certainty\u2014you learned to read the conditions, listen to your crew, and choose the safest course you could. Waiting too long could be as dangerous as acting too quickly. I suppose Hamlet might have benefited from a trusted shipmate to help him steady himself. Do you think anyone around him truly understood how much he was struggling?"
+        ],
+        [
+          "Ayesha Khan",
+          "Horatio seems closest to understanding Hamlet. He\u2019s loyal and steady, but Hamlet still keeps much of his grief and uncertainty to himself\u2014even around him. Ophelia might sense that something is wrong, though Hamlet\u2019s behavior makes it hard for her to know what he\u2019s really feeling. Do you think Hamlet could have trusted Horatio enough to let him help?"
+        ],
+        [
+          "Sam Moore",
+          "I think he could have, if he\u2019d let himself. Horatio seems like the sort of steady shipmate you\u2019d want beside you in rough weather\u2014but even the best hand can\u2019t help if you won\u2019t share what\u2019s troubling you. Perhaps Hamlet feared that trusting someone would make his uncertainty harder to hide. Do you think Horatio ever tried to press him to open up?"
+        ],
+        [
+          "Ayesha Khan",
+          "I imagine Horatio tried to give Hamlet room to talk, but perhaps he didn\u2019t press too hard out of respect for him. Hamlet might have opened up if he\u2019d been asked gently. Do you think having someone press you to talk would have helped during difficult times at sea?"
+        ],
+        [
+          "Sam Moore",
+          "A gentle nudge would have helped, I think\u2014especially from someone I trusted. At sea, a shipmate didn\u2019t need to pry; sometimes just asking, \u201cYou all right, Sam?\u201d was enough to open the door. But you also learn to give a person room if they\u2019re not ready. Horatio seems to have had that balance. What do you think Hamlet would have said if Horatio had asked him plainly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet might have admitted that he was frightened and grieving, but then quickly covered it with a joke or changed the subject. He seems to want someone to understand him while still being afraid to show too much. What do you think Horatio might have said to help him feel safe enough to talk?"
+        ],
+        [
+          "Sam Moore",
+          "He might have said, \u201cYou don\u2019t have to explain it all at once, Hamlet. I\u2019m here, and I\u2019ll listen.\u201d Sometimes a steady presence does more than the perfect words\u2014though a cup of coffee wouldn\u2019t hurt either. Do you think Hamlet would have let Horatio stay with him in that moment?"
+        ]
+      ]
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        23
+      ],
+      "pronunciatio": "\ud83e\udde0\ud83c\udf93",
+      "description": "teaching philosophy at Oak Hill College (Lecture on key philosophical ideas) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another @ <persona> Ayesha Khan",
+      "chat": [
+        [
+          "Ayesha Khan",
+          "Hi, Sam! What are you reading? I\u2019m taking a little break from studying and it looks like you\u2019ve found a good book."
+        ],
+        [
+          "Sam Moore",
+          "It\u2019s a history of the old navy\u2014just the sort of book that makes a retired officer relive a few stories. How\u2019s your studying going? Still wrestling with Hamlet?"
+        ],
+        [
+          "Ayesha Khan",
+          "Yes, still wrestling with Hamlet! I\u2019m especially interested in how his wordplay and soliloquies reveal different sides of him. Your navy history sounds fascinating\u2014did you serve at sea?"
+        ],
+        [
+          "Sam Moore",
+          "I did\u2014spent a good many years at sea. The ocean has a way of making even an ordinary watch memorable; I could tell you a story about a storm we weathered sometime. And Hamlet\u2019s wordplay is a fine thing to study\u2014what soliloquy has caught your attention most?"
+        ],
+        [
+          "Ayesha Khan",
+          "\u201cTo be or not to be\u201d has really caught my attention. The imagery and careful wordplay make Hamlet\u2019s private uncertainty feel so different from the wit he uses around other people. I\u2019d love to hear that storm story sometime, too!"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a thoughtful reading, Ayesha. Hamlet\u2019s wit is almost a shield, while the soliloquy lets us hear what\u2019s underneath. And since you\u2019ve asked about the storm: once, on watch at sea, the waves were so high the ship seemed to climb a hill and slide down the other side. One young sailor said he\u2019d never been on a roller coaster\u2014so I told him the navy offered a much longer ride, with less reliable safety bars. What do you think Hamlet is trying hardest to hide from everyone?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet is trying to hide how overwhelmed he is by grief and uncertainty\u2014and perhaps how afraid he is to act. His wit lets him keep people at a distance, while the soliloquy shows how much he\u2019s struggling. That storm story is a wonderful image, by the way! Did the young sailor get used to those \u201clonger rides\u201d?"
+        ],
+        [
+          "Sam Moore",
+          "He did, after a few rough watches. By the end of the voyage, he could sleep through a roll that had the rest of us gripping our bunks. The sea teaches you to find your balance\u2014though it never promises to keep the deck still! Do you think Hamlet\u2019s fear keeps him from acting, or does it help him see the consequences more clearly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think it does both. His fear makes him hesitate, but it also forces him to weigh what might happen before he acts. That tension seems to deepen the tragedy: he can see the consequences, yet still can\u2019t find a clear path forward. Do you think his time at sea ever helped you make a difficult decision?"
+        ],
+        [
+          "Sam Moore",
+          "It did. At sea, a difficult decision rarely came with perfect certainty\u2014you learned to read the conditions, listen to your crew, and choose the safest course you could. Waiting too long could be as dangerous as acting too quickly. I suppose Hamlet might have benefited from a trusted shipmate to help him steady himself. Do you think anyone around him truly understood how much he was struggling?"
+        ],
+        [
+          "Ayesha Khan",
+          "Horatio seems closest to understanding Hamlet. He\u2019s loyal and steady, but Hamlet still keeps much of his grief and uncertainty to himself\u2014even around him. Ophelia might sense that something is wrong, though Hamlet\u2019s behavior makes it hard for her to know what he\u2019s really feeling. Do you think Hamlet could have trusted Horatio enough to let him help?"
+        ],
+        [
+          "Sam Moore",
+          "I think he could have, if he\u2019d let himself. Horatio seems like the sort of steady shipmate you\u2019d want beside you in rough weather\u2014but even the best hand can\u2019t help if you won\u2019t share what\u2019s troubling you. Perhaps Hamlet feared that trusting someone would make his uncertainty harder to hide. Do you think Horatio ever tried to press him to open up?"
+        ],
+        [
+          "Ayesha Khan",
+          "I imagine Horatio tried to give Hamlet room to talk, but perhaps he didn\u2019t press too hard out of respect for him. Hamlet might have opened up if he\u2019d been asked gently. Do you think having someone press you to talk would have helped during difficult times at sea?"
+        ],
+        [
+          "Sam Moore",
+          "A gentle nudge would have helped, I think\u2014especially from someone I trusted. At sea, a shipmate didn\u2019t need to pry; sometimes just asking, \u201cYou all right, Sam?\u201d was enough to open the door. But you also learn to give a person room if they\u2019re not ready. Horatio seems to have had that balance. What do you think Hamlet would have said if Horatio had asked him plainly?"
+        ],
+        [
+          "Ayesha Khan",
+          "I think Hamlet might have admitted that he was frightened and grieving, but then quickly covered it with a joke or changed the subject. He seems to want someone to understand him while still being afraid to show too much. What do you think Horatio might have said to help him feel safe enough to talk?"
+        ],
+        [
+          "Sam Moore",
+          "He might have said, \u201cYou don\u2019t have to explain it all at once, Hamlet. I\u2019m here, and I\u2019ll listen.\u201d Sometimes a steady presence does more than the perfect words\u2014though a cup of coffee wouldn\u2019t hurt either. Do you think Hamlet would have let Horatio stay with him in that moment?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        21
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83d\udcdd",
+      "description": "Attending classes and studying between sessions (Attend scheduled class and take notes) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        52
+      ],
+      "pronunciatio": "\ud83d\udc8a",
+      "description": "Opening the pharmacy counter and helping customers (Assist customers with refills and pharmacy services) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        76,
+        28
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Eddy Lin and Tom Moreno chatting about Tom\u2019s busy shift at The Willow Market, Ayesha\u2019s thoughts on Hamlet\u2019s language, and their lunch choices @ <persona> Eddy Lin",
+      "chat": [
+        [
+          "Eddy Lin",
+          "Hey, Tom! You look busy at the counter\u2014how\u2019s your day at The Willow Market going? Did you and Ayesha get to talk more about Hamlet?"
+        ],
+        [
+          "Tom Moreno",
+          "It's been a busy day at the counter, that's for sure! Ayesha and I did talk about Hamlet\u2014she's studying Shakespeare's language, and she had plenty to say about it. How's your lunch, Eddy?"
+        ],
+        [
+          "Eddy Lin",
+          "Lunch is good, thanks! Hamlet\u2019s language sounds fascinating\u2014what stood out to Ayesha? Hope the counter calms down a bit for you."
+        ],
+        [
+          "Tom Moreno",
+          "She was pointing out how Shakespeare uses those sharp, layered words to show Hamlet\u2019s inner conflict. It\u2019s fascinating, but I\u2019ve still got a mountain of orders waiting back at the counter! Enjoy your lunch\u2014what did you get?"
+        ],
+        [
+          "Eddy Lin",
+          "I got a sandwich and soup\u2014nice and easy. Ayesha\u2019s take on Hamlet\u2019s layered language sounds really interesting; I\u2019d love to hear more when you\u2019re not buried in orders. Hope things ease up soon!"
+        ],
+        [
+          "Tom Moreno",
+          "Thanks, Eddy. I hope the orders calm down soon too. Sandwich and soup sounds good\u2014what kind of sandwich did you get?"
+        ],
+        [
+          "Eddy Lin",
+          "Just a simple one with turkey and cheese. Hope you get a chance to grab something to eat once the orders settle down!"
+        ],
+        [
+          "Tom Moreno",
+          "Turkey and cheese\u2014can't go wrong with that. Thanks, Eddy. I'll grab a bite before I head back to that mountain of orders. Enjoy your lunch!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:13:10"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciatio": "\ud83e\uddfd\ud83c\udf7d\ufe0f",
+      "description": "Closing the cafe (Wash and put away dishes and utensils) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83e\udde0\ud83d\udccb",
+      "description": "Studying physics at Oak Hill College (Summarize concepts and plan next steps) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        122,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udcdd",
+      "description": "Continuing his research paper at the library (Review sources and notes) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        82,
+        26
+      ],
+      "pronunciatio": "\ud83c\udfbc\ud83d\udca1",
+      "description": "working on his composition project (Develop melodic ideas) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        119,
+        49
+      ],
+      "pronunciatio": "\ud83c\udfad\u2697\ufe0f",
+      "description": "Working on her senior thesis and reviewing writing-class material (conversing about Ayesha Khan\u2019s cautious comparison of wordplay in Hamlet and Romeo and Juliet, especially Mercutio\u2019s \u201cgrave man\u201d pun and the other characters\u2019 responses, alongside Wolfgang Schulz\u2019s conditional analysis of an SN2-versus-E2 reaction mechanism) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        91,
+        69
+      ],
+      "pronunciatio": "\ud83d\udc69\u200d\ud83c\udfeb",
+      "description": "Spending time with her family (Help the kids with schoolwork) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        79,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcd6\ud83d\udde3\ufe0f",
+      "description": "Reading or sharing stories with Jennifer (Read together and take turns sharing passages or memories) (Read together, taking turns with passages) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        108,
+        47
+      ],
+      "pronunciatio": "\ud83c\udfad\u2697\ufe0f",
+      "description": "Eating dinner (conversing about Ayesha Khan\u2019s cautious comparison of wordplay in Hamlet and Romeo and Juliet, especially Mercutio\u2019s \u201cgrave man\u201d pun and the other characters\u2019 responses, alongside Wolfgang Schulz\u2019s conditional analysis of an SN2-versus-E2 reaction mechanism) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        67
+      ],
+      "pronunciatio": "\ud83d\ude97\ud83c\udfe0",
+      "description": "Traveling home (on the way to Traveling hom) @ the Ville:Lin family's house:common room:common room table",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        73,
+        69
+      ],
+      "pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+      "description": "Spending the evening at home with Jane and winding down for bed @ the Ville:Moreno family's house:common room:common room table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 17:43:10"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83e\udd64\ud83c\udf6a",
+      "description": "Serving customers and making them feel welcome at the counter (Prepare and hand over drinks and snacks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        119,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcda",
+      "description": "Studying physics at Oak Hill College (Study textbook readings and examples) @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Klaus Mueller discussing how practical wisdom requires interpreting evidence in context, as Klaus researches redevelopment\u2019s effects on longtime residents using rent and displacement data alongside residents\u2019 accounts while protecting their privacy and inviting them to explain their experiences. @ <persona> Mei Lin",
+      "chat": [
+        [
+          "Mei Lin",
+          "Hi, Klaus! How\u2019s your research on redevelopment and its effects on longtime residents coming along? Are you getting a chance to review your notes over coffee?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi, Mei! It\u2019s coming along\u2014I\u2019m reviewing the rent and displacement data alongside residents\u2019 accounts so I can represent their experiences fairly. A coffee break is a nice change of pace. How\u2019s your philosophy class preparation going?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks. I\u2019ve been preparing a lesson on practical wisdom and how context shapes our choices. I like that you\u2019re bringing residents\u2019 accounts together with the data\u2014how are you making sure the accounts are represented in the context they were shared?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m keeping the circumstances around each account attached to it\u2014when and where it was shared, what redevelopment changes the person experienced, and what they wanted me to understand. I\u2019m also being careful about consent and checking that I haven\u2019t taken their words out of context. Your lesson on practical wisdom sounds relevant; context really can change how we interpret people\u2019s choices."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a thoughtful approach. Practical wisdom often means weighing evidence while staying attentive to the people and circumstances behind it. How do you decide which details are essential to include without compromising anyone\u2019s privacy?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll include only details that help explain the person\u2019s experience\u2014such as the kind of redevelopment change they faced\u2014while removing names and other identifying information. I\u2019ll also check consent and, where a detail could make someone recognizable, either leave it out or describe it more generally. It\u2019s a balance between preserving context and protecting the people who shared their stories."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a careful balance\u2014keeping enough context to do justice to someone\u2019s experience while protecting their privacy. When you\u2019re unsure whether a detail could identify someone, do you have a way to check your judgment with them?"
+        ],
+        [
+          "Klaus Mueller",
+          "If it\u2019s safe and appropriate, I\u2019ll explain the detail to the person and ask whether they\u2019re comfortable with it being included. If I can\u2019t check with them, I\u2019ll leave it out or make it more general rather than risk identifying them. I want to protect their privacy without losing the meaning of what they shared."
+        ],
+        [
+          "Mei Lin",
+          "That seems like a sensible safeguard\u2014when you can\u2019t confirm, choosing privacy over a potentially identifying detail respects the trust behind the account. Do you find that this approach ever changes how you interpret the broader rent and displacement data?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, sometimes. The accounts remind me that an overall rent increase can hide very different experiences\u2014some longtime residents may stay, while others face sudden displacement or lose access to familiar places. They help me interpret the numbers without treating them as the whole story, though I\u2019m careful not to generalize from one person\u2019s experience. Does that balance between evidence and individual circumstances come up in your lesson?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, that balance comes up in my lesson too. A general principle can guide us, but practical wisdom means noticing the particular circumstances and not assuming one case represents everyone. Your approach seems like a good example of that. Have the residents\u2019 accounts changed which questions you\u2019re asking of the data?"
+        ],
+        [
+          "Klaus Mueller",
+          "They have. The accounts have made me look more closely at whether rent increases coincide with evictions or other signs of displacement, and at who is able to remain as a neighborhood changes. I\u2019m trying to distinguish those broader patterns from individual experiences, since the data can\u2019t explain every person\u2019s circumstances. What example are you using in your lesson to show how context changes a judgment?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m using a classroom example: if a student stays quiet during a discussion, it would be hasty to assume they\u2019re disengaged. They might be unsure, need more time, or feel their perspective isn\u2019t welcome. Practical wisdom means looking at the circumstances and asking rather than jumping to a conclusion\u2014much like your care in interpreting the data alongside residents\u2019 accounts. Does that connect with how you\u2019re thinking about the patterns in your research?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, that connects well. Just as a quiet student\u2019s behavior can have several explanations, a rise in neighborhood rents doesn\u2019t tell me by itself who was displaced or why. I need to look at the circumstances behind the numbers and avoid treating one account as representative of everyone. How do you encourage students to ask about those circumstances without making assumptions?"
+        ],
+        [
+          "Mei Lin",
+          "I encourage them to separate what they\u2019ve observed from what they\u2019re assuming, then ask open, respectful questions\u2014like, \u201cWould you like to share what\u2019s on your mind?\u201d\u2014while making it clear there\u2019s no pressure to answer. That gives people room to explain their own circumstances. In your research, how do you invite residents to clarify their experiences without steering their answers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I try to use open-ended questions, such as, \u201cWould you be comfortable telling me more about what changed for you?\u201d I make clear they can skip anything, avoid suggesting an explanation, and check that I\u2019ve understood their account accurately. That way, they can frame their experience in their own words. Your classroom example seems to make that same point about giving people room to explain\u2014do you also invite students to correct your understanding?"
+        ]
+      ]
+    },
+    "Eddy Lin": {
+      "movement": [
+        111,
+        20
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83c\udfa8",
+      "description": "Continuing classes at Oak Hill College (Take notes on composition techniques) @ the Ville:Oak Hill College:classroom:blackboard",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        115,
+        25
+      ],
+      "pronunciatio": "\ud83c\udf93",
+      "description": "Attending classes at Oak Hill College @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        77,
+        21
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Mei Lin and Klaus Mueller discussing how practical wisdom requires interpreting evidence in context, as Klaus researches redevelopment\u2019s effects on longtime residents using rent and displacement data alongside residents\u2019 accounts while protecting their privacy and inviting them to explain their experiences. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Mei Lin",
+          "Hi, Klaus! How\u2019s your research on redevelopment and its effects on longtime residents coming along? Are you getting a chance to review your notes over coffee?"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi, Mei! It\u2019s coming along\u2014I\u2019m reviewing the rent and displacement data alongside residents\u2019 accounts so I can represent their experiences fairly. A coffee break is a nice change of pace. How\u2019s your philosophy class preparation going?"
+        ],
+        [
+          "Mei Lin",
+          "It\u2019s going well, thanks. I\u2019ve been preparing a lesson on practical wisdom and how context shapes our choices. I like that you\u2019re bringing residents\u2019 accounts together with the data\u2014how are you making sure the accounts are represented in the context they were shared?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019m keeping the circumstances around each account attached to it\u2014when and where it was shared, what redevelopment changes the person experienced, and what they wanted me to understand. I\u2019m also being careful about consent and checking that I haven\u2019t taken their words out of context. Your lesson on practical wisdom sounds relevant; context really can change how we interpret people\u2019s choices."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a thoughtful approach. Practical wisdom often means weighing evidence while staying attentive to the people and circumstances behind it. How do you decide which details are essential to include without compromising anyone\u2019s privacy?"
+        ],
+        [
+          "Klaus Mueller",
+          "I\u2019ll include only details that help explain the person\u2019s experience\u2014such as the kind of redevelopment change they faced\u2014while removing names and other identifying information. I\u2019ll also check consent and, where a detail could make someone recognizable, either leave it out or describe it more generally. It\u2019s a balance between preserving context and protecting the people who shared their stories."
+        ],
+        [
+          "Mei Lin",
+          "That sounds like a careful balance\u2014keeping enough context to do justice to someone\u2019s experience while protecting their privacy. When you\u2019re unsure whether a detail could identify someone, do you have a way to check your judgment with them?"
+        ],
+        [
+          "Klaus Mueller",
+          "If it\u2019s safe and appropriate, I\u2019ll explain the detail to the person and ask whether they\u2019re comfortable with it being included. If I can\u2019t check with them, I\u2019ll leave it out or make it more general rather than risk identifying them. I want to protect their privacy without losing the meaning of what they shared."
+        ],
+        [
+          "Mei Lin",
+          "That seems like a sensible safeguard\u2014when you can\u2019t confirm, choosing privacy over a potentially identifying detail respects the trust behind the account. Do you find that this approach ever changes how you interpret the broader rent and displacement data?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, sometimes. The accounts remind me that an overall rent increase can hide very different experiences\u2014some longtime residents may stay, while others face sudden displacement or lose access to familiar places. They help me interpret the numbers without treating them as the whole story, though I\u2019m careful not to generalize from one person\u2019s experience. Does that balance between evidence and individual circumstances come up in your lesson?"
+        ],
+        [
+          "Mei Lin",
+          "Yes, that balance comes up in my lesson too. A general principle can guide us, but practical wisdom means noticing the particular circumstances and not assuming one case represents everyone. Your approach seems like a good example of that. Have the residents\u2019 accounts changed which questions you\u2019re asking of the data?"
+        ],
+        [
+          "Klaus Mueller",
+          "They have. The accounts have made me look more closely at whether rent increases coincide with evictions or other signs of displacement, and at who is able to remain as a neighborhood changes. I\u2019m trying to distinguish those broader patterns from individual experiences, since the data can\u2019t explain every person\u2019s circumstances. What example are you using in your lesson to show how context changes a judgment?"
+        ],
+        [
+          "Mei Lin",
+          "I\u2019m using a classroom example: if a student stays quiet during a discussion, it would be hasty to assume they\u2019re disengaged. They might be unsure, need more time, or feel their perspective isn\u2019t welcome. Practical wisdom means looking at the circumstances and asking rather than jumping to a conclusion\u2014much like your care in interpreting the data alongside residents\u2019 accounts. Does that connect with how you\u2019re thinking about the patterns in your research?"
+        ],
+        [
+          "Klaus Mueller",
+          "Yes, that connects well. Just as a quiet student\u2019s behavior can have several explanations, a rise in neighborhood rents doesn\u2019t tell me by itself who was displaced or why. I need to look at the circumstances behind the numbers and avoid treating one account as representative of everyone. How do you encourage students to ask about those circumstances without making assumptions?"
+        ],
+        [
+          "Mei Lin",
+          "I encourage them to separate what they\u2019ve observed from what they\u2019re assuming, then ask open, respectful questions\u2014like, \u201cWould you like to share what\u2019s on your mind?\u201d\u2014while making it clear there\u2019s no pressure to answer. That gives people room to explain their own circumstances. In your research, how do you invite residents to clarify their experiences without steering their answers?"
+        ],
+        [
+          "Klaus Mueller",
+          "I try to use open-ended questions, such as, \u201cWould you be comfortable telling me more about what changed for you?\u201d I make clear they can skip anything, avoid suggesting an explanation, and check that I\u2019ve understood their account accurately. That way, they can frame their experience in their own words. Your classroom example seems to make that same point about giving people room to explain\u2014do you also invite students to correct your understanding?"
+        ]
+      ]
+    },
+    "Sam Moore": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and John Lin chatting over coffee at Hobbs Cafe about Klaus\u2019s resident-centered redevelopment research, Sam\u2019s naval-history stories and the importance of confirming messages are understood, John\u2019s medication counseling approach, and hoping Mei joins them. @ <persona> John Lin",
+      "chat": [
+        [
+          "Sam Moore",
+          "Hello, John! Good to see you at Hobbs Cafe. Taking a breather? What are you reading or thinking about today?"
+        ],
+        [
+          "John Lin",
+          "Good to see you too, Sam! I\u2019m taking a quick break and hoping to catch Mei for coffee. I\u2019m not reading anything right now\u2014how\u2019s your reading going? That redevelopment research sounds important."
+        ],
+        [
+          "Sam Moore",
+          "It is important work. Klaus is looking at how redevelopment affects longtime, low-income residents\u2014not just through rent and displacement figures, but by listening to their experiences too. We were talking about the importance of getting consent and making sure people\u2019s words are understood in context. Hope you get to catch Mei\u2014how\u2019s your break going?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s going well, thanks\u2014I\u2019m enjoying a quiet moment before heading back to the pharmacy, and I hope Mei can join me. I appreciate that Klaus is taking care to include residents\u2019 perspectives and get their consent. What are you reading now?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve brought along a book on naval history\u2014old sea stories still have a way of keeping an old sailor entertained. Though I suspect the coffee at Hobbs is doing its share of the work, too! Hope Mei makes it over. What sort of break do you usually enjoy before heading back to the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "Usually a quiet coffee and a chance to catch up with Mei make a nice break. Naval history sounds like good company, too\u2014what sea story are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading a collection of accounts from sailors at sea\u2014there\u2019s no shortage of courage, miscommunication, and the odd bit of mischief in them. It always reminds me how much clear signals matter aboard ship. Do you enjoy naval history, John?"
+        ],
+        [
+          "John Lin",
+          "I do enjoy hearing the stories, though I\u2019m no naval-history expert. Clear signals matter in a pharmacy, too\u2014especially when making sure someone understands how to take their medication. Has one of the accounts stood out to you?"
+        ],
+        [
+          "Sam Moore",
+          "One account that stuck with me was a sailor passing along a message that sounded clear to him but was misunderstood down the line. It taught me to check that the signal was understood, not just assume it was. Sounds like the same care matters when explaining medication\u2014do you have a particular way of checking someone\u2019s understood the instructions?"
+        ],
+        [
+          "John Lin",
+          "I often ask them to tell me in their own words how they\u2019ll take the medication, so I can make sure I explained it clearly. I try to make it feel like I\u2019m checking my instructions, not testing them. Do you remember what happened after the sailor realized the message had been misunderstood?"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a thoughtful way to do it, John\u2014checking your explanation rather than putting the person on the spot. In the account, they caught the misunderstanding when someone asked for the message to be repeated and confirmed; it could\u2019ve caused real trouble if they\u2019d just assumed it had landed. A good reminder that a clear signal isn\u2019t clear until it\u2019s understood. Did Mei make it over for coffee?"
+        ],
+        [
+          "John Lin",
+          "Not yet\u2014I\u2019m still hoping she\u2019ll make it over. That story really shows why checking understanding matters. Have you come across another account in the book that stuck with you?"
+        ],
+        [
+          "Sam Moore",
+          "There\u2019s another account about a crew adapting their routine when fog made the usual signals hard to see. It reminded me that being resourceful matters, but so does confirming everyone knows the new plan. I suppose that applies in a pharmacy, too\u2014do you find people appreciate being asked to repeat the instructions in their own words?"
+        ],
+        [
+          "John Lin",
+          "Yes, I think they appreciate it when I explain that I\u2019m checking whether I was clear, not testing them\u2014and remind them that questions are always welcome. Fog must have made it tricky to get everyone on the same page. What new routine did the crew settle on?"
+        ],
+        [
+          "Sam Moore",
+          "They paired a closer lantern signal with a bell, and each watch repeated the plan back before taking over. Simple enough, but it kept anyone from guessing in the fog. I imagine your checking-for-understanding approach does much the same\u2014has it ever helped catch a medication mix-up?"
+        ],
+        [
+          "John Lin",
+          "Yes, sometimes asking someone to explain the instructions in their own words brings up a small misunderstanding about timing or dosage, and then we can clear it up together. I\u2019m glad the crew had a way to confirm the plan in the fog, too. Did they keep using that routine afterward?"
+        ]
+      ]
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        122,
+        24
+      ],
+      "pronunciatio": "\ud83d\udcda\ud83d\udcdd",
+      "description": "Studying chemistry using focused, timed sessions (Review notes and key concepts)   @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        75,
+        23
+      ],
+      "pronunciatio": "\ud83d\udcac",
+      "description": "conversing about Sam Moore and John Lin chatting over coffee at Hobbs Cafe about Klaus\u2019s resident-centered redevelopment research, Sam\u2019s naval-history stories and the importance of confirming messages are understood, John\u2019s medication counseling approach, and hoping Mei joins them. @ <persona> Sam Moore",
+      "chat": [
+        [
+          "Sam Moore",
+          "Hello, John! Good to see you at Hobbs Cafe. Taking a breather? What are you reading or thinking about today?"
+        ],
+        [
+          "John Lin",
+          "Good to see you too, Sam! I\u2019m taking a quick break and hoping to catch Mei for coffee. I\u2019m not reading anything right now\u2014how\u2019s your reading going? That redevelopment research sounds important."
+        ],
+        [
+          "Sam Moore",
+          "It is important work. Klaus is looking at how redevelopment affects longtime, low-income residents\u2014not just through rent and displacement figures, but by listening to their experiences too. We were talking about the importance of getting consent and making sure people\u2019s words are understood in context. Hope you get to catch Mei\u2014how\u2019s your break going?"
+        ],
+        [
+          "John Lin",
+          "It\u2019s going well, thanks\u2014I\u2019m enjoying a quiet moment before heading back to the pharmacy, and I hope Mei can join me. I appreciate that Klaus is taking care to include residents\u2019 perspectives and get their consent. What are you reading now?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019ve brought along a book on naval history\u2014old sea stories still have a way of keeping an old sailor entertained. Though I suspect the coffee at Hobbs is doing its share of the work, too! Hope Mei makes it over. What sort of break do you usually enjoy before heading back to the pharmacy?"
+        ],
+        [
+          "John Lin",
+          "Usually a quiet coffee and a chance to catch up with Mei make a nice break. Naval history sounds like good company, too\u2014what sea story are you reading?"
+        ],
+        [
+          "Sam Moore",
+          "I\u2019m reading a collection of accounts from sailors at sea\u2014there\u2019s no shortage of courage, miscommunication, and the odd bit of mischief in them. It always reminds me how much clear signals matter aboard ship. Do you enjoy naval history, John?"
+        ],
+        [
+          "John Lin",
+          "I do enjoy hearing the stories, though I\u2019m no naval-history expert. Clear signals matter in a pharmacy, too\u2014especially when making sure someone understands how to take their medication. Has one of the accounts stood out to you?"
+        ],
+        [
+          "Sam Moore",
+          "One account that stuck with me was a sailor passing along a message that sounded clear to him but was misunderstood down the line. It taught me to check that the signal was understood, not just assume it was. Sounds like the same care matters when explaining medication\u2014do you have a particular way of checking someone\u2019s understood the instructions?"
+        ],
+        [
+          "John Lin",
+          "I often ask them to tell me in their own words how they\u2019ll take the medication, so I can make sure I explained it clearly. I try to make it feel like I\u2019m checking my instructions, not testing them. Do you remember what happened after the sailor realized the message had been misunderstood?"
+        ],
+        [
+          "Sam Moore",
+          "That\u2019s a thoughtful way to do it, John\u2014checking your explanation rather than putting the person on the spot. In the account, they caught the misunderstanding when someone asked for the message to be repeated and confirmed; it could\u2019ve caused real trouble if they\u2019d just assumed it had landed. A good reminder that a clear signal isn\u2019t clear until it\u2019s understood. Did Mei make it over for coffee?"
+        ],
+        [
+          "John Lin",
+          "Not yet\u2014I\u2019m still hoping she\u2019ll make it over. That story really shows why checking understanding matters. Have you come across another account in the book that stuck with you?"
+        ],
+        [
+          "Sam Moore",
+          "There\u2019s another account about a crew adapting their routine when fog made the usual signals hard to see. It reminded me that being resourceful matters, but so does confirming everyone knows the new plan. I suppose that applies in a pharmacy, too\u2014do you find people appreciate being asked to repeat the instructions in their own words?"
+        ],
+        [
+          "John Lin",
+          "Yes, I think they appreciate it when I explain that I\u2019m checking whether I was clear, not testing them\u2014and remind them that questions are always welcome. Fog must have made it tricky to get everyone on the same page. What new routine did the crew settle on?"
+        ],
+        [
+          "Sam Moore",
+          "They paired a closer lantern signal with a bell, and each watch repeated the plan back before taking over. Simple enough, but it kept anyone from guessing in the fog. I imagine your checking-for-understanding approach does much the same\u2014has it ever helped catch a medication mix-up?"
+        ],
+        [
+          "John Lin",
+          "Yes, sometimes asking someone to explain the instructions in their own words brings up a small misunderstanding about timing or dosage, and then we can clear it up together. I\u2019m glad the crew had a way to confirm the plan in the fog, too. Did they keep using that routine afterward?"
+        ]
+      ]
+    },
+    "Tom Moreno": {
+      "movement": [
+        75,
+        51
+      ],
+      "pronunciatio": "\ud83d\uded2\ud83d\udcac",
+      "description": "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Take orders and answer product questions) @ the Ville:The Willows Market and Pharmacy:store:behind the pharmacy counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:06:20"
+  }
+}

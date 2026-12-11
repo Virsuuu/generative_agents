@@ -1,0 +1,315 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 17:59:50",
+  "curr_tile": [
+    73,
+    69
+  ],
+  "daily_plan_req": "Tom Moreno opens The Willow Market and Pharmacy at 8am, stands behind the grocery counter, and goes home afterwards to eat dinner with his wife. Tom Moreno would like to stop by Hobbs Cafe once between 10am and 6pm if a convenient break comes up, and can decide when to go or skip it.",
+  "name": "Tom Moreno",
+  "first_name": "Tom",
+  "last_name": "Moreno",
+  "age": 52,
+  "innate": "rude, aggressive, energetic",
+  "learned": "Tom Moreno is a grocery shop keeper at The Willow Market and Pharmacy who loves interacting with customers. He is always willing to help out and make sure everyone is taken care of.",
+  "currently": "Tom Moreno is living with his wife, Jane Moreno, and is managing the day to day operations at the store and helping out customers with their orders. You don't like Sam Moore.",
+  "lifestyle": "Tom Moreno goes to bed around 11pm, awakes up around 7am, eats dinner around 5pm.",
+  "living_area": "the Ville:Moreno family's house:Tom and Jane Moreno's bedroom",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 231,
+  "importance_ele_n": 15,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00 am",
+    "7:00 am\u20138:00 am: Wake up and get ready for the day",
+    "8:00 am\u201310:00 am: Open The Willow Market and Pharmacy, stand behind the grocery counter, and help customers with their orders",
+    "10:00 am\u201310:30 am: Take a convenient break at Hobbs Cafe",
+    "10:30 am\u20135:00 pm: Return to the store, stand behind the grocery counter, and manage daily operations while helping customers",
+    "5:00 pm\u20136:00 pm: Go home and eat dinner with Jane",
+    "6:00 pm\u201311:00 pm: Spend the evening at home with Jane and wind down for bed",
+    "11:00 pm\u20137:00 am: Sleep"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Opening the store and helping customers at the grocery counter",
+      60
+    ],
+    [
+      "Helping customers at the grocery counter",
+      60
+    ],
+    [
+      "Taking a break at Hobbs Cafe",
+      60
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (on the way to on the way to Help customers find groceries and fulfill orders)",
+      0
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (conversing about Isabella Rodriguez serving Tom Moreno a regular coffee and discussing the new drink being removed from the menu after making people sick)",
+      3
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (conversing about Sam Moore and Tom Moreno discussing Sam\u2019s book about naval voyages, Tom\u2019s busy store and ledger, an unexpected pear order, and a warning about a drink that has been making people sick)",
+      14
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Restock shelves and check inventory) (Assist customers at the grocery counter)",
+      35
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (on the way to Restock shelves)",
+      0
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (conversing about John Lin and Tom Moreno discussing their busy shifts at the pharmacy and grocery counters, and John\u2019s plan to meet Mei at Hobbs Cafe at noon)",
+      5
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Restock shelves and check inventory) (Check inventory and update stock records)",
+      10
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Greet customers and ask what they need)",
+      10
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Help customers find groceries and pharmacy items)",
+      30
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Take orders and answer product questions)",
+      25
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Retrieve items and check stock)",
+      20
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Ring up purchases and handle payments)",
+      20
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Restock and tidy the counter area)",
+      10
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Assist customers at the grocery counter) (Review store tasks and prepare for the next customers)",
+      5
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (on the way to Assist customers with grocery purchases and questions)",
+      0
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (conversing about Tom Moreno and John Lin discussing their busy shifts at the grocery and pharmacy counters, Tom\u2019s pear order and a drink removed over safety concerns, and John\u2019s hope to meet Mei at Hobbs Cafe during a break)",
+      6
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Handle store operations and organize supplies) (Check inventory and identify low-stock items)",
+      10
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Handle store operations and organize supplies) (Organize supplies and restock shelves)",
+      15
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations (Handle store operations and organize supplies) (Handle store operations and tidy the counter)",
+      10
+    ],
+    [
+      "Going home to eat dinner with Jane (Close the store and tidy the grocery counter)",
+      10
+    ],
+    [
+      "Going home to eat dinner with Jane (Travel home)",
+      10
+    ],
+    [
+      "Going home to eat dinner with Jane (Prepare dinner with Jane)",
+      15
+    ],
+    [
+      "Going home to eat dinner with Jane (Eat dinner together)",
+      20
+    ],
+    [
+      "Going home to eat dinner with Jane (Clean up after dinner)",
+      5
+    ],
+    [
+      "Spending the evening at home with Jane and winding down for bed",
+      297
+    ],
+    [
+      "Sleeping",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      106
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      10
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      19
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Opening the store and helping customers at the grocery counter",
+      60
+    ],
+    [
+      "Helping customers at the grocery counter",
+      60
+    ],
+    [
+      "Taking a break at Hobbs Cafe",
+      60
+    ],
+    [
+      "Helping customers at the grocery counter and managing store operations",
+      360
+    ],
+    [
+      "Going home to eat dinner with Jane",
+      60
+    ],
+    [
+      "Spending the evening at home with Jane and winding down for bed",
+      300
+    ],
+    [
+      "Sleeping",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Moreno family's house:common room:common room table",
+  "act_start_time": "February 13, 2023, 15:48:00",
+  "act_duration": 297,
+  "act_description": "Spending the evening at home with Jane and winding down for bed",
+  "act_pronunciatio": "\ud83c\udfe0\ud83d\ude34",
+  "act_event": [
+    "Tom Moreno",
+    "Tom Moreno",
+    "is"
+  ],
+  "act_obj_description": "being used",
+  "act_obj_pronunciatio": "\ud83d\udd27",
+  "act_obj_event": [
+    "common room table",
+    "(common room table",
+    "be used"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Sam Moore": -1936,
+    "Isabella Rodriguez": -1870,
+    "John Lin": -568
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": []
+}

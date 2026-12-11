@@ -1,0 +1,267 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:00:00",
+  "curr_tile": [
+    72,
+    14
+  ],
+  "daily_plan_req": "Isabella Rodriguez opens Hobbs Cafe at 8am everyday, and stands at the counter until 8pm, at which point she closes the cafe.",
+  "name": "Isabella Rodriguez",
+  "first_name": "Isabella",
+  "last_name": "Rodriguez",
+  "age": 34,
+  "innate": "friendly, outgoing, hospitable",
+  "learned": "Isabella Rodriguez is a cafe owner of Hobbs Cafe who loves to make people feel welcome. She is always looking for ways to make the cafe a place where people can come to relax and enjoy themselves.",
+  "currently": "Isabella Rodriguez runs Hobbs Cafe and enjoys welcoming customers.",
+  "lifestyle": "Isabella Rodriguez goes to bed around 11pm, awakes up around 6am.",
+  "living_area": "the Ville:Isabella Rodriguez's apartment:main room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.995,
+  "importance_trigger_max": 250,
+  "importance_trigger_curr": 244,
+  "importance_ele_n": 6,
+  "thought_count": 5,
+  "daily_req": [
+    "wake up and complete the morning routine at 6:00 am",
+    "6:00 am \u2013 Wake up and get ready for the day",
+    "6:30 am \u2013 Have breakfast",
+    "7:00 am \u2013 Prepare for the cafe and travel to Hobbs Cafe",
+    "8:00 am \u2013 Open Hobbs Cafe and welcome customers",
+    "8:00 am\u20138:00 pm \u2013 Stand at the counter, serve customers, and make them feel welcome",
+    "8:00 pm \u2013 Close Hobbs Cafe",
+    "8:30 pm \u2013 Head home and unwind",
+    "9:00 pm \u2013 Have dinner",
+    "10:00 pm \u2013 Relax and get ready for bed",
+    "11:00 pm \u2013 Go to bed"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Preparing for the cafe and traveling to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and welcoming customers",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Greet customers warmly and help them settle in)",
+      45
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Take orders and answer questions about the menu)",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Prepare and serve drinks and cafe orders)",
+      75
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Check in with customers and make conversation)",
+      45
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Clear the counter and keep the service area tidy)",
+      30
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome (Take more orders and welcome arriving customers)",
+      45
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome",
+      120
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter",
+      180
+    ],
+    [
+      "Closing the cafe",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "Relaxing and getting ready for bed",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ],
+    [
+      "sleeping",
+      0
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      360
+    ],
+    [
+      "Waking up and getting ready for the day",
+      60
+    ],
+    [
+      "Preparing for the cafe and traveling to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and welcoming customers",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome",
+      300
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter",
+      60
+    ],
+    [
+      "Standing at the counter, serving customers and making them feel welcome",
+      120
+    ],
+    [
+      "Serving customers and making them feel welcome at the counter",
+      180
+    ],
+    [
+      "Closing the cafe",
+      60
+    ],
+    [
+      "having dinner",
+      60
+    ],
+    [
+      "Relaxing and getting ready for bed",
+      60
+    ],
+    [
+      "Going to bed",
+      60
+    ]
+  ],
+  "act_address": "the Ville:Hobbs Cafe:cafe:cafe customer seating",
+  "act_start_time": "February 13, 2023, 10:00:00",
+  "act_duration": 45,
+  "act_description": "Standing at the counter, serving customers and making them feel welcome (Greet customers warmly and help them settle in)",
+  "act_pronunciatio": "\ud83d\udc4b\ud83d\ude0a",
+  "act_event": [
+    "Isabella Rodriguez",
+    "Greet",
+    "customers"
+  ],
+  "act_obj_description": "being used by customers",
+  "act_obj_pronunciatio": "\ud83d\udc65\ud83d\udcf1",
+  "act_obj_event": [
+    "cafe customer seating",
+    "cafe customer seating",
+    "is"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {},
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      74,
+      14
+    ],
+    [
+      75,
+      14
+    ],
+    [
+      76,
+      14
+    ],
+    [
+      77,
+      14
+    ],
+    [
+      78,
+      14
+    ],
+    [
+      78,
+      15
+    ],
+    [
+      78,
+      16
+    ],
+    [
+      78,
+      17
+    ],
+    [
+      78,
+      18
+    ],
+    [
+      78,
+      19
+    ],
+    [
+      77,
+      19
+    ],
+    [
+      76,
+      19
+    ],
+    [
+      75,
+      19
+    ],
+    [
+      75,
+      20
+    ],
+    [
+      75,
+      21
+    ],
+    [
+      76,
+      21
+    ],
+    [
+      77,
+      21
+    ],
+    [
+      78,
+      21
+    ]
+  ]
+}

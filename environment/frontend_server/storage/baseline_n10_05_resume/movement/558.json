@@ -1,0 +1,97 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciatio": "\ud83d\udcdd\ud83d\udcac",
+      "description": "serving customers and welcoming them at Hobbs Cafe (Take orders and answer questions) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "movement": [
+        77,
+        30
+      ],
+      "pronunciatio": "\ud83d\udcda\u269b\ufe0f",
+      "description": "Studying physics at Hobbs Cafe (Review physics notes and concepts) @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "movement": [
+        119,
+        49
+      ],
+      "pronunciatio": "\ud83d\udde3\ufe0f\ud83c\udfd9",
+      "description": "Writing and organizing notes for the research paper (conversing about Maria Lopez and Klaus Mueller discussing her physics studies and his paper on gentrification\u2019s effects on low-income communities, including how he can respectfully seek voluntary perspectives from longtime residents and newcomers.) @ the Ville:Dorm for Oak Hill College:common room:common room table",
+      "chat": null
+    },
+    "Eddy Lin": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciatio": "\ud83e\uddf9\ud83d\udeaa",
+      "description": "Eating lunch (Clear the table and leave) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Ayesha Khan": {
+      "movement": [
+        76,
+        24
+      ],
+      "pronunciatio": "\u2615\ud83d\ude0c",
+      "description": "Taking a break at Hobbs Cafe (Enjoy a relaxing cafe break) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Mei Lin": {
+      "movement": [
+        108,
+        23
+      ],
+      "pronunciatio": "\ud83e\uddd1\u200d\ud83c\udfeb",
+      "description": "teaching philosophy at Oak Hill College (Guide a short in-class activity) @ the Ville:Oak Hill College:classroom:classroom podium",
+      "chat": null
+    },
+    "Sam Moore": {
+      "movement": [
+        77,
+        22
+      ],
+      "pronunciatio": "\ud83c\udfad\u2693",
+      "description": "Sitting at Hobbs Cafe and reading (conversing about Ayesha Khan and retired naval officer Sam Moore discussing Hamlet\u2019s wordplay, grief, fear, and trust, alongside Sam\u2019s memories of life at sea and how shipmates support one another) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Wolfgang Schulz": {
+      "movement": [
+        112,
+        21
+      ],
+      "pronunciatio": "\ud83c\udfeb\ud83d\udcdd",
+      "description": "Attending classes and studying between sessions (Attend scheduled class and take notes) @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    },
+    "John Lin": {
+      "movement": [
+        88,
+        44
+      ],
+      "pronunciatio": "\ud83d\udce6\ud83d\udcdd",
+      "description": "Opening the pharmacy counter and helping customers (Organize orders and update customer records) @ the Ville:The Willows Market and Pharmacy:store:behind the grocery counter",
+      "chat": null
+    },
+    "Tom Moreno": {
+      "movement": [
+        79,
+        46
+      ],
+      "pronunciatio": "\ud83d\udecd\ufe0f\ud83d\udce6",
+      "description": "Helping customers at the grocery counter and managing store operations (Restock shelves and organize merchandise) (Organize merchandise and straighten displays) @ the Ville:The Willows Market and Pharmacy:store:pharmacy store shelf",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:33:00"
+  }
+}
